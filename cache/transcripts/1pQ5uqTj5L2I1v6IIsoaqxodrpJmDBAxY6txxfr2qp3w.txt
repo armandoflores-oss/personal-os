@@ -1,0 +1,36 @@
+MX Finance review - weekly - 2026/11/27 14:56 CST - Notes by Gemini
+https://docs.google.com/document/d/1pQ5uqTj5L2I1v6IIsoaqxodrpJmDBAxY6txxfr2qp3w/edit
+
+Nov 27, 2026
+Invited: Julia Diaz (julia.diaz@draiver.com), Marcelo Trevino (marcelo.trevino@driverdo.com), Armando Flores (armando.flores@draiver.com), Cristhian Herrera (cristhian.herrera@draiver.com), Paulo Ferrato (paulo.ferrato@draiver.com)
+
+HVAC operations and financial analysis with driver compensation and pricing discrepancies.
+
+## Salesforce pricing configuration and payment processing
+- Marcelo Trevino noted that pricing script and Salesforce payment configurations differ for Tesla transactions.
+- Kevin holds the current pricing script details for payment processing.
+
+## Marketplace status and revenue tracking
+- The marketplace status update is officially scheduled for September review.
+- Bemo serves as the source of truth for revenue data tracking.
+
+## Next steps
+No suggested next steps were found for this meeting.
+
+### Summary
+HVAC and Operational Issues: Discussion of HVAC systems and offline drivers impacting finances.
+Financial Analysis and Portfolio: Review of portfolio status updates showing problematic September marketplace metrics.
+Pricing Discrepancies and Processing: Examination of Tesla pricing scripts within Salesforce against standard payment charges.
+
+### Details
+HVAC and Central Operations Management: Cristhian Herrera and Marcelo Trevino discussed HVAC systems and traffic conditions at Central. They addressed platform concerns regarding drivers going offline on demand, noting that these operational issues directly impact finances.
+
+Financial Analysis and Salesforce Integrations: Cristhian Herrera mentioned Yellow Mandarin and an analysis concerning Mexico, while Marcelo Trevino noted that Carlos provided an asynchronous message regarding Salesforce. Marcelo Trevino, Julia Diaz, and Cristhian Herrera reviewed portfolio status updates involving Jose, Clara, and Alex, observing that the marketplace status for September looked problematic.
+
+Driver Fuel Compensation and Quantification: Julia Diaz and Marcelo Trevino discussed fuel costs for drivers, noting that adjustments would be cleared off next week for compensation. Marcelo Trevino emphasized the need for quantification concerning drivers on the platform.
+
+Revenue Metrics and Source of Truth: Marcelo Trevino and Cristhian Herrera discussed revenue metrics involving the number twenty. Marcelo Trevino referenced Bemo and Mike Mendes while discussing how to establish a consistent source of truth.
+
+Tesla Pricing Scripts and Payment Processing: Marcelo Trevino and Cristhian Herrera discussed discrepancies in Tesla pricing scripts within Salesforce compared to standard payment charges. Kevin possesses the pricing script; Kinesis was also referenced in the technical workflow.
+
+(Raw transcript is low quality / mostly unintelligible; see the Drive document.)
