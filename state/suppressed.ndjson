@@ -3145,3 +3145,13 @@
 {"detail": "^\\s*accepted:", "item_id": "1a22cbf2f85c557d", "reason": "meta", "source": "gmail", "subject": "Accepted: BCA FTL x Draiver - Virtual session @ Mon Nov 30, 2026 8am - 9am (CST) (Armando Flores)", "ts": "2026-11-30T14:48:56+00:00"}
 {"detail": "", "item_id": "1a22cdd35da4d3f3", "reason": "sin_compromiso", "source": "gmail", "subject": "PEX Transaction Audit: Last 10 Days Report", "ts": "2026-11-30T14:48:56+00:00"}
 {"detail": "", "item_id": "1a22cdfb1b1a5cac", "reason": "sin_compromiso", "source": "gmail", "subject": "Uber Transaction Audit: Last 7 Days Report", "ts": "2026-11-30T14:48:56+00:00"}
+{"detail": "", "item_id": "1a22ceceabee1380", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: COTIZACION CAMPECHE - VERACRUZ", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1a22cf1de25fdd05", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: COTIZACION VERACRUZ A EDOMEX", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1a22d0d850a34dba", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “BCA FTL x Draiver – Virtual session” Nov 30, 2026", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1a22d16f2343eced", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “Daily Huddle - Ops MX” Nov 30, 2026", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1a22d201da46e556", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “Diaria Spain Launch” Nov 30, 2026", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "^\\s*declined:", "item_id": "1a22d2f9c1e48eee", "reason": "meta", "source": "gmail", "subject": "Declined: 1-1 Sam @ Mon Nov 30, 2026 10:30am - 11am (CST) (Armando Flores)", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1a22d4a0c4ce7717", "reason": "sin_compromiso", "source": "gmail", "subject": "New Account Request: Halcyon Security LLC", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1ZlMewEssw0Vc9wSTEX4dqqucePxUqMQgh7yJl8L50yU", "reason": "sin_compromiso", "source": "drive", "subject": "BCA FTL x Draiver – Virtual session - 2026/11/30 08:00 CST - Notes by Gemini", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1CIfYAt62LvDkRyeyHh_nKqcYG8p_jT9yjNis-SxoMmc", "reason": "sin_compromiso", "source": "drive", "subject": "Diaria Spain Launch - 2026/11/30 09:08 CST - Notes by Gemini", "ts": "2026-11-30T16:48:20+00:00"}
+{"detail": "", "item_id": "1Y_BrBBxTy-ZLxuJ0Z41BYKYXdGslgTvzYmXLjJfIUqk", "reason": "sin_compromiso", "source": "drive", "subject": "Daily Huddle - Ops MX - 2026/11/30 09:00 CST - Notes by Gemini", "ts": "2026-11-30T16:48:20+00:00"}
