@@ -2937,6 +2937,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "cf7b6989a820": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-125",
+  "counterparty": "pylc",
+  "created": "2026-11-30T19:48:39+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Please send me the payment confirmation as soon as it's available so I can follow up with the insurer and coordinate direct payment to the hospital.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a22d63ad7790483",
+  "status": "open",
+  "task_id": "cf7b6989a820",
+  "title": "Seguimiento con Pylc: DriverDo December Health Insurance",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "d4241357b769": {
   "action": "enviar",
   "applied": false,
