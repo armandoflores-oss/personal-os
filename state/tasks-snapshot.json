@@ -134,6 +134,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "086f22882e48": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-126",
+  "counterparty": "tesla",
+  "created": "2026-12-01T00:09:06+00:00",
+  "domain": "pipeline-estrategico",
+  "due_date": null,
+  "evidence": "Re: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic\n@Uriel Vargas @JERONIMO ALEXANDER MORALES GONZALEZ buena tarde, Les mando el programa de carga del día de mañana a PV.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a22e6ff6d2aa244",
+  "status": "open",
+  "task_id": "086f22882e48",
+  "title": "Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "0a9acce571b0": {
   "action": "enviar",
   "applied": false,

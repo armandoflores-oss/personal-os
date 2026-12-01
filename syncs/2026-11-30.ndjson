@@ -18,3 +18,5 @@
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-11-30T21:45:28+00:00"}
 {"creados": [], "leg": "inbound", "source": "drive", "suprimidos": [], "tope_alcanzado": 0, "ts": "2026-11-30T21:45:54+00:00", "vistos": 1, "watermark": "2026-11-30T17:55:04Z", "ya_vistos": 1}
 {"cambiadas": 0, "cards": 132, "huerfanas": 0, "leg": "tejido", "ts": "2026-11-30T21:45:54+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-11-30T21:45:57+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-11-30T23:01:10+00:00"}

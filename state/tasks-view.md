@@ -21,3 +21,6 @@
 - **T-122** Seguimiento con Rafael Andrade: Spain data privacy register: 1 question on AP and Ramp by Dec 4
 - **T-123** Seguimiento con Rafael Andrade: Spain data privacy register: 2 factual questions, reply with a letter by Dec 4
 
+## Pipeline estratégico
+- **T-126** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
+
