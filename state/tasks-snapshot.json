@@ -2695,11 +2695,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Estimado Armando/ Julia, nos pueden ayudar, seguimos sin poder continuar con el proceso por falta de pago.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:loop:propuesta",
+    "note": "evidencia: propuesta vencida sin objeción · T-111 (preparar a Zapata, Transit azul WF0WS4NB1VTJ63314): 14 días sin movimiento; probablemente ya salió la unidad, sin confirmación explícita.",
+    "ts": "2026-12-01T02:18:47+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a1d6c37c918ea9a",
-  "status": "open",
+  "status": "done",
   "task_id": "bb843d2e9ffe",
   "title": "Preparar a Zapata: TRANSIT | AZUL METALICO | WF0WS4NB1VTJ63314",
   "vetoed": false,
@@ -3427,11 +3433,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Buenas tardes Jose/Armando, Me podrían apoyar con la cotización de traslado de las siguientes unidades NumEconomico Denominacion NoSerie Descripcion TipoCombustible Marca TipoVehiculo AnioModelo",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:loop:propuesta",
+    "note": "evidencia: propuesta vencida sin objeción · T-109 (cotización Cemex CA4959 Cancún–Querétaro–Tijuana): 14 días sin ningún movimiento; parece que ya se contestó o se cayó, pero nada lo confirma.",
+    "ts": "2026-12-01T02:18:47+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a1d5e50c8ef945f",
-  "status": "open",
+  "status": "done",
   "task_id": "eba03cb73168",
   "title": "Cotizar a Cemex: COTIZACION TRASLADO CA4959 CANCUN - QUERETARO - TIJUANA",
   "vetoed": false,
