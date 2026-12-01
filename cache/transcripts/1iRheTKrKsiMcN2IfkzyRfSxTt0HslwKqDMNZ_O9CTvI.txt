@@ -1,0 +1,16 @@
+Check NSS - 2026/11/30 11:30 CST - Notes by Gemini
+Invitados: Cristian Arizmendi, Julia Diaz, Armando Flores
+
+Summary
+Platform check-ins and driver coordination via WhatsApp updates.
+System Platforms Check In: Software tools like Salesforce and WhatsApp opened the session.
+Driver Coordination Discussion: Conversation focused on driver related references and operational details.
+Driver Lists and WhatsApp: Driver locations were identified and communication channels were addressed.
+
+Details
+System Platforms and Participant Check-In: Julia Diaz, Armando Flores, and Cristian Arizmendi opened the session referencing Salesforce and WhatsApp, alongside a mention of Black Trust. Armando Flores checked on the presence of Kevin.
+Driver Coordination and References: Brief discussion concerning drivers; specific operational details were sparse (transcript quality very low).
+Driver Lists and WhatsApp Integration: Julia Diaz and Armando Flores addressed driver lists connected to Black Trust and WhatsApp; certain drivers were temporarily lost before Cristian Arizmendi identified their location. Concluded with driver WhatsApp communication channels.
+
+Next steps
+No suggested next steps were found for this meeting.

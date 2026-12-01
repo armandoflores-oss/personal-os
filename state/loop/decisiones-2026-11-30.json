@@ -1,0 +1,7 @@
+{"decisiones": [
+  {"task_id": "eba03cb73168", "clase": "blanda", "evidencia": "T-109 (cotización Cemex CA4959 Cancún-Querétaro-Tijuana): 17 días sin ningún movimiento; no hay confirmación de que se haya enviado, solo silencio. Propuesta de cierre; reábrela si sigue viva."},
+  {"task_id": "bb843d2e9ffe", "clase": "blanda", "evidencia": "T-111 (preparar a Zapata, Transit VIN ...63314): 17 días sin movimiento y sin confirmación de que quedó. Propuesta de cierre; reábrela si sigue pendiente."},
+  {"task_id": "19521111dd3d", "clase": "ninguna", "evidencia": "T-114: la única señal es que el tema salió en una junta (5 palabras coinciden); no dice que los 5 transportes se hayan creado."},
+  {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "T-115: coincidencia débil con una junta (2 palabras); nada indica que el siniestro de Element esté resuelto."},
+  {"task_id": "086f22882e48", "clase": "ninguna", "evidencia": "T-126: Tesla LARMEX→Punto Valle se mencionó en junta (5 palabras), pero es un frente de diciembre aún en curso; no hay cierre registrado."}
+]}

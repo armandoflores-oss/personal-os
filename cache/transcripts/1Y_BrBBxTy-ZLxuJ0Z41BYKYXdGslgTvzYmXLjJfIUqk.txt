@@ -1,0 +1,14 @@
+Daily Huddle - Ops MX - 2026/11/30 09:00 CST - Notes by Gemini
+Invitados: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, Camila Flores, Jose Duran, Gerardo Acosta
+
+Summary
+System drivers review with operational updates and formula evaluations.
+System Drivers And Cancellations: Discussion on system drivers and cancellations led to regional operational reviews.
+Driver Formulas And Formatting: Review of increment numbers and driver formulas concluded with specific team references.
+
+Details
+System Drivers and Regional Operations: Julia Diaz, Diego Diaz, Uriel Vargas, Jose Duran, and Cristian Arizmendi initiated a discussion regarding system drivers and cancellations. Jose Duran brought up Mexico and BNB, while Diego Diaz and Julia Diaz coordinated on system drivers.
+Increment Numbers, Formulas, and Team References: Jose Duran raised points concerning increment numbers and referenced Roberto. Cristian Arizmendi and Julia Diaz reviewed driver formulas and formatting details, concluding with references involving Kevin.
+
+Next steps
+No suggested next steps were found for this meeting.

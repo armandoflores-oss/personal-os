@@ -1,0 +1,66 @@
+{
+ "fecha": "2026-11-30",
+ "abiertas": 14,
+ "candidatos": [
+  {
+   "task_id": "eba03cb73168",
+   "code": "T-109",
+   "titulo": "Cotizar a Cemex: COTIZACION TRASLADO CA4959 CANCUN - QUERETARO - TIJUANA",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 17
+    }
+   ]
+  },
+  {
+   "task_id": "bb843d2e9ffe",
+   "code": "T-111",
+   "titulo": "Preparar a Zapata: TRANSIT | AZUL METALICO | WF0WS4NB1VTJ63314",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 17
+    }
+   ]
+  },
+  {
+   "task_id": "19521111dd3d",
+   "code": "T-114",
+   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 5
+    }
+   ]
+  },
+  {
+   "task_id": "0a9acce571b0",
+   "code": "T-115",
+   "titulo": "Seguimiento con Element: Seguimiento al siniestro: unidad VIN VF3YDBTF6S2Z22501",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  },
+  {
+   "task_id": "086f22882e48",
+   "code": "T-126",
+   "titulo": "Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic",
+   "dominio": "pipeline-estrategico",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 5
+    }
+   ]
+  }
+ ]
+}
