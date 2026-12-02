@@ -1,16 +1,40 @@
 Diaria Spain Launch - 2026/11/30 09:08 CST - Notes by Gemini
-Asistentes: Daniel Escribano, Armando Flores, Artur Morais
 
-Resumen
+## Diaria Spain Launch
+nov 30, 2026
+Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
+
+### Resumen
 Revisión de FTL y optimización operativa con nuevas herramientas de gestión y unificación de cuentas.
-Resultados con FTL: Rechazo parcial de la solución completa por FTL. Propuesta de modelo de cobro de 400 euros mensuales más 2 euros por vehículo.
-Nuevas herramientas operativas: Implementación de paneles para tráfico y clientes. Solicitud de acceso a Command Center para resolver fallos en cuentas de Sirsa.
-Planes de expansión: Apertura de FTL para Francia y Alemania. Unificación de cuentas de clientes en una sola plataforma a mitad de semana.
 
-Decisiones (requiere más debate)
-- Estructura de tarificación para el planeador: se propuso cobrar una tarifa fija de 400 € mensuales más 2 € por coche planeado, quedando pendiente de resolver el registro técnico de los movimientos por vehículo.
+**Resultados con FTL**
+Rechazo parcial de la solución completa por FTL. Propuesta de modelo de cobro de 400 euros mensuales más 2 euros por vehículo.
 
-Próximos pasos
+**Nuevas herramientas operativas**
+Implementación de paneles para tráfico y clientes. Solicitud de acceso a Command Center para resolver fallos en cuentas de Sirsa.
+
+**Planes de expansión**
+Apertura de FTL para Francia y Alemania. Unificación de cuentas de clientes en una sola plataforma a mitad de semana.
+
+## Resultados de la reunión con FTL
+- FTL rechazó la solución completa y eligió utilizar únicamente el Howler Planner.
+- FTL aceptó abrir los volúmenes de Francia y Alemania, permitiendo expandir la operación a esos países.
+- Surgió la complejidad técnica de contabilizar y cobrar por cada plan individual en el Howler Planner.
+
+## Herramientas internas y control de tráfico
+- Daniel creó nuevas herramientas para controlar el tráfico, los conductores y los clientes registrados.
+- Daniel implementó el registro manual de los datos de facturación para los nuevos clientes registrados.
+- Sisar presenta problemas de integración con las cuentas hijas que impiden visualizar los movimientos correctamente.
+
+## Actualizaciones operativas y gestión de flotas
+- Car 10 requiere el traslado pendiente de 60 coches mediante trayectos cortos sin coste.
+- El equipo evaluó utilizar un vehículo de 7 plazas como coche escoba para acelerar los movimientos.
+
+### Decisiones
+Requiere más debate:
+- Estructura de tarificación para el planeador: Se propuso cobrar una tarifa fija de 400 € mensuales más 2 € por coche planeado, quedando pendiente de resolver el registro técnico de los movimientos por vehículo.
+
+### Próximos pasos
 Artur Morais
 - Enseñar la herramienta Howler Planner y hablar sobre el arranque de rodado a FTL mañana durante la sesión programada.
 - Avisar a Daniel Escribano para conectar a las 3 de la tarde y revisar los detalles del planeador.
@@ -18,18 +42,39 @@ Artur Morais
 - Activar los conductores faltantes para que estén disponibles en el sistema tras finalizar la llamada.
 - Unificar la cuenta para todos los clientes con el fin de evitar múltiples navegadores abiertos a más tardar a mitad de semana.
 - Consultar con el equipo de producto para revisar una cuestión pendiente comentada en la sesión.
+
 Daniel Escribano
 - Actualizar el estado operativo y enviar un pantallazo con los datos del mes al final del día para el equipo.
+
 Armando Flores
 - Buscar a Daniel Escribano en media hora para conectarse y alinear los temas pendientes de FTL.
 
-Detalles
-Resultados de la reunión con FTL y alcance de la herramienta Planner: Armando Flores y Artur Morais expresaron decepción tras la junta con FTL, ya que la contraparte rechazó la solución completa, el agente y Command Center, optando únicamente por utilizar la herramienta Planner de manera semimanual para introducir demanda y salidas. Artur Morais señaló la complejidad técnica para contabilizar el cobro por cada coche planificado debido a la falta de un registro o historial específico en el sistema actual. Armando Flores propuso un modelo de cobro similar a SAS: 400 euros mensuales por el uso del planeador más 2 euros por cada vehículo planificado. Artur Morais coordinó una sesión para el día siguiente para demostrar la herramienta y presentar el arranque de rodado, incluyendo la subcuenta configurada para las solicitudes de viajes.
+### Detalles
+**Resultados de la reunión con FTL y alcance de la herramienta Planner**: Armando Flores y Artur Morais expresaron decepción tras la junta con FTL, ya que la contraparte rechazó la solución completa, el agente y Command Center, optando únicamente por utilizar la herramienta Planner de manera semimanual para introducir demanda y salidas. Artur Morais señaló la complejidad técnica para contabilizar el cobro por cada coche planificado debido a la falta de un registro o historial específico en el sistema actual. Ante esto, Armando Flores propuso un modelo de cobro similar a SAS, consistente en 400 euros mensuales por el uso del planeador más 2 euros por cada vehículo planificado. Posteriormente, Artur Morais coordinó una sesión para el día siguiente con el fin de demostrar la herramienta y presentar el arranque de rodado, incluyendo la subcuenta configurada para las solicitudes de viajes.
 
-Implementación de herramientas de gestión de tráfico y clientes: Daniel Escribano compartió con Armando Flores el acceso a nuevas herramientas (paneles de tráfico en directo, conductores registrados y clientes registrados). En clientes registrados es necesario completar manualmente ciertos datos de facturación que no siempre se pueden volcar con Cloud. Las fichas permiten consultar rápidamente dudas de facturación de clientes o de colaboradores como Lucía.
+**Implementación de herramientas de gestión de tráfico y clientes**: Daniel Escribano compartió con Armando Flores el acceso a nuevas herramientas creadas recientemente para optimizar la gestión operativa, las cuales incluyen paneles para tráfico en directo, conductores registrados y clientes registrados. Daniel Escribano indicó que en la herramienta de clientes registrados es necesario completar manualmente ciertos datos de facturación que no siempre se pueden volcar adecuadamente mediante Cloud. Asimismo, Daniel Escribano mencionó que estas fichas permiten consultar rápidamente dudas de facturación planteadas por los clientes o por colaboradores como Lucía.
 
-Incidencias en la integración de cuentas de Sirsa y movimientos de Car 10: Daniel Escribano espera la entrega final de Sirsa y debe gestionar el movimiento de 60 vehículos de Car 10 en trayectos cortos sin coste, evaluando un vehículo de siete plazas como coche escoba. Artur Morais y Daniel Escribano discutieron un fallo con las cuentas hijas de Sirsa, donde los movimientos no se reflejaban pese a haber sido creados. Jessie solicitó acceso a Command Center de Sirsa para configuraciones y subidas masivas de direcciones.
+**Incidencias en la integración de cuentas de Sirsa y movimientos de Car 10**: Daniel Escribano reportó que está a la espera de la entrega final por parte de Sirsa y mencionó la necesidad de gestionar el movimiento de 60 vehículos de Car 10 en trayectos cortos sin coste, evaluando el uso de un vehículo de siete plazas como coche escoba para agilizar la operación. Artur Morais y Daniel Escribano discutieron un fallo técnico relacionado con las cuentas hijas de Sirsa, donde los movimientos no se reflejaban correctamente pese a haber sido creados en el sistema. Para solucionar esto, Jessie solicitó acceso a Command Center de Sirsa para realizar las configuraciones y subidas masivas de direcciones por lotes.
 
-Créditos en Cloud y activación de conductores: Daniel Escribano confirmó que se le añadieron los créditos en Cloud tras el fin de semana sin ellos, y enviará un informe con los datos del mes al cierre. Artur Morais tiene pendiente activar a los conductores registrados el viernes y los registros pendientes de Salesforce.
+**Actualización de créditos en Cloud y activación pendiente de conductores**: Daniel Escribano confirmó que se le acaban de añadir los créditos en Cloud tras pasar el fin de semana sin ellos, y se comprometió a actualizar y enviar un informe con los datos del mes al cierre de la jornada. Por su parte, Artur Morais indicó que se encuentra pendiente de activar a los conductores registrados el viernes y realizar los registros pendientes provenientes de Salesforce.
 
-Expansión a Francia y Alemania y unificación de cuentas: Armando Flores tuvo una llamada con Fede para alinear FTL y la llegada de Gerardo, Nico y el equipo de Aramis. FTL está abierto a dar volumen para Francia y Alemania, en coordinación con Hartman. Queda abierto cuándo y quién va al workshop de enero. Artur Morais unificará las cuentas de todos los clientes en una sola plataforma a más tardar a mitad de semana.
+**Alineación sobre la expansión a Francia y Alemania y unificación de cuentas de clientes**: Armando Flores informó que mantuvo una llamada con Fede para alinear detalles sobre FTL y la llegada de Gerardo, Nico y el equipo de Aramis. Armando Flores destacó que, a pesar de las limitaciones iniciales, FTL está abierto a otorgar volumen para Francia y Alemania, lo cual se alinea con los planes de expansión y se gestionará en coordinación con Hartman. Para concluir, Artur Morais anunció que unificará las cuentas de todos los clientes en una sola plataforma a más tardar a mitad de semana para evitar la necesidad de operar con múltiples navegadores.
+
+## Transcripción (extracto relevante)
+Armando Flores: salimos de la junta de FTL medio decepcionados, porque no quieren la solución completa, no quieren el agente, no quieren ni siquiera Command Center, quieren probar con el planeador nada más de Howlers.
+Armando Flores: están abiertos al volumen de Francia y Alemania. Entonces tampoco está mal.
+Armando Flores: el peor escenario me imaginaba que era Command Center con el Howler Planner; este fue peor que el peor escenario.
+Artur Morais: el problema de Planner hoy es que no hay cómo contabilizar lo que está haciendo para cobrar.
+Armando Flores: se lo cobraría igual que el SaaS: los 400 € mensuales del planner y 2 € por cada coche que estén planeando.
+Artur Morais: no hay un record. Armando Flores: tendríamos que hacer un log y un record.
+Artur Morais: mañana voy a Clicars para enseñarles el Planner y hablar del arranque de rodado; ya tenemos la subcuenta lista.
+Daniel Escribano: Armando, te acabo de dar acceso a unas herramientas: tráfico en directo, conductores registrados y clientes registrados.
+Daniel Escribano: de Car 10 hay que moverle 60 coches de golpe, trayectos cortos sin coste; igual nos dejan un siete plazas como coche escoba.
+Artur Morais: Jessie acaba de pedirme acceso a Command Center de Sirsa para subir las direcciones por lote; fue un fallo mío con las cuentas hijas.
+Daniel Escribano: me acaban de añadir los créditos en Cloud; al final del día mando el pantallazo con los datos del mes.
+Artur Morais: pendiente activar los conductores del viernes y los de Salesforce.
+Armando Flores: tenía que tomar la llamada con Fede, alineando FTL y esta semana: hoy llega Gerardo en la noche y Nico y todos los de Aramis.
+Armando Flores: Dani, en media hora te busco y nos conectamos.
+Armando Flores: sí quieren darnos el volumen de rodados; ellos operan con Hartman, lo quiero alinear con Nico y Gerardo. Tendríamos que abrir Francia y Alemania; no está mal si ya tienes un cliente con volumen asegurado. Lo que no sé es el workshop de enero, cuándo sería o si va solo Artur.
+Artur Morais: a más tardar a mitad de semana tener la cuenta junta para todos los clientes.
+La transcripción finalizó después de 00:25:32
