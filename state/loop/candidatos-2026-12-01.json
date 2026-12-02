@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-01",
+ "abiertas": 12,
+ "candidatos": [
+  {
+   "task_id": "19521111dd3d",
+   "code": "T-114",
+   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 5
+    }
+   ]
+  }
+ ]
+}
