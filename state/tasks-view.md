@@ -9,6 +9,7 @@
 - **T-120** Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...
 - **T-125** Seguimiento con Pylc: DriverDo December Health Insurance
 - **T-127** Enviar a Gruhaber: CONCILIAR
+- **T-128** Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
@@ -19,7 +20,4 @@
 - **T-117** Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026
 - **T-122** Seguimiento con Rafael Andrade: Spain data privacy register: 1 question on AP and Ramp by Dec 4
 - **T-123** Seguimiento con Rafael Andrade: Spain data privacy register: 2 factual questions, reply with a letter by Dec 4
-
-## Pipeline estratégico
-- **T-126** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
 

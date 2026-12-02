@@ -145,11 +145,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Re: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic\n@Uriel Vargas @JERONIMO ALEXANDER MORALES GONZALEZ buena tarde, Les mando el programa de carga del día de mañana a PV.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-02T15:21:27Z a tesla: «Draiver – traslados de vehículos Cancún–Guadalajara (de parte de Alejandro Gaya)»",
+    "ts": "2026-12-02T18:58:38+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a22e6ff6d2aa244",
-  "status": "open",
+  "status": "done",
   "task_id": "086f22882e48",
   "title": "Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic",
   "vetoed": false,
@@ -3006,6 +3012,33 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "d04df3789077": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-129",
+  "counterparty": "kcc",
+  "created": "2026-12-02T18:58:38+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "¿Te marco a tu Cel?",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-02T15:21:27Z a kcc: «Draiver – traslados de vehículos Cancún–Guadalajara (de parte de Alejandro Gaya)»",
+    "ts": "2026-12-02T18:58:38+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2375f2d87750bf",
+  "status": "done",
+  "task_id": "d04df3789077",
+  "title": "Responder a Kcc: Draiver – traslados de vehículos Cancún–Guadalajara (de parte de Alejandro Gaya)",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "d4241357b769": {
   "action": "enviar",
   "applied": false,
@@ -3030,6 +3063,27 @@
   "status": "open",
   "task_id": "d4241357b769",
   "title": "Revisar la documentación de RL que mandó Edenred",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "d740e66d7231": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-128",
+  "counterparty": "zapata",
+  "created": "2026-12-02T18:58:38+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Voy a volver a enviárselo al departamento de contabilidad ahora mismo.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2374a3bc34f6ce",
+  "status": "open",
+  "task_id": "d740e66d7231",
+  "title": "Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221",
   "vetoed": false,
   "waiting_on": null
  },
