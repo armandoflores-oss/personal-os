@@ -1,82 +1,34 @@
 Diaria Spain Launch - 2026/12/02 08:31 CST - Notes by Gemini
+Asistentes: Daniel Escribano, Armando Flores, Artur Morais
 
-## Diaria Spain Launch
-dic 2, 2026
-Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
+Resumen: Revisión de entrevistas de recursos humanos y estrategia de transporte internacional en Alemania.
 
-### Resumen
-Revisión de entrevistas de recursos humanos y estrategia de transporte internacional en Alemania.
-
-**Estado de las Entrevistas**
-Análisis sobre la lentitud en la contratación de personal antes de diciembre. Necesidad de agilizar citas.
-
-**Gestión de Transportes**
-Evaluación de costes y logística para importación de vehículos desde Alemania. Priorización de prueba piloto.
-
-**Estrategia de Expansión**
-Coordinación de conductores internacionales y ajustes operativos para rutas transfronterizas en Europa.
-
-## Proceso de entrevistas y contratación
+Proceso de entrevistas y contratación
 - Daniel asumió la gestión directa de los candidatos ante la lentitud del proceso de recursos humanos.
 - Daniel programó 6 entrevistas para acelerar las incorporaciones antes de las festividades.
 
-## Estrategia comercial y promociones
-- Daniel ofreció un 20% de descuento en el primer transporte hasta fin de año.
+Estrategia comercial y promociones
+- Daniel ofreció un 20% de descuento en el primer transporte hasta fin de año (promo vía Lucía).
 
-## Operativa de transporte internacional y placas rojas
-- Los vehículos alemanes se dan de baja al venderse, requiriendo placas rojas provisionales para circular.
-- El transporte incluye 860,70 euros base, 100 euros por cruce de 2 fronteras, combustible y peajes.
-- El envío por camión cuesta 850 euros más IVA con una entrega de 1 a 2 meses.
-- La aplicación presenta limitaciones técnicas al no reconocer actualmente ubicaciones fuera de España.
+Operativa de transporte internacional y placas rojas
+- Car 10 (Sergio): pedido de ~40-60 traslados, incluye importar un coche desde Alemania (cerca de Leipzig, frontera checa). Piloto prioritario con Car 10.
+- Los vehículos alemanes se dan de baja al venderse; requieren placas rojas provisionales (las gestiona el concesionario; Draiver no puede comprarlas).
+- Transporte: 860,70 EUR base, 50 EUR por frontera cruzada (100 EUR DE-FR-ES), combustible ~230 EUR (2.300 km) y peajes. Camión: 850 EUR + IVA, entrega 1-2 meses.
+- Propuesta de Daniel: conductor de confianza sin cancelación, Draiver paga vuelo y gastos; neto al conductor 300-400 EUR. Lista validada de conductores habilitados para internacional.
+- Command Center no reconoce direcciones fuera de España (configuración por cuenta).
+- Daniel podría hacer él mismo el primer viaje el 7-8 dic (festivos) si resuelve cuidado de su hijo.
 
-### Decisiones
-Requiere más debate:
-- Mecanismo de asignación de conductores internacionales: Se debatió el procedimiento para habilitar y asignar conductores a transportes internacionales a la espera de definir una solución operativa definitiva.
-- Evaluación de tarifas transfronterizas en la plataforma: Se aplazó la revisión con el equipo de producto para determinar la integración de tarifas transfronterizas y opciones de transporte internacional en el sistema.
+Decisiones que requieren más debate
+- Mecanismo de asignación de conductores internacionales.
+- Integración de tarifas transfronterizas en la plataforma (revisión con producto).
 
-### Próximos pasos
-Artur Morais
-- Hablar con el equipo de producto sobre las opciones de transporte internacional y las configuraciones de la aplicación.
-- Plantear la posibilidad del sistema cross-border con el equipo y discutirlo con Kevin para verificar si se puede implementar a nivel de producto.
+Próximos pasos
+Artur Morais:
+- Hablar con el equipo de producto sobre opciones de transporte internacional y configuraciones de la aplicación.
+- Plantear el sistema cross-border con el equipo y discutirlo con Kevin.
+Daniel Escribano:
+- Hablar con Car 10 para ajustar el precio del transporte internacional y revisar si se elimina el cobro de crossborder.
+- Revisar la operativa de transporte en persona durante los días de fiesta.
+- Hablar hoy con Lucía sobre la integración en un archivo compartido de Drive para gestionar su volumen de movimientos.
 
-Daniel Escribano
-- Hablar con Car 10 para intentar ajustar el precio del transporte internacional y revisar si se puede eliminar el cobro del crossborder.
-- Hablar con el contacto y revisar la operativa de transporte en persona durante los días de fiesta para evaluar el proceso.
-- Hablar hoy con Lucía sobre la integración en un archivo compartido de Drive para gestionar su volumen de movimientos de transporte.
-
-### Detalles
-**Estado de las Entrevistas de Recursos Humanos**: Daniel Escribano y Artur Morais analizaron el estado de las entrevistas de candidaturas, y Daniel Escribano señaló que, tras tomar la iniciativa de contactar por correo electrónico a varias personas y poner en copia a Jacki, esta última comenzó a enviar correos para agendar las citas. Daniel Escribano expresó su preocupación por la lentitud del proceso, mencionando que tiene seis entrevistas programadas para el día siguiente frente a una agenda extendida hasta el lunes próximo por parte de recursos humanos, lo cual hace necesario mayor velocidad para incorporar al personal antes de las festividades de diciembre.
-
-**Campaña de Descuentos y Gestión de Transportes con Car 10**: Daniel Escribano informó sobre la baja actividad comercial durante los tres días anteriores y explicó que solicitó a Lucía el envío de una promoción a los clientes con un 20 por ciento de descuento en el primer transporte hasta fin de año. Asimismo, Daniel Escribano revisó un pedido de transporte con Sergio de Car 10 que abarca aproximadamente entre 40 y 60 traslados, incluyendo la importación de un vehículo desde Alemania. Daniel Escribano detalló los costes estimados para el transporte en Alemania, indicando una tarifa de 860.70 por kilómetro, un cargo de 50 euros por cruce de frontera por país, un gasto de combustible de 230 euros para 2,300 kilómetros y peajes adicionales, mientras que la alternativa de camión costaba 850 euros más impuesto al valor agregado pero con un plazo de entrega de uno a dos meses. Daniel Escribano priorizó realizar este transporte como prueba piloto con Car 10 debido a la confianza existente.
-
-**Operativa y Requisitos de las Placas Rojas en Alemania**: Daniel Escribano explicó que los automóviles de segunda mano adquiridos en Alemania son dados de baja por los concesionarios para garantizar una transferencia correcta de titularidad, lo que exige el uso de placas rojas provisionales para poder circular legalmente. Los concesionarios gestionan estas matrículas mediante un sistema de libretas registrado ante la DGT, lo que requiere que el conductor recoja la placa de forma presencial en el establecimiento o la reciba por correo postal. Daniel Escribano advirtió sobre las complejidades logísticas, tales como el riesgo de cancelación si se envían por correo o los costes adicionales si el conductor debe recogerlas, y aclaró que la empresa no puede adquirirlas directamente al carecer de registro como establecimiento de compraventa de vehículos.
-
-**Propuesta de Compensación y Gestión de Conductores Internacionales**: Daniel Escribano propuso un modelo de compensación para los traslados internacionales similar al aplicado con los ferris, el cual consiste en asignar un conductor sin opción de cancelación, comprar el billete de avión y sufragar todos los gastos asociados como taxis, trenes y alojamiento. Daniel Escribano sugirió establecer una tarifa neta atractiva de entre 300 y 400 euros por transporte, complementada con la creación de un listado validado de conductores de máxima confianza habilitados específicamente para rutas internacionales con el fin de evitar un mal uso de los gastos.
-
-**Opciones Tecnológicas y de Aplicación para Viajes Internacionales**: Artur Morais comentó que el equipo de producto trabaja en una funcionalidad de texto libre y etiquetas dentro de la aplicación, concebida inicialmente para horarios flexibles pero adaptable para identificar viajes internacionales y contactar directamente a los conductores interesados. Daniel Escribano propuso como requisito ideal que la plataforma solicite un código PIN o muestre una ventana emergente que indique consultar con soporte antes de aceptar un viaje internacional, aunque reconoció que se prioriza una solución sin desarrollos técnicos complejos iniciales.
-
-**Planificación Logística y Ubicación del Trayecto en Alemania**: Daniel Escribano evaluó la posibilidad de realizar personalmente el primer transporte en Alemania para dominar el procedimiento de las placas rojas y calcular los costes operativos in situ, condicionado por la disponibilidad para el cuidado del hijo de Daniel Escribano durante las festividades del siete y el ocho. La ubicación de recogida se sitúa en una localidad cercana a Leipzig limítrofe con la República Checa, lo que implica una logística compleja de vuelos a Berlín o Fráncfort combinada con trenes y transporte local. Daniel Escribano recalcó la importancia de ejecutar este proceso directamente para adquirir experiencia operativa ante la ausencia de sucursales en Francia y Alemania.
-
-**Limitaciones del Sistema y Ajustes de Costes Fronterizos**: Daniel Escribano indicó que la aplicación del Command Center no reconoció direcciones ni códigos postales alemanes al intentar cotizar el presupuesto, deduciendo que la herramienta está configurada exclusivamente para España. Para solventar los gastos de alojamiento y viáticos en trayectos largos, Daniel Escribano propuso añadir un recargo por cruce de frontera de 50 euros por cada país atravesado, totalizando 100 euros para trayectos entre Alemania, Francia y España. Artur Morais acordó revisar posibles soluciones con Kevin, recordando antecedentes de operaciones transfronterizas previas en Norteamérica. Daniel Escribano destacó que dentro de la Unión Europea la ausencia de controles físicos facilita enormemente la circulación vial una vez superada la fase inicial de gestión.
-
-**Estrategia de Expansión Europea y Coordinación de Volumen con Clientes**: Daniel Escribano lamentó no haber incorporado previamente conductores franceses o alemanes en la base de datos para facilitar la apertura de mercados en Europa. Daniel Escribano proyectó coordinar la disponibilidad familiar para los días festivos del siete y el ocho con el fin de ejecutar el viaje piloto y ajustar los márgenes con el cliente. Finalmente, Daniel Escribano abordó la consolidación del volumen de operaciones con Lucía y Armando mediante la integración en un archivo compartido en Drive que permita gestionar directamente las solicitudes de los clientes, antes de finalizar la sesión para atender otra reunión programada.
-
-## Transcripción (extracto relevante)
-Daniel Escribano: ayer lo hablé con Armando, he tomado un poco la sartén por el mango, he seleccionado varias personas, las he mandado un email, he puesto en copia a Jacki de recursos humanos.
-Daniel Escribano: me dice de aquí al lunes que viene tengo seis entrevistas y digo, escucha, seis entrevistas tengo yo mañana. Necesitamos un poquito de velocidad.
-Artur Morais: ¿Crees que se entra en diciembre todavía?
-Daniel Escribano: Si lo hago yo, sí. Si lo hace recursos humanos, no.
-Daniel Escribano: le he mandado a Lucía para que mande una promo a los clientes de 20% de descuento en el primer transporte hasta fin de año, porque lo veo estos tres días muy parado.
-Daniel Escribano: los transportes de Car 10. Estoy hablando con Sergio. Son 60 transportes entre unas cosas y otras. Ya serán 40. Quiere traerse un coche de Alemania. El precio son 860,70 y luego 50 € de crossborder por cada país; son 970 más combustible (2300 km, 230 €) más peajes. El camión le cobra 850 € más IVA pero tarda uno o dos meses.
-Daniel Escribano: yo sí quiero que hagamos este transporte: nos va a servir de piloto y mejor con Car 10 porque tengo confianza.
-Daniel Escribano: en Alemania los coches se dan de baja, se necesitan placas rojas (provisionales). Nosotros no compramos matrículas porque no estamos dados de alta como compraventa de vehículos. El conductor tiene que ir a recoger la placa o se la mandan por correo; si cancela, estamos perdidos.
-Daniel Escribano: propuesta: hacer lo mismo que con los ferris: conductor asignado que no puede cancelar, le compramos el vuelo y pagamos todos los gastos; el cliente paga 860 € más combustible y peajes; al conductor le pagamos 300-400 € limpios. Habilitar con un check a los conductores de más confianza para internacionales.
-Artur Morais: producto está trabajando en un flag de texto libre en la app (inicialmente para horario flexible); podríamos poner "viaje internacional".
-Daniel Escribano: lo ideal sería un PIN o código al aceptar, o un popup "viaje internacional, consulta con soporte".
-Daniel Escribano: me he planteado hacer yo ese viaje para entender las placas rojas; el 7 y el 8 son fiesta, depende de quién cuide a mi hijo.
-Daniel Escribano: recogida en un pueblo al lado de Leipzig, hacia la República Checa; vuelo a Berlín o Frankfurt y tren.
-Daniel Escribano: el Command Center no me reconocía direcciones de Alemania. Artur Morais: es una configuración por cuenta; solo encuentra ubicaciones en España, pero lo podemos manejar.
-Daniel Escribano: 50 € por cada frontera, idealmente automático en el sistema. Artur Morais: lo planteamos con el equipo y con Kevin.
-Daniel Escribano: me arrepiento de no haber añadido conductores franceses o alemanes.
-Daniel Escribano: He quedado con Armando en hablar con ella [Lucía]; le he ofrecido que nos integremos en un archivo en Drive donde ponga sus movimientos y nosotros los gestionamos, para ganarnos todo su volumen.
-La transcripción finalizó después de 00:28:29
+(Notas de Gemini; transcripción literal completa en el documento de Drive.)

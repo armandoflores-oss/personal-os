@@ -1,0 +1,9 @@
+Ops Draiver < Camb - 2026/11/30 15:00 CST - Notes by Gemini (English)
+Asistentes: Julia Diaz, Cristhian Herrera, andrea@camb.mx, carlos@camb.mx, Michael Teixeira, Armando Flores
+
+Summary: System components review and marketplace signals discussion.
+- Armando, Jorge Somera and Andrea Brambila reviewed components, ETA metrics, market instructions and marketplace signals.
+- Armando mentioned command center, system of record integration, different formats and costs, administrators and conductor considerations.
+- No explicit final decisions or formal action items.
+
+Next steps: No suggested next steps were found for this meeting.

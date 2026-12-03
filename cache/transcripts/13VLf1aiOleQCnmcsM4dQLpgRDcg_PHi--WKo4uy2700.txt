@@ -1,0 +1,11 @@
+Daily Huddle - Ops MX - 2026/12/02 09:15 CST - Notes by Gemini
+Asistentes: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
+
+Summary: Driver training focus with operational locations and regional system reviews and legacy checks.
+- Diego coordinated upcoming training sessions for the designated drivers.
+- Cristian reviewed legacy driver details and requirements (claim associated with Luis Alejandro).
+- Julia reviewed the list of scheduled dry runs.
+- Uriel evaluated the Cybertruck control layer configuration.
+- Jose Duran and Julia verified list check items and ETA force requirements.
+
+Next steps: No suggested next steps were found for this meeting.
