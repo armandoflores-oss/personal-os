@@ -3425,6 +3425,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "e791a1cf172f": {
+  "action": "cotizar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-133",
+  "counterparty": "fincluyente",
+  "created": "2026-12-03T17:27:35+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "¿Nos podrían cotizar por favor el traslado de un vehículo de Ciudad de México a Tabasco (con entrega en Tabasco)?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a23c9fd4f6394dc",
+  "status": "open",
+  "task_id": "e791a1cf172f",
+  "title": "Cotizar a Fincluyente: Cotización traslado CDMX – Tabasco",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "e84432aede23": {
   "action": "enviar",
   "applied": false,
