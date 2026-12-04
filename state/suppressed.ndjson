@@ -3296,3 +3296,6 @@
 {"detail": "^\\s*invitation:", "item_id": "1a2427a1eda0763d", "reason": "meta", "source": "gmail", "subject": "Invitation: Proceso de selección | DRAIVER @ Mon Dec 7, 2026 9:45am - 10:25am (CST) (Armando Flores)", "ts": "2026-12-04T19:47:10+00:00"}
 {"detail": "", "item_id": "1a2427de2e906ed9", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “RTH Review Features and what clients can benefit” Dec 4, 2026", "ts": "2026-12-04T19:47:10+00:00"}
 {"detail": "", "item_id": "1HLg734EDLmrwpvgBwwh4dJ9yVYBeB248z-54O66U8EE", "reason": "sin_compromiso", "source": "drive", "subject": "RTH Review Features and what clients can benefit - 2026/12/04 11:00 CST - Notes by Gemini", "ts": "2026-12-04T19:47:10+00:00"}
+{"detail": "^\\s*invitation:", "item_id": "1a242dddb5701b61", "reason": "meta", "source": "gmail", "subject": "Invitation: Proceso de selección | DRAIVER @ Mon Dec 7, 2026 12pm - 12:40pm (CST) (Armando Flores)", "ts": "2026-12-04T21:48:45+00:00"}
+{"detail": "\\by si\\b", "item_id": "1a242efe157cf460", "reason": "exploratorio", "source": "gmail", "subject": "Re: ¿Retomamos la conversación? - Siguientes Pasos Clara", "ts": "2026-12-04T21:48:45+00:00"}
+{"detail": "", "item_id": "1a2430368eb811c8", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: BRONCO | ARENA| 1FMDE6BH0TLB46759", "ts": "2026-12-04T21:48:45+00:00"}
