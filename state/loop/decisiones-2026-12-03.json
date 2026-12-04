@@ -1,0 +1,6 @@
+{"decisiones": [
+  {"task_id": "19521111dd3d", "clase": "blanda", "evidencia": "Tarea atada a 'el lunes' que ya pasó hace dos semanas: 14 días sin movimiento y se tocó en una junta (5 tokens coincidentes), pero nada confirma que los 5 transportes se crearon."},
+  {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "Solo 14 días sin movimiento; un siniestro con Element suele tardar más que eso y no hay ninguna señal de cierre."},
+  {"task_id": "610a40f0f788", "clase": "ninguna", "evidencia": "Solo 14 días sin movimiento en el claim 1972 de Continental MX; no hay confirmación de pago ni de cierre."},
+  {"task_id": "e791a1cf172f", "clase": "ninguna", "evidencia": "Solo una mención débil en junta (2 tokens coincidentes); nada dice que la cotización CDMX–Tabasco a Fincluyente se haya enviado."}
+]}

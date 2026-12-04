@@ -21,6 +21,15 @@
   "vence": "2026-11-24T00:47:39+00:00",
   "vetada": true
  },
+ "19521111dd3d": {
+  "code": "T-114",
+  "creada": "2026-12-04T02:57:19+00:00",
+  "degradada": null,
+  "evidencia": "Tarea atada a 'el lunes' que ya pasó hace dos semanas: 14 días sin movimiento y se tocó en una junta (5 tokens coincidentes), pero nada confirma que los 5 transportes se crearon.",
+  "firewalled": false,
+  "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
+  "vence": "2026-12-07T02:57:19+00:00"
+ },
  "2132c8b45832": {
   "code": "T-96",
   "creada": "2026-11-19T01:41:22+00:00",
