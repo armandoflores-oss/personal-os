@@ -1,27 +1,83 @@
 Weekly Kavak / Draiver Leaders - 2026/12/01 10:59 CST - Notes by Gemini
-Asistentes: Julia Diaz, Armando Flores, josue.luevano@kavak.com, Gerardo Acosta, Diego Diaz, jose.reyes.r@kavak.com, Cristian Arizmendi
 
-Resumen: Revisión operativa analizó 86,000 movimientos y redujo dry runs y optimizó costos logísticos regionales.
+dic 1, 2026
+Invitados: Julia Diaz, Armando Flores, josue.luevano@kavak.com, Gerardo Acosta, Diego Diaz, jose.reyes.r@kavak.com, Cristian Arizmendi
 
-Métricas
-- Más de 86,000 movimientos a noviembre; récord de 9,500 en agosto (4.1 mov/driver). Sep 8,700; oct 9,272; nov 8,638.
-- Jul-nov +25% vs primera mitad del año.
-- Dry runs por verificaciones bajaron de 42% a 4% al cierre del mes (intervención de Omar).
-- Noviembre: 60% liberación; 40% dry runs, removidas, forced close y cancelaciones. Cancelaciones de 13% a 17%.
-- Semana 23-29 nov: 2,178 movimientos (+9%); dry runs 2.2% (pico semanal 7.1%).
-- Monterrey concentra dry runs (unidades encajueladas). Nuevo hub (K-Factorio/Cabactoreo) liberará espacio.
-- Viajes eliminados de 1.3% a 5.6%: 62% son servicios creados por IA sin unidad confirmada.
-- Costo por entrega se estabilizó ~300 MXN tras subir 20% por dry runs.
-- Domingo: 103 servicios solicitados, 68 entregados (66%) sin bonos. OP 5.3 viajes.
-- Backlog 168 unidades. Escasez de drivers en Tlalnepantla, Interlomas, Lerma. 9 vacantes.
-- Competencia Bemo: 5-6 servicios diarios, verificaciones y eléctricos.
-- Incidencia: conductor en Tabasco suspendido tras accidente siguió tomando viajes.
+Resumen
+Revisión operativa analizó 86,000 movimientos y redujo dry runs y optimizó costos logísticos regionales.
+Desempeño operativo y dry runs: Movimientos superaron 86,000 unidades con caídas significativas en incidencias de verificación. Costos por entrega se estabilizaron tras reducir fallas.
+Expansión regional y control: Nuevos espacios en Monterrey mitigan problemas de capacidad. Vacantes regionales se centralizarán para mejorar la supervisión operativa.
+Seguridad y gestión de personal: Backlog se mantiene bajo con 168 unidades pendientes. Incidencias de seguridad con conductores suspendidos requieren investigación inmediata.
+
+Métricas de volumen y rendimiento de 2026
+- Se registraron más de 86000 movimientos a noviembre, alcanzando un récord de 9500 en agosto.
+- El volumen de julio a noviembre aumentó un 25% frente a la primera mitad del año.
+- El error de verificaciones disminuyó del 42% al 4% al cierre del mes.
+- Las cancelaciones aumentaron del 13% al 17% durante 5 meses del año.
+
+Análisis de dry runs y problemática en Monterrey
+- El porcentaje de dry runs por verificaciones bajó tras el control operativo en los hubs.
+- Monterrey concentra la mayor cantidad de dry runs debido a vehículos encajuelados sin movilidad.
+- El nuevo hub K-Factorio ampliará el espacio operativo al liberar el inventario pendiente.
+
+Gestión de viajes eliminados y sistemas automatizados
+- Los viajes eliminados aumentaron del 1.3% al 5.6% por servicios creados sin unidades confirmadas.
+- Las inteligencias artificiales generan servicios logísticos automáticos antes de confirmar la disponibilidad vehicular.
+- Los reemplazos evitan afectaciones económicas aunque incrementan la métrica de cancelaciones en datos.
+
+Rendimiento de fines de semana y disponibilidad de conductores
+- El domingo pasado registró la demanda más baja con 103 servicios recibidos y 68 entregados.
+- Las rutas del norte como Tlalnepantla e Interlomas presentan escasez crónica de conductores.
+- La productividad de los operadores logísticos alcanzó 5.3 viajes durante la jornada dominical.
+
+Actualizaciones de competencia y operativos
+- La competencia Bemo opera con volumen reducido y se enfoca en verificaciones con vehículos eléctricos.
 
 Decisiones
-- Acordada: dividir análisis de costos entre interestatal y local (GDL, MTY, CDMX).
-- Requiere debate: eliminar vacantes en MTY y QRO para centralizar operación regional desde enero (pendiente con Aristides).
+Requiere más debate:
+- Centralización de la operación regional y vacantes: Se propuso eliminar las vacantes en Monterrey y Querétaro para centralizar la operación regional a partir de enero, quedando pendiente de discusión definitiva con Aristedis.
+Acordada:
+- Segmentación del análisis de costos de traslado: Se acordó dividir el análisis de costos entre los movimientos interestatales y los locales de Guadalajara, Monterrey y CDMX para evaluar con precisión la rentabilidad.
 
 Próximos pasos
-Gerardo Acosta: acercarse con Max para liberación de vehículos urgentes y evitar QR incorrectos.
-Josue Luevano: hablar con Cristian Arizmendi en diciembre sobre regionalización; presentar traslados pendientes MTY/QRO a CDMX mañana; hablar con Colín para reunión con Julia sobre ubicación de unidades; marcar para info de competencia.
-Julia Diaz: agendar reunión sobre placas (Mérida); validar trips y cancelaciones de 17 servicios afectados por IA; dividir costo de traslados interestatal vs local; investigar estatus del conductor de Tabasco.
+Gerardo Acosta Romero
+- Acercarse con Max para coordinar la liberación de vehículos urgentes y evitar el uso de códigos QR incorrectos en las rutas.
+Josue Vader Luevano Medina
+- Hablar con Cristian Arizmendi durante diciembre para planificar la regionalización operativa y la eliminación de vacantes estatales a partir del 1 de enero.
+- Presentar los servicios de traslado pendientes desde Monterrey y Querétaro hacia Ciudad de México en la reunión programada para mañana.
+- Hablar con Colín para agendar una reunión con él y Julia al día siguiente sobre la correcta ubicación de las unidades en los cajones.
+- Marcar a la sale más tarde para obtener toda la información sobre la competencia.
+Julia Diaz
+- Agendar una reunión para el día siguiente con el fin de revisar los pendientes sobre las placas y prevenir conflictos operativos.
+- Validar los trips y las cancelaciones de los 17 servicios afectados por las inteligencias artificiales para revisar las incidencias con el equipo.
+- Dividir el costo de los traslados entre interestatal y local para Guadalajara, Monterrey y Ciudad de México con el fin de analizar las diferencias.
+- Investigar el estatus del conductor de Tabasco para esclarecer cómo tomó viajes en la plataforma a pesar de haber sido suspendido tras el accidente.
+
+Detalles
+Gestión de Placas y Reunión Pendiente en Mérida: Julia Diaz y Josue Vader Luevano Medina discutieron sobre la falta de préstamo de placas en Mérida, señalando Josue Vader Luevano Medina que dichas placas pertenecen a Julia Diaz. Ante esta situación, Julia Diaz propuso agendar una reunión con el equipo involucrado para evitar complicaciones adicionales.
+
+Desempeño Operativo Anual y Estadísticas de Noviembre: Julia Diaz presentó el avance de los movimientos, registrando más de 86,000 movimientos hasta noviembre. Se observó una baja de volumen a partir de agosto, con 8,700 movimientos en septiembre, 9,272 en octubre y 8,638 en noviembre, siendo agosto el mes récord con más de 9,500 movimientos y una productividad de 4.1 movimientos por driver. El volumen de julio a noviembre superó en un 25% al de toda la primera mitad del año.
+
+Reducción de Dry Runs en Verificaciones y Métricas de Noviembre: Julia Diaz informó que las incidencias por verificaciones bajaron del 42% al 4% al cierre del mes gracias a la intervención de Omar en un punto problemático. Sin embargo, el cumplimiento general en noviembre fue bajo debido a cambios en las métricas de QR, mostrando un 60% de liberación, mientras que el 40% restante correspondió a dry runs, unidades removidas, cierres forzados y cancelaciones. Las cancelaciones aumentaron del 13% al 17% en cinco de los once meses del año.
+
+Análisis Semanal de Movimientos y Dry Runs: Julia Diaz detalló que durante la semana del 23 al 29 de noviembre se registraron 2,178 movimientos, lo que representa un 9% más que la semana previa. Los dry runs bajaron al 2.2% tras haber alcanzado un pico semanal de 7.1% y máximos diarios del 18%. Las verificaciones, que anteriormente representaban el 80% de los dry runs, disminuyeron notablemente tras alcanzar un punto alto el 26 de octubre.
+
+Problemática de Dry Runs en Monterrey y Control de Unidades: Julia Diaz y Josue Vader Luevano Medina señalaron que el principal generador actual de dry runs es Monterrey, debido a unidades encajueladas, falta de disponibilidad o traslado previo de los vehículos. Josue Vader Luevano Medina recordó a Gerardo Acosta Romero la necesidad de controlar los juegos de placas prestados a Max para evitar que se muevan automóviles sin autorización o con códigos QR incorrectos.
+
+Expansión de Espacios y Reestructuración Operativa: Josue Vader Luevano Medina explicó que el problema de espacio en Monterrey se mitigará con la apertura de un nuevo punto denominado Cabactoreo, el cual funcionará como sede de venta y almacenamiento amplio una vez que concluya la salida de un cliente actual de la plaza. Asimismo, Josue Vader Luevano Medina propuso para enero eliminar las vacantes en Querétaro y Monterrey para centralizar la operación regionalmente bajo la supervisión directa del equipo central, con planes futuros para Guadalajara y Puebla.
+
+Aumento de Unidades Removidas y Generación Automática de Servicios: Julia Diaz indicó que las unidades removidas aumentaron del 1.3% a inicios de octubre al 5.6%, debido a que el 62% de estos registros corresponden a viajes creados sin un automóvil o servicio logístico confirmado. Josue Vader Luevano Medina explicó que este incremento se debe a la operación de herramientas de inteligencia artificial que generan traslados automáticos tras posinspecciones o solicitudes de venta en páginas web antes de que las unidades estén físicamente disponibles o autorizadas para salir de los puntos de origen.
+
+Análisis de Costos por Entrega: Julia Diaz mencionó que el costo por entrega experimentó un incremento del 20% debido a los dry runs, pero logró estabilizarse alrededor de los 300 pesos tras disminuir dichas incidencias. Josue Vader Luevano Medina sugirió separar los costos de los movimientos foráneos o interestatales de los locales en Guadalajara, Monterrey y Ciudad de México para obtener una medición más precisa.
+
+Evaluación del Rendimiento Operativo del Fin de Semana: Julia Diaz evaluó el desempeño del domingo previo como el de menor demanda y volumen, registrando 103 servicios solicitados y 68 entregados, lo que representa un 66% de cumplimiento sin ofrecer bonos. Las jornadas laborales de los drivers promediaron 8.5 horas, mientras que las del personal de OP alcanzaron 9.7 horas con mejor encadenamiento de viajes.
+
+Control de Backlog y Planificación Regional: Josue Vader Luevano Medina informó que el backlog se encuentra bajo, con 168 unidades pendientes por mover entre compras y almacenamiento, y anticipó que diciembre y enero requerirán impulsar el volumen foráneo. Además, propuso revisar al día siguiente las unidades acumuladas en Querétaro y Monterrey con destino a Ciudad de México, evaluando el uso de un vehículo utilitario en lugar de autobuses para el traslado de personal de apoyo.
+
+Cobertura de Rutas y Reclutamiento de Drivers en Zonas Norte: Julia Diaz y Josue Vader Luevano Medina analizaron la falta de drivers en rutas específicas durante los fines de semana, destacando zonas como San Ángel Lerma, Interlomas Lerma y Tlanepantla Fortuna, donde el personal tiende a trasladarse a la ciudad en lugar de buscar servicios locales. En zonas como Cosmopol, Tlalnepantla e Interlomas históricamente se presentan dificultades de cobertura, requiriendo estrategias de bonos o apoyo de marketplace.
+
+Productividad de Operaciones y Vacantes de Personal: La productividad del personal de OP se mantuvo por encima de cinco durante la última semana a pesar de contar con una plantilla reducida, tras dar de baja a un driver por mal uso de una mochila de marketplace. Actualmente existen nueve vacantes, requiriendo de manera prioritaria de dos a tres personas adicionales para apoyar en verificaciones en Interlomas y Santa Fe.
+
+Competencia en el Mercado y Monitoreo de Operadores: Bemo contrató a un driver llamado Daniel Segoviano y opera un volumen bajo de cinco a seis servicios diarios enfocados en verificaciones y vehículos eléctricos. Descartaron involucrarse en proyectos de transporte de grúas debido al bajo volumen actual y a la falta de operadores especializados.
+
+Incidencia de Seguridad con Conductor Suspendido: Josue Vader Luevano Medina reportó haber visto laborando en viajes de Kavak a un conductor en Tabasco que había volado un vehículo el día anterior tras supuestamente conducir a 180 kilómetros por hora bajo la lluvia. Julia Diaz confirmó que el conductor había sido baneado previamente y se comprometió a investigar de inmediato cómo logró tomar nuevos viajes a pesar de la suspensión.

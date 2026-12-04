@@ -1,0 +1,69 @@
+Diaria Spain Launch - 2026/12/03 08:29 CST - Notes by Gemini
+
+dic 3, 2026
+Invitados: Daniel Escribano, Armando Flores, Artur Morais
+
+Resumen
+Revisión de transportes y optimización operativa con incidencias técnicas y acuerdos comerciales.
+Problemas logísticos y rechazos: Rechazo de transportes en zonas remotas e islas por costes elevados y falta de conductores.
+Errores técnicos y mejoras: Desarrollo de alternativa de respaldo en la aplicación para solucionar fallos de decodificación de matrículas.
+Gestión y plazos de servicios: Propuesta de solicitar servicios con 48 horas de antelación para optimizar asignaciones.
+
+Gestión de transportes y condiciones del piloto con Hartman
+- Los transportes de Hartman presentan rechazo de los conductores debido a los precios bajos.
+- Se rechazó el transporte entre Mallorca y Formentera por altos costes y falta de conductores.
+- Daniel indicó que el acuerdo piloto con Hartman incluye cancelaciones gratuitas hasta final de año.
+- Los conductores propusieron coordinar vehículos compartidos para optimizar los retornos desde Ávila.
+
+Actualizaciones técnicas y soporte de la aplicación DTC
+- El equipo implementó una alternativa de respaldo para mitigar los fallos de descodificación de matrículas.
+- Daniel propuso renombrar los botones de la app como recogida y entrega para reducir confusiones.
+- Se aprobó la activación de 20 nuevos conductores en la plataforma DTC.
+- La actualización en producción incluye campos de viaje flexible y correcciones en los filtros de fecha.
+- El lanzamiento del bot de soporte de IA está previsto para el 9 de diciembre.
+
+Incidencias de bloqueo web con el proveedor Orange
+- Se enviaron correos a Orange y a su proveedor de ciberseguridad para desbloquear el sitio web.
+- Se propuso guiar a los conductores afectados para configurar dominios seguros en su cuenta de Orange.
+
+Planificación de operaciones y rodados con Clicar
+- Las operaciones de rodado con Clicar requieren un margen ideal de 48 horas en las solicitudes.
+
+Decisiones acordadas
+- Restricción de transportes entre islas Baleares: solo península-Baleares, se rechazan trayectos entre islas.
+- Alternativa de respaldo para matrículas no decodificadas.
+- Modificación de etiquetas en los botones de la aplicación a 'recogida' y 'entrega'.
+- Corrección del filtro de fechas en la aplicación para mostrar solo viajes de la fecha seleccionada.
+- Eliminación del campo obsoleto del portal del conductor en la configuración de la app.
+
+Próximos pasos
+Daniel Escribano
+- Llamar a Pablo para coordinar el inicio del rodado y la gestión de las solicitudes de transporte tras no recibir respuesta previa.
+- Reunirse con Lucía o Carlos para revisar los problemas operativos con los transportes y aclarar las condiciones del acuerdo del piloto.
+Artur Morais
+- Monitorear el portal de transporte una vez al día para detectar posibles fallos de matriculación y anticiparse a los errores en la plataforma.
+- Emitir los pagos y facturas para los conductores del día siguiente y las pendientes de Hartman y Sirsa.
+- Crear una guía visual para ayudar a los conductores con proveedor Orange a desbloquear el sitio web en su cuenta.
+- Agendar a Daniel en la junta de seguimiento para la próxima semana con el fin de debatir sobre el tema de validación y entregas de vehículos.
+- Solicitar la eliminación del portal del conductor del menú de ajustes en la aplicación.
+
+Detalles
+Problemas con los transportes de Hartman en zonas remotas: viajes de Hartman en un pueblo a ~25 km de Ávila sin reservas por precio poco atractivo. Subir la tarifa deja margen mínimo (cobrar 90 implica pagar 78 con seguro). Alternativas (autobús, taxi compartido desde Ávila) dejan al conductor ~50-60 euros netos; inviable.
+
+Inviabilidad de transportes entre islas Baleares: Daniel rechazó Mallorca-Formentera de Hartman por falta de conductores en islas y coste de ferris.
+
+Gestión deficiente de transportes de Zaragoza: desorden y cambios constantes en asignaciones enviadas por Lucía (9:00 a 14:00), en contraste con la organización previa. Daniel propone reunirse con Lucía o Mariano para un archivo compartido en Drive con todas las solicitudes. Algunos conductores no han vuelto a reservar; Artur apunta que el volumen general también bajó.
+
+Prefacturas y acuerdo piloto con Hartman: Artur envió correo a Hartman sobre itinerarios en la prefactura; emitirá pagos a conductores y facturas pendientes (Hartman y Sirsa). Daniel se reunirá con Lucía o su jefe Carlos para recordar el acuerdo piloto: precios especiales y cancelaciones sin coste hasta fin de año. Hartman ha cancelado 4 sin cobro; Draiver falló 2-3.
+
+Errores técnicos: fallos de la semana pasada por decodificación de matrículas; se crea fallback para procesar movimientos con matrícula no decodificada. Artur tiene acceso al portal de Transport Car para monitoreo diario. Se guardan ubicaciones para mostrar nombres de concesionarios; alertas de cancelación ya activas. Daniel sugiere cambiar el botón "llegado" por "recogida"/"entrega".
+
+Actualizaciones: 20 conductores adicionales activados en DTC; en producción el campo de viaje flexible y corrección del filtro de fechas; fecha grande en detalle del viaje.
+
+Orange y Clicar: correo al proveedor de ciberseguridad de Orange; guía para que conductores marquen el dominio de DTC como seguro. Daniel llamará a Pablo de Clicar para arrancar el rodado (sedes: Madrid, Zaragoza, Barcelona, Valencia, Murcia, Alicante, Córdoba, Málaga). Lunes y martes festivos.
+
+Plazos Clicar y Sirsa: pedir 48 h de antelación en lugar de 24 h. Propuesta: que Clicar pase matrículas vendidas, DTC hace la validación por 15 euros y agenda la entrega con el cliente final. Se tratará en la junta de seguimiento de la próxima semana (miércoles).
+
+Bot de IA: Artur compartió resumen de tickets de noviembre para validar la base de conocimiento; lanzamiento previsto el 9 de diciembre. Gestión de mensajes abiertos: asignar al compañero cuando corresponda para evitar duplicidades u olvidos.
+
+(Transcripción literal de diálogo omitida; ver documento fuente.)

@@ -1,11 +1,30 @@
 Daily Huddle - Ops MX - 2026/12/02 09:15 CST - Notes by Gemini
-Asistentes: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
 
-Summary: Driver training focus with operational locations and regional system reviews and legacy checks.
+Dec 2, 2026
+Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
+
+Summary
+Driver training focus with operational locations and regional system reviews and legacy checks.
+Driver Training Preparation: Focus on training related to drivers aligned by participants.
+Dry Runs Locations: Review of dry runs incorporating Montreal and Mexico locations.
+Legacy System Checks: Address legacy drivers and verify list check items.
+
+Driver training and legacy management
 - Diego coordinated upcoming training sessions for the designated drivers.
-- Cristian reviewed legacy driver details and requirements (claim associated with Luis Alejandro).
-- Julia reviewed the list of scheduled dry runs.
-- Uriel evaluated the Cybertruck control layer configuration.
-- Jose Duran and Julia verified list check items and ETA force requirements.
+- Cristian reviewed legacy driver details and requirements during the session.
 
-Next steps: No suggested next steps were found for this meeting.
+Operational dry runs and system controls
+- Julia reviewed the comprehensive list of scheduled dry runs.
+- Uriel evaluated the Cyber truck control layer configuration parameters.
+
+Next steps
+No suggested next steps were found for this meeting.
+
+Details
+Driver Training and Preparation: Diego Diaz stated the need to focus on training related to drivers. Julia Diaz and other participants acknowledged and aligned on this requirement during the opening discussion.
+
+Dry Runs and Operational Locations: Julia Diaz and Diego Diaz reviewed the list of dry runs, incorporating specific operational locations such as Montreal and Mexico. Additionally, Uriel Vargas discussed elements involving the Cybertruck and its control layer.
+
+Regional System Reviews and Locations: Jose Duran and Julia Diaz evaluated local elements and regional systems, including operations tied to San Diego and the Continental system. Diego Diaz contributed further details regarding Victor and PCC Roberto.
+
+Legacy Drivers and System Checks: Cristian Arizmendi addressed legacy drivers, referencing a claim associated with Luis Alejandro and discussing a storless check. Julia Diaz and Jose Duran verified the list check items and discussed ETA force requirements as the meeting concluded.

@@ -1,34 +1,55 @@
 Diaria Spain Launch - 2026/12/02 08:31 CST - Notes by Gemini
-Asistentes: Daniel Escribano, Armando Flores, Artur Morais
 
-Resumen: Revisión de entrevistas de recursos humanos y estrategia de transporte internacional en Alemania.
+dic 2, 2026
+Invitados: Daniel Escribano, Armando Flores, Artur Morais
+
+Resumen
+Revisión de entrevistas de recursos humanos y estrategia de transporte internacional en Alemania.
+Estado de las Entrevistas: Análisis sobre la lentitud en la contratación de personal antes de diciembre. Necesidad de agilizar citas.
+Gestión de Transportes: Evaluación de costes y logística para importación de vehículos desde Alemania. Priorización de prueba piloto.
+Estrategia de Expansión: Coordinación de conductores internacionales y ajustes operativos para rutas transfronterizas en Europa.
 
 Proceso de entrevistas y contratación
 - Daniel asumió la gestión directa de los candidatos ante la lentitud del proceso de recursos humanos.
 - Daniel programó 6 entrevistas para acelerar las incorporaciones antes de las festividades.
 
 Estrategia comercial y promociones
-- Daniel ofreció un 20% de descuento en el primer transporte hasta fin de año (promo vía Lucía).
+- Daniel ofreció un 20% de descuento en el primer transporte hasta fin de año.
 
 Operativa de transporte internacional y placas rojas
-- Car 10 (Sergio): pedido de ~40-60 traslados, incluye importar un coche desde Alemania (cerca de Leipzig, frontera checa). Piloto prioritario con Car 10.
-- Los vehículos alemanes se dan de baja al venderse; requieren placas rojas provisionales (las gestiona el concesionario; Draiver no puede comprarlas).
-- Transporte: 860,70 EUR base, 50 EUR por frontera cruzada (100 EUR DE-FR-ES), combustible ~230 EUR (2.300 km) y peajes. Camión: 850 EUR + IVA, entrega 1-2 meses.
-- Propuesta de Daniel: conductor de confianza sin cancelación, Draiver paga vuelo y gastos; neto al conductor 300-400 EUR. Lista validada de conductores habilitados para internacional.
-- Command Center no reconoce direcciones fuera de España (configuración por cuenta).
-- Daniel podría hacer él mismo el primer viaje el 7-8 dic (festivos) si resuelve cuidado de su hijo.
+- Los vehículos alemanes se dan de baja al venderse, requiriendo placas rojas provisionales para circular.
+- El transporte incluye 860,70 euros base, 100 euros por cruce de 2 fronteras, combustible y peajes.
+- El envío por camión cuesta 850 euros más IVA con una entrega de 1 a 2 meses.
+- La aplicación presenta limitaciones técnicas al no reconocer actualmente ubicaciones fuera de España.
 
-Decisiones que requieren más debate
-- Mecanismo de asignación de conductores internacionales.
-- Integración de tarifas transfronterizas en la plataforma (revisión con producto).
+Decisiones (requiere más debate)
+- Mecanismo de asignación de conductores internacionales: se debatió el procedimiento para habilitar y asignar conductores a transportes internacionales a la espera de definir una solución operativa definitiva.
+- Evaluación de tarifas transfronterizas en la plataforma: se aplazó la revisión con el equipo de producto para determinar la integración de tarifas transfronterizas y opciones de transporte internacional en el sistema.
 
 Próximos pasos
-Artur Morais:
-- Hablar con el equipo de producto sobre opciones de transporte internacional y configuraciones de la aplicación.
-- Plantear el sistema cross-border con el equipo y discutirlo con Kevin.
-Daniel Escribano:
-- Hablar con Car 10 para ajustar el precio del transporte internacional y revisar si se elimina el cobro de crossborder.
-- Revisar la operativa de transporte en persona durante los días de fiesta.
-- Hablar hoy con Lucía sobre la integración en un archivo compartido de Drive para gestionar su volumen de movimientos.
+Artur Morais
+- Hablar con el equipo de producto sobre las opciones de transporte internacional y las configuraciones de la aplicación.
+- Plantear la posibilidad del sistema cross-border con el equipo y discutirlo con Kevin para verificar si se puede implementar a nivel de producto.
+Daniel Escribano
+- Hablar con Car 10 para intentar ajustar el precio del transporte internacional y revisar si se puede eliminar el cobro del crossborder.
+- Hablar con el contacto y revisar la operativa de transporte en persona durante los días de fiesta para evaluar el proceso.
+- Hablar hoy con Lucía sobre la integración en un archivo compartido de Drive para gestionar su volumen de movimientos de transporte.
 
-(Notas de Gemini; transcripción literal completa en el documento de Drive.)
+Detalles
+Estado de las Entrevistas de Recursos Humanos: Daniel Escribano tomó la iniciativa de contactar por correo a varias personas poniendo en copia a Jacki de RH, quien comenzó a agendar citas. Daniel tiene seis entrevistas programadas para el día siguiente frente a una agenda de RH extendida hasta el lunes; pide más velocidad para incorporar personal antes de las festividades de diciembre. Comentó que lo habló con Armando el día anterior.
+
+Campaña de Descuentos y Gestión de Transportes con Car 10: Baja actividad comercial los tres días anteriores; Daniel pidió a Lucía enviar a clientes una promoción de 20% de descuento en el primer transporte hasta fin de año. Pedido con Sergio de Car 10 de aproximadamente 40-60 traslados, incluyendo importación de un vehículo desde Alemania: 860.70 base, 50 euros de crossborder por país cruzado (Francia y España = 100), combustible ~230 euros para 2,300 km y peajes de ciento y pico euros. Camión: 850 euros + IVA con 1-2 meses de entrega. Daniel prioriza hacerlo como piloto con Car 10 por la confianza existente.
+
+Placas rojas en Alemania: los autos de segunda mano vendidos en Alemania se dan de baja; se requieren placas rojas provisionales. Los concesionarios las gestionan con un librito registrado; el conductor debe recogerlas presencialmente o recibirlas por correo. Draiver no puede adquirirlas al no estar dado de alta como compraventa.
+
+Compensación de conductores internacionales: modelo similar a ferris — conductor asignado sin opción de cancelación, Draiver compra el vuelo y cubre taxis, trenes y alojamiento. Pago neto al conductor de 300-400 euros; el cliente paga 860 más combustible y peajes. Crear listado validado de conductores de máxima confianza habilitados para internacional; idealmente un PIN o popup de "consulta con soporte" antes de aceptar.
+
+Opciones de producto: el equipo de producto trabaja en un campo de texto libre/etiqueta en la tarjeta de viaje (pensado para horario flexible) que podría usarse para marcar viajes internacionales.
+
+Planificación: Daniel evalúa hacer él mismo el primer viaje en los festivos 7 y 8 de diciembre para aprender la operativa de placas rojas, sujeto a cuidado de su hijo. Recogida en un pueblo cerca de Leipzig, hacia la República Checa; vuelo a Berlín o Fráncfort más tren y taxi. Se necesita al menos una noche de hotel.
+
+Limitaciones del sistema: Command Center no reconoce direcciones ni códigos postales alemanes; configuración por cuenta solo para España. Propuesta: recargo crossborder de 50 euros por país, idealmente automático. Artur lo revisará con Kevin (antecedente de crossborder Canadá-EEUU).
+
+Expansión: Daniel lamenta no tener conductores franceses o alemanes en su base. Pendiente hablar con Lucía para integrarse en un archivo compartido de Drive y captar todo su volumen.
+
+(Transcripción literal de diálogo omitida; ver documento fuente.)
