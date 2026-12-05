@@ -1,0 +1,7 @@
+{"decisiones": [
+  {"task_id": "19521111dd3d", "clase": "blanda", "evidencia": "T-114 era para crear transportes de un lunes que ya pasó; se trató en junta y lleva 15 días sin movimiento. Parece que ya ocurrió o caducó, pero nada lo confirma."},
+  {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "T-115 (siniestro Element, VIN ...22501): solo 15 días sin movimiento. Un siniestro suele tardar más que eso; no hay señal de cierre."},
+  {"task_id": "610a40f0f788", "clase": "ninguna", "evidencia": "T-116 (claim 1972 Continental MX): solo 15 días sin movimiento. Un pago de claim puede seguir abierto; no hay mención de que se haya pagado."},
+  {"task_id": "32c2942198ad", "clase": "blanda", "evidencia": "T-117 era responder las notas de la diaria del 20-nov; lleva 14 días sin movimiento y unas notas de diaria pierden vigencia rápido. Probablemente ya no aplica, sin confirmación."},
+  {"task_id": "e791a1cf172f", "clase": "ninguna", "evidencia": "T-133 (cotización Fincluyente CDMX–Tabasco): se mencionó en junta, pero con una coincidencia débil (2 tokens) y nada dice que la cotización ya se haya enviado."}
+]}

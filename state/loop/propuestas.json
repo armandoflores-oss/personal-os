@@ -23,12 +23,12 @@
  },
  "19521111dd3d": {
   "code": "T-114",
-  "creada": "2026-12-04T02:57:19+00:00",
+  "creada": "2026-12-05T04:34:09+00:00",
   "degradada": null,
-  "evidencia": "Tarea atada a 'el lunes' que ya pasó hace dos semanas: 14 días sin movimiento y se tocó en una junta (5 tokens coincidentes), pero nada confirma que los 5 transportes se crearon.",
+  "evidencia": "T-114 era para crear transportes de un lunes que ya pasó; se trató en junta y lleva 15 días sin movimiento. Parece que ya ocurrió o caducó, pero nada lo confirma.",
   "firewalled": false,
   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
-  "vence": "2026-12-07T02:57:19+00:00"
+  "vence": "2026-12-08T04:34:09+00:00"
  },
  "2132c8b45832": {
   "code": "T-96",
@@ -40,6 +40,15 @@
   "titulo": "Seguimiento con Ford: Driverdo EDI Connection request JDEJA | SFTP EDI | New | REQGTPCM2026000128",
   "vence": "2026-11-22T01:41:22+00:00",
   "vetada": true
+ },
+ "32c2942198ad": {
+  "code": "T-117",
+  "creada": "2026-12-05T04:34:09+00:00",
+  "degradada": null,
+  "evidencia": "T-117 era responder las notas de la diaria del 20-nov; lleva 14 días sin movimiento y unas notas de diaria pierden vigencia rápido. Probablemente ya no aplica, sin confirmación.",
+  "firewalled": false,
+  "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
+  "vence": "2026-12-08T04:34:09+00:00"
  },
  "4eef98d452a7": {
   "aplicada": "2026-10-13T15:09:10+00:00",

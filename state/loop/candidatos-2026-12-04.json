@@ -1,0 +1,70 @@
+{
+ "fecha": "2026-12-04",
+ "abiertas": 17,
+ "candidatos": [
+  {
+   "task_id": "19521111dd3d",
+   "code": "T-114",
+   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 4
+    },
+    {
+     "tipo": "sin_movimiento",
+     "dias": 15
+    }
+   ]
+  },
+  {
+   "task_id": "0a9acce571b0",
+   "code": "T-115",
+   "titulo": "Seguimiento con Element: Seguimiento al siniestro: unidad VIN VF3YDBTF6S2Z22501",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 15
+    }
+   ]
+  },
+  {
+   "task_id": "610a40f0f788",
+   "code": "T-116",
+   "titulo": "Seguimiento con Harrison Wendland: Claim 1972 payment request - Continental MX, trip 3994939.1 VIN 5TDGRKECXNS112943 - R",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 15
+    }
+   ]
+  },
+  {
+   "task_id": "32c2942198ad",
+   "code": "T-117",
+   "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 14
+    }
+   ]
+  },
+  {
+   "task_id": "e791a1cf172f",
+   "code": "T-133",
+   "titulo": "Cotizar a Fincluyente: Cotización traslado CDMX – Tabasco",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  }
+ ]
+}
