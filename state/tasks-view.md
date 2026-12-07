@@ -14,6 +14,7 @@
 - **T-133** Cotizar a Fincluyente: Cotización traslado CDMX – Tabasco
 - **T-135** Seguimiento con Mendel: ¿Hablamos hoy? - Congelen sus precios antes del 16 de diciembre.
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
+- **T-137** Responder a Turbofin: CONTRATO DRAIVER
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
@@ -29,4 +30,5 @@
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-132** Seguimiento con Tesla: TESLA - TC - LARMEX MTY Dispatch - Q4 2026 Nov
 - **T-134** Seguimiento con Tesla: Tesla - Dravier - Mexico City Region Q4 2026 Dic
+- **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
 
