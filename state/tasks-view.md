@@ -26,4 +26,5 @@
 ## Pipeline estratégico
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-132** Seguimiento con Tesla: TESLA - TC - LARMEX MTY Dispatch - Q4 2026 Nov
+- **T-134** Seguimiento con Tesla: Tesla - Dravier - Mexico City Region Q4 2026 Dic
 

@@ -3129,6 +3129,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "d5ad964f0b4b": {
+  "action": "otro",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-134",
+  "counterparty": "tesla",
+  "created": "2026-12-07T14:47:46+00:00",
+  "domain": "pipeline-estrategico",
+  "due_date": null,
+  "evidence": "Re: Tesla - Dravier - Mexico City Region Q4 2026 Dic\n@Uriel Vargas buena tarde, Como lo comentamos, vamos a tener 31 unidades el lunes en Cuautitlán, podemos empezar a mover 20 y vamos viendo en el dí",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a24823d7a85bb65",
+  "status": "open",
+  "task_id": "d5ad964f0b4b",
+  "title": "Seguimiento con Tesla: Tesla - Dravier - Mexico City Region Q4 2026 Dic",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "d740e66d7231": {
   "action": "enviar",
   "applied": false,
