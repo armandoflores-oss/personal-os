@@ -27,4 +27,5 @@
 ## Pipeline estratégico
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
+- **T-139** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
 
