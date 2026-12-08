@@ -1,0 +1,11 @@
+{"decisiones": [
+ {"task_id": "19521111dd3d", "clase": "blanda", "evidencia": "T-114: era crear 5 transportes 'para el lunes'; ese lunes pasó hace más de dos semanas, se habló en junta (4 coincidencias) y lleva 18 días sin movimiento. Probablemente ya se hizo o caducó, pero nadie lo confirmó."},
+ {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "T-115: siniestro con Element, solo 18 días sin movimiento; un siniestro suele seguir abierto aunque esté quieto, sin señal de cierre."},
+ {"task_id": "610a40f0f788", "clase": "ninguna", "evidencia": "T-116: claim 1972 de Continental MX, solo 18 días sin movimiento; no hay registro de pago ni respuesta, puede seguir pendiente."},
+ {"task_id": "32c2942198ad", "clase": "blanda", "evidencia": "T-117: 'responder' a las notas automáticas de la Diaria Spain Launch del 20-nov; 17 días sin movimiento y son notas de junta, no un correo que pida respuesta."},
+ {"task_id": "42c0427b2108", "clase": "blanda", "evidencia": "T-118: es un newsletter de Substack, no algo que requiera respuesta; 14 días sin movimiento."},
+ {"task_id": "e791a1cf172f", "clase": "ninguna", "evidencia": "T-133: cotización CDMX–Tabasco a Fincluyente solo se mencionó en junta (2 coincidencias); no dice que se haya enviado."},
+ {"task_id": "abee294de157", "clase": "ninguna", "evidencia": "T-135: Mendel se mencionó en junta, pero sin registro de que se haya hablado o decidido; el plazo del 16-dic sigue vigente."},
+ {"task_id": "42709e1f4cb6", "clase": "ninguna", "evidencia": "T-137: contrato Turbofin solo mencionado en junta (2 coincidencias); nada indica que esté firmado o respondido."},
+ {"task_id": "ae735cc04013", "clase": "ninguna", "evidencia": "T-138: diagnóstico de operación con Element mencionado en junta (2 coincidencias); es un frente estratégico en curso, sin señal de cierre."}
+]}

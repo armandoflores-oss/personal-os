@@ -316,11 +316,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "RE: TESLA - TC - LARMEX MTY Dispatch - Q4 2026 Nov\nBuenas tardes, les comparto la asignación para la carga de mañana.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-08T02:04:10Z a tesla: «Re: Mexico Quotes Contract Renewal»",
+    "ts": "2026-12-08T14:47:01+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a238464d6136436",
-  "status": "open",
+  "status": "done",
   "task_id": "12be5878345f",
   "title": "Seguimiento con Tesla: TESLA - TC - LARMEX MTY Dispatch - Q4 2026 Nov",
   "vetoed": false,
@@ -2002,11 +2008,17 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "Please reply by Friday, December 4 with the letter and the details requested, nothing else.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-08T02:27:59Z a rafael.andrade: «Re: Offer Letter Spain - Forward Deployer Engineer»",
+    "ts": "2026-12-08T14:47:01+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2149c79803906e",
-  "status": "open",
+  "status": "done",
   "task_id": "7821ec7bedba",
   "title": "Seguimiento con Rafael Andrade: Spain data privacy register: 2 factual questions, reply with a letter by Dec 4",
   "vetoed": false,
@@ -2200,11 +2212,17 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "One question for you, by Friday, December 4: do accounts payable (AP) or Ramp flows touch Spanish drivers, for example travel booked for them or reimbursements paid to them?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-08T02:27:59Z a rafael.andrade: «Re: Offer Letter Spain - Forward Deployer Engineer»",
+    "ts": "2026-12-08T14:47:01+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2149e1f95f3e5d",
-  "status": "open",
+  "status": "done",
   "task_id": "8604d10b96a0",
   "title": "Seguimiento con Rafael Andrade: Spain data privacy register: 1 question on AP and Ramp by Dec 4",
   "vetoed": false,
@@ -3224,11 +3242,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Re: Tesla - Dravier - Mexico City Region Q4 2026 Dic\n@Uriel Vargas buena tarde, Como lo comentamos, vamos a tener 31 unidades el lunes en Cuautitlán, podemos empezar a mover 20 y vamos viendo en el dí",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-08T02:04:10Z a tesla: «Re: Mexico Quotes Contract Renewal»",
+    "ts": "2026-12-08T14:47:01+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a24823d7a85bb65",
-  "status": "open",
+  "status": "done",
   "task_id": "d5ad964f0b4b",
   "title": "Seguimiento con Tesla: Tesla - Dravier - Mexico City Region Q4 2026 Dic",
   "vetoed": false,

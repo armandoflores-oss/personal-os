@@ -1,0 +1,17 @@
+{
+ "propuesto": "2026-12-07",
+ "numeros": {
+  "dias": 29,
+  "primeros": {
+   "intervenciones_usuario": 0,
+   "abiertas_al_calificar": 14,
+   "resucitadas": 0
+  },
+  "ultimos": {
+   "intervenciones_usuario": 0,
+   "abiertas_al_calificar": 16,
+   "resucitadas": 0
+  },
+  "mejorando": false
+ }
+}
