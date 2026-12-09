@@ -23,12 +23,12 @@
  },
  "19521111dd3d": {
   "code": "T-114",
-  "creada": "2026-12-08T00:42:35+00:00",
+  "creada": "2026-12-09T00:43:04+00:00",
   "degradada": null,
-  "evidencia": "T-114: era crear 5 transportes 'para el lunes'; ese lunes pasó hace más de dos semanas, se habló en junta (4 coincidencias) y lleva 18 días sin movimiento. Probablemente ya se hizo o caducó, pero nadi",
+  "evidencia": "Eran los 5 transportes 'para el lunes'. Ese lunes ya pasó hace casi tres semanas y la tarea no se ha movido en 19 días, así que probablemente ya se hicieron o ya no aplican. No hay confirmación de que",
   "firewalled": false,
   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
-  "vence": "2026-12-11T00:42:35+00:00"
+  "vence": "2026-12-12T00:43:04+00:00"
  },
  "2132c8b45832": {
   "code": "T-96",
@@ -43,21 +43,21 @@
  },
  "32c2942198ad": {
   "code": "T-117",
-  "creada": "2026-12-08T00:42:35+00:00",
+  "creada": "2026-12-09T00:43:04+00:00",
   "degradada": null,
-  "evidencia": "T-117: 'responder' a las notas automáticas de la Diaria Spain Launch del 20-nov; 17 días sin movimiento y son notas de junta, no un correo que pida respuesta.",
+  "evidencia": "Son las notas automáticas de la diaria Spain Launch del 20-nov y no se han movido en 18 días. Lo más probable es que no requieran respuesta.",
   "firewalled": false,
   "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
-  "vence": "2026-12-11T00:42:35+00:00"
+  "vence": "2026-12-12T00:43:04+00:00"
  },
  "42c0427b2108": {
   "code": "T-118",
-  "creada": "2026-12-08T00:42:35+00:00",
+  "creada": "2026-12-09T00:43:04+00:00",
   "degradada": null,
-  "evidencia": "T-118: es un newsletter de Substack, no algo que requiera respuesta; 14 días sin movimiento.",
+  "evidencia": "Es un post de newsletter de Substack, no un correo que pida respuesta. Lleva 15 días sin movimiento.",
   "firewalled": false,
   "titulo": "Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
-  "vence": "2026-12-11T00:42:35+00:00"
+  "vence": "2026-12-12T00:43:04+00:00"
  },
  "4eef98d452a7": {
   "aplicada": "2026-10-13T15:09:10+00:00",
@@ -81,6 +81,15 @@
   "vence": "2026-09-29T00:42:54+00:00",
   "vetada": true,
   "vetada_el": "2026-09-29T15:08:38+00:00"
+ },
+ "8e183c69518e": {
+  "code": "T-120",
+  "creada": "2026-12-09T00:43:04+00:00",
+  "degradada": null,
+  "evidencia": "Es un comentario en el doc de Revenue Forecast que pedía algo y no se ha movido en 14 días. Puede que ya esté atendido en el doc, pero no hay confirmación.",
+  "firewalled": false,
+  "titulo": "Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...",
+  "vence": "2026-12-12T00:43:04+00:00"
  },
  "98a19d836c49": {
   "aplicada": "2026-11-23T18:36:41+00:00",

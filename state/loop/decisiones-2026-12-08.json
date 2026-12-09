@@ -1,0 +1,10 @@
+{"decisiones": [
+ {"task_id": "19521111dd3d", "clase": "blanda", "evidencia": "Eran los 5 transportes 'para el lunes'. Ese lunes ya pasó hace casi tres semanas y la tarea no se ha movido en 19 días, así que probablemente ya se hicieron o ya no aplican. No hay confirmación de que se crearon."},
+ {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "Seguimiento del siniestro del VIN VF3YDBTF6S2Z22501 con Element: 19 días sin movimiento. Un siniestro puede seguir abierto aunque nadie lo toque, así que el silencio no prueba que se cerró."},
+ {"task_id": "610a40f0f788", "clase": "ninguna", "evidencia": "Claim 1972 (Continental MX, viaje 3994939.1): 19 días sin movimiento. Es una solicitud de pago y el silencio no dice si ya se pagó."},
+ {"task_id": "32c2942198ad", "clase": "blanda", "evidencia": "Son las notas automáticas de la diaria Spain Launch del 20-nov y no se han movido en 18 días. Lo más probable es que no requieran respuesta."},
+ {"task_id": "42c0427b2108", "clase": "blanda", "evidencia": "Es un post de newsletter de Substack, no un correo que pida respuesta. Lleva 15 días sin movimiento."},
+ {"task_id": "8e183c69518e", "clase": "blanda", "evidencia": "Es un comentario en el doc de Revenue Forecast que pedía algo y no se ha movido en 14 días. Puede que ya esté atendido en el doc, pero no hay confirmación."},
+ {"task_id": "42709e1f4cb6", "clase": "ninguna", "evidencia": "El contrato con Turbofin coincide con una junta en solo 2 palabras. Eso no basta para saber si se firmó o se resolvió."},
+ {"task_id": "ae735cc04013", "clase": "ninguna", "evidencia": "El diagnóstico de la operación de Element coincide con una junta en solo 2 palabras. Que se haya hablado del tema no quiere decir que quedó cerrado."}
+]}
