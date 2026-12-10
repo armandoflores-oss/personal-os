@@ -35,3 +35,6 @@
 - **T-139** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
 - **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
 
+## Operación semanal y márgenes
+- **T-144** Seguimiento con Camb: Requerimiento: carga del Certificado de Sello Digital (CSD) de drivers
+

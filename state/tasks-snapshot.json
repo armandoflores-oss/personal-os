@@ -787,6 +787,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "2a2cc83b282d": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-144",
+  "counterparty": "camb",
+  "created": "2026-12-10T21:47:42+00:00",
+  "domain": "operacion-semanal",
+  "due_date": null,
+  "evidence": "¿Qué pasa si no logramos tener la totalidad de los sellos antes del 31 de diciembre?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a261a4bf3fe4dc0",
+  "status": "open",
+  "task_id": "2a2cc83b282d",
+  "title": "Seguimiento con Camb: Requerimiento: carga del Certificado de Sello Digital (CSD) de drivers",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "2d6409e23006": {
   "action": null,
   "applied": false,
