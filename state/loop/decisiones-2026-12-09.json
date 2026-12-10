@@ -1,0 +1,10 @@
+{"decisiones": [
+  {"task_id": "19521111dd3d", "clase": "blanda", "evidencia": "Era crear 5 transportes 'para el lunes' y ya pasaron 20 días sin movimiento; ese lunes ya pasó y se tocó en una junta, pero nada confirma que se hayan creado."},
+  {"task_id": "0a9acce571b0", "clase": "ninguna", "evidencia": "Siniestro del VIN VF3YDBTF6S2Z22501 con Element: 20 días quieto y solo coincidencia de palabras con una junta; un siniestro puede seguir abierto mucho tiempo."},
+  {"task_id": "610a40f0f788", "clase": "ninguna", "evidencia": "Claim 1972 (Continental MX) es una solicitud de pago; 20 días sin movimiento no indican que se haya pagado ni resuelto."},
+  {"task_id": "32c2942198ad", "clase": "blanda", "evidencia": "Son las notas automáticas de la 'Diaria Spain Launch' del 20-nov; 19 días sin movimiento y unas notas de junta rara vez piden respuesta."},
+  {"task_id": "42c0427b2108", "clase": "blanda", "evidencia": "Es un newsletter de Substack, no un correo que pida respuesta; lleva 16 días sin movimiento."},
+  {"task_id": "8e183c69518e", "clase": "ninguna", "evidencia": "Comentario en el doc Revenue Forecast pidiéndote algo; 15 días quieto, pero nada indica que ya lo hayas atendido."},
+  {"task_id": "42709e1f4cb6", "clase": "ninguna", "evidencia": "Contrato con Turbofin: solo hay coincidencia de palabras con una junta, nada dice que se haya firmado o contestado."},
+  {"task_id": "ae735cc04013", "clase": "ninguna", "evidencia": "Diagnóstico de la operación con Element: solo coincidencia de palabras con una junta, sin señal de cierre."}
+]}

@@ -1,0 +1,110 @@
+{
+ "fecha": "2026-12-09",
+ "abiertas": 19,
+ "candidatos": [
+  {
+   "task_id": "19521111dd3d",
+   "code": "T-114",
+   "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 5
+    },
+    {
+     "tipo": "sin_movimiento",
+     "dias": 20
+    }
+   ]
+  },
+  {
+   "task_id": "0a9acce571b0",
+   "code": "T-115",
+   "titulo": "Seguimiento con Element: Seguimiento al siniestro: unidad VIN VF3YDBTF6S2Z22501",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    },
+    {
+     "tipo": "sin_movimiento",
+     "dias": 20
+    }
+   ]
+  },
+  {
+   "task_id": "610a40f0f788",
+   "code": "T-116",
+   "titulo": "Seguimiento con Harrison Wendland: Claim 1972 payment request - Continental MX, trip 3994939.1 VIN 5TDGRKECXNS112943 - R",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 20
+    }
+   ]
+  },
+  {
+   "task_id": "32c2942198ad",
+   "code": "T-117",
+   "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 19
+    }
+   ]
+  },
+  {
+   "task_id": "42c0427b2108",
+   "code": "T-118",
+   "titulo": "Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 16
+    }
+   ]
+  },
+  {
+   "task_id": "8e183c69518e",
+   "code": "T-120",
+   "titulo": "Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 15
+    }
+   ]
+  },
+  {
+   "task_id": "42709e1f4cb6",
+   "code": "T-137",
+   "titulo": "Responder a Turbofin: CONTRATO DRAIVER",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  },
+  {
+   "task_id": "ae735cc04013",
+   "code": "T-138",
+   "titulo": "Seguimiento con Element: DRIVERDO – Diagnóstico de la operación",
+   "dominio": "pipeline-estrategico",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  }
+ ]
+}
