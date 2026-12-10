@@ -10,3 +10,4 @@
 {"cambiadas": 3, "cards": 139, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-10T14:47:23+00:00"}
 {"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-10T14:47:27+00:00"}
 {"leg": "heartbeat", "stage": "start", "task": "brief-personal-os", "ts": "2026-12-10T15:08:48+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "brief-personal-os", "ts": "2026-12-10T15:10:50+00:00"}
