@@ -542,6 +542,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "1a9489fdcfcd": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-141",
+  "counterparty": "hartmann-europe",
+  "created": "2026-12-10T16:48:55+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "(Teniendo en cuenta que vamos a enviar la prefactura y podréis verificar cada uno y a qué viaje corresponde, creo que así debería servir.)",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a260b04b60978dc",
+  "status": "open",
+  "task_id": "1a9489fdcfcd",
+  "title": "Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "1b79dc02c937": {
   "action": "otro",
   "applied": false,

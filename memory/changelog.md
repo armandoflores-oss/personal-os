@@ -11,8 +11,9 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-10
 
-  - Tamaño: 36 proyectos · 46 reglas · 21 contexto · 11 gente · 1 fuentes
-  - Sin cards nuevas.
+  - Tamaño: 41 proyectos · 48 reglas · 21 contexto · 11 gente · 1 fuentes
+  - **projects**: [[ayvens-mexico-decisiones-finales]], [[mercado-libre-mx-nuevas]], [[turbofin-autosur-nr-finance]], [[turbofin-mx-contrato-firmado]], [[vemo-movilidad-mx-cuenta]]
+  - **rules**: [[slide-espana-townhall-dejan]], [[slides-townhall-all-hands]]
 
 ## 2026-12-09
 
