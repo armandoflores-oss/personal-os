@@ -1,0 +1,12 @@
+PYLC x Draiver connect - bisemanal - 2026/12/09 15:02 EST - Notes by Gemini
+Dec 9, 2026
+Invited: eloy.cerda@pylc.com.mx, Harrison Wendland, david@pylc.com.mx, Rafael Pagliuso De Andrade, juan.gonzalez@pylc.com.mx, Julia Diaz, lorena.felix@pylc.com.mx, Armando Flores (declined)
+
+Summary
+Operational updates covered messaging configurations, document reporting, and regional location tracking. (Gemini notes are low quality / largely garbled.)
+- Discussion of WhatsApp configurations missing specific photos; review of driver territory and upcoming documents/reports with an urban manager.
+- Tesla systems and trace chat reporting alongside control systems; driver configuration.
+- September document signatures; regional location updates.
+
+Next steps
+No suggested next steps were found for this meeting.

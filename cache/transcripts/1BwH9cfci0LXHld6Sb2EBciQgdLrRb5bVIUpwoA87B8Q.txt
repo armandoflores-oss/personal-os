@@ -1,0 +1,12 @@
+Daily Huddle - Ops MX - 2026/12/09 09:32 CST - Notes by Gemini
+Dec 9, 2026
+Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
+
+Summary
+Application parameters reviewed with vehicle operations and media event coordination addressed. (Gemini notes are low quality / largely garbled.)
+- Driver and application parameters: Cristian Arizmendi discussed application conditions and driver-related metrics; Jose Duran brought up notification settings.
+- Personnel and event coordination: scheduling and details for an upcoming media summit; communication via WhatsApp.
+- Vehicle operations involving Tesla units were discussed.
+
+Next steps
+None listed.

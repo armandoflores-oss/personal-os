@@ -1,96 +1,87 @@
 Weekly Kavak / Draiver Leaders - 2026/12/08 11:00 CST - Notes by Gemini
-
-Weekly Kavak / Draiver Leaders — dic 8, 2026
+dic 8, 2026
 Asistentes: Fede Ranero, Julia Diaz, Armando Flores, josue.luevano@kavak.com, Gerardo Acosta, Diego Diaz, aristides.calvani@kavak.com, jose.reyes.r@kavak.com, Cristian Arizmendi
 
-Revisión operativa analizó retrasos de conductores y gestión de placas, con acuerdos para optimizar tableros y procesos de ruteo
+Resumen
+Revisión operativa analizó retrasos de conductores y gestión de placas, con acuerdos para optimizar tableros y procesos de ruteo.
 
-## Logística y operación en Mérida
+Logística y operación en Mérida
 - Mérida registra 20 servicios diarios y 40 drivers habilitados, pero solo 6 están activos.
 - Mérida y Cancún disponen de 10 juegos de placas en total entre sucursales y drivers.
 - José Durán optimizará la consolidación de rutas para evitar traslados ineficientes de vehículos.
 
-## Incidencias en Command Center y portales de gestión
+Incidencias en Command Center y portales de gestión
 - Command Center oculta servicios tras 48 horas, generando problemas de visibilidad operativa.
 - Javier Reyes centraliza la creación de solicitudes, registrando retrasos de hasta 89 horas.
 - Josue Vader Luevano Medina señaló un desfase temporal en las confirmaciones directas de la región sur.
 
-## Lineamientos de asistencia y compensación para drivers
+Lineamientos de asistencia y compensación para drivers
 - Drivers fijos deben presentarse a las 9:00 para garantizar el pago base establecido.
 - Cristian Arizmendi evaluará casos particulares de compensación por falta de asignación de viajes.
 
-## Estatus operativo y reuniones regionales
-- Josue Vader Luevano Medina advirtió sobre quejas de drivers y pendientes en KPIs de Querétaro.
+Estatus operativo y reuniones regionales
+- Josue advirtió sobre quejas de drivers y pendientes en KPIs de Querétaro.
 - Yacopatsi colabora directamente con Charlie para resolver problemas previos de seguimiento.
 - La reunión de Monterrey registró baja asistencia con la conexión exclusiva de Acosta y Diego.
 
-## Control de operaciones de Cancún y Mérida
+Control de operaciones de Cancún y Mérida
 - Jose implementará controles separados debido a la falta de automatización en la hoja de operaciones.
 - Jose y Josue evaluaron utilizar el formato de Bader para visualizar el aging de los servicios abiertos.
 - Se programó revisar los SLAs abiertos los lunes y viernes para evitar retrasos acumulados.
 
-## Logística de conductores y gestión de placas
+Logística de conductores y gestión de placas
 - Jose propuso concentrar la entrega de placas en Montejo y Kavak para optimizar los traslados.
-- Se identificó que la mayoría de los traslados involucran vehículos de taller, entregas o movimientos generales.
 
-## Gestión de servicios en Command Center
+Gestión de servicios en Command Center
 - Josue indicó que cancelar y recrear servicios retrasados es aceptable para reflejar la operación.
-- Pegar los trips abajo del área formulada evita errores de formato en el archivo.
 - Diego asumirá temporalmente los 7 servicios pendientes correspondientes a la zona de León.
 
-## Decisiones acordadas
-- Cancelación y recreación de servicios logísticos vencidos: los servicios con más de 48 horas sin atender deben ser cancelados y vueltos a crear.
-- Consolidación de múltiples movimientos por conductor: José Durán y el equipo establecen que se deben consolidar más movimientos de vehículos en un solo conductor para optimizar el ruteo.
-- Estándar de pago para conductores fijos: deben presentarse a las 9 de la mañana para el pago establecido; si llegan tarde se les paga únicamente por el viaje realizado.
-- Implementación de archivo de control operativo: uso de la hoja de control de Bader para monitorear operaciones y antigüedad entre Cancún y Mérida.
-- Establecimiento de horario de corte operativo para evitar que los servicios excedan 24 horas de antigüedad.
-- Procedimiento de cancelación y recreación de servicios que no puedan planificarse a tiempo o presenten retrasos críticos.
-- Asignación temporal de Diego para los servicios en León.
+Decisiones — Acordadas
+- Cancelación y recreación de servicios logísticos vencidos (más de 48 horas sin atender).
+- Consolidación de múltiples movimientos por conductor para optimizar el ruteo.
+- Estándar de pago para conductores fijos: presentarse a las 9 de la mañana; si llegan tarde se les paga únicamente por el viaje realizado.
+- Uso de la hoja de control de Bader para monitorear operaciones y antigüedad entre Cancún y Mérida.
+- Horario de corte operativo para evitar que los servicios excedan 24 horas de antigüedad.
+- Designación de Diego para encargarse temporalmente de los servicios en León.
 
-## Próximos pasos
-Julia Diaz:
+Próximos pasos
+Julia Diaz
 - Revisar los servicios con retraso en Mérida para entender el motivo del envejecimiento en el tablero.
 - Coordinar con Durán los servicios listos para envío en Mérida.
 - Atender los avisos de León asignados a taller tercerizado para tomarlos temporalmente con 7 elementos.
-Josue Vader Luevano Medina:
+Josue Vader Luevano Medina
 - Revisar la reunión cancelada con Acosta y Diego para esclarecer por qué no se conectaron en Monterrey.
 - Cancelar y volver a crear los servicios de transporte con registros que no aparecen correctamente.
-Jose Duran:
+Jose Duran
 - Validar la creación de los servicios en Mérida.
 - Actualizar el archivo de control de operaciones de Cancún y Mérida utilizando cortes por horario.
-- Asignar los servicios pendientes de Cancún cuando los conductores regresen.
-- Revisar los pendientes del tablero y conectarse con Javier si es necesario rehacer SLs.
-Sin asignar:
-- Solicitar la cancelación de servicios vencidos con Javier Reyes para traslados de más de 48 horas en Command Center.
-- Reportar el retraso en la confirmación directa a Paloma (desfase con conductores en región sur).
-Cristian Arizmendi:
+- Asignar los servicios pendientes de Cancún una vez que los conductores regresen de su trayecto.
+- Revisar los pendientes del tablero y conectarse con Javier si es necesario volver a hacer SLs.
+Sin asignar
+- Solicitar la cancelación de servicios vencidos con Javier Reyes para los traslados que superen las 48 horas en el Command Center.
+- Reportar el retraso en la confirmación directa a Paloma para solucionar el desfase con los conductores en la región sur.
+Cristian Arizmendi
 - Enviar el caso puntual de los conductores Rodolfo Sánchez y Patiño para revisar el pago correspondiente.
-Armando Flores:
+Armando Flores
 - Llevar un avance de la encuesta del número de seguro social para Fede al día siguiente.
 
-## Detalles
-Reprogramación de la Reunión con Aris: Armando Flores comentó una propuesta de Aris para mover una reunión al día siguiente de una a dos de la tarde. Julia Diaz confirmó; la propuesta ya había sido enviada.
+Detalles
+Reprogramación de la Reunión con Aris: Armando Flores comentó sobre una propuesta de Aris para mover una reunión al día siguiente de una a dos de la tarde. Julia Diaz confirmó que le parecía perfecto.
 
-Revisión del Backlog y Indicadores de Querétaro: Josue organizó una reunión con Querétaro para revisar backlog y KPIs por quejas de drivers sin seguimiento y deficiencias de seguridad. Se acordó asignar la atención de Yacopatsi y Clara directamente a Charlie, tras fricciones previas con Diego.
+Revisión del Backlog y Indicadores de Querétaro: Josue organizó una reunión con Querétaro para revisar backlog y KPIs por numerosas quejas de drivers sin seguimiento y deficiencias de seguridad. Se acordó asignar la atención de Yacopatsi y Clara directamente a Charlie, tras fricciones previas con Diego.
 
-Gestión de Retrasos y Disponibilidad de Conductores en Mérida: servicios en Mérida con más de ocho días sin atender (creados el 1 y 3 de diciembre). ~20 servicios locales diarios; 40 drivers registrados/habilitados, solo 6 activos con placas. Traslados interestatales tardan 3-4 días en regresar; se propuso enviar más placas.
+Gestión de Retrasos y Disponibilidad de Conductores en Mérida: Existen servicios en Mérida con más de ocho días sin atender, creados desde el 1 y 3 de diciembre. Hay cuarenta drivers habilitados en Mérida, de los cuales solo seis están activos con placas. Se propuso enviar más placas para incrementar la capacidad operativa.
 
-Validación de Solicitudes y Antigüedad en Command Center: Armando, Josue y Jose Duran revisaron discrepancias; Jose usaba otra hoja de control. Se enfatizó dar seguimiento por el tablero asignado; demoras de hasta 89 horas en servicios tercerizados y de compra.
+Validación de Solicitudes y Tiempos de Antigüedad en Command Center: Armando, Josue y Jose Duran revisaron discrepancias en el control de solicitudes. Se enfatizó que el seguimiento debe hacerse mediante el tablero asignado para identificar servicios tercerizados y de compra con demoras de hasta 89 horas.
 
-Bloqueadores Operativos y QR en Mérida: los QR no llegan a bandejas/spam de drivers; Horacio Pérez Galindo con retrasos para salir de Montejo; Ángel Niquete con problemas de salud, se le retiró el viaje y se evalúa quitarle placas.
+Bloqueadores Operativos y Problemas con Códigos QR en Mérida: Los QRs no llegan a las bandejas de los drivers, obligándolos a acudir a soporte. Ángel Niquete reportó problemas de salud; se le retiró el viaje y se evaluaba quitarle las placas.
 
-Consolidación de Rutas en Salesforce: Armando cuestionó que se publiquen viajes separados con costos elevados en vez de agrupar movimientos en un driver. Jose Duran consolida cuando puede; Enrique Esponda antes desaprobaba la consolidación. Armando y Julia: área de oportunidad clara para costos.
+Análisis de Consolidación de Rutas y Asignaciones en Salesforce: Armando cuestionó que se publicaran viajes separados con costos elevados en lugar de agrupar movimientos para un solo driver. Armando y Julia coincidieron en que es un área de oportunidad clara para optimizar costos.
 
-Estado de Conductores, Placas y Talleres en Mérida y León: de 6 drivers en Mérida, uno inactivo por enfermedad, dos trasladan unidades de Hertz a Cancún, el resto con préstamos de placas. Autos en talleres tercerizados en Cancún y León; 7 unidades con SL en León. Coordinar con Javier Reyes la cancelación/recreación de servicios de más de 48 h.
+Políticas de Pago para Conductores Fijos sin Viajes Asignados: Un driver fijo debe presentarse a las 9 para garantizar el pago; casos sin viaje por causas de la operación se evalúan caso por caso (Rodolfo Sánchez y Patiño).
 
-Pago a Conductores Fijos sin Viajes: política de presentarse a las 9:00; si no se asigna viaje por causas de la operación, caso por caso. Casos de Rodolfo Sánchez y Patiño para revisión.
+Revisión de SLAs Abiertos y Campañas Activas: Jose Duran propuso revisar los SLAs lunes y viernes. Armando informó que ya se envió la encuesta sobre el número de seguro social y que Fede solicitó un avance para el día siguiente. Cristian confirmó que todo está preparado para el lanzamiento de la campaña en Guatemala.
 
-Control de Datos de Cancún y Mérida: hoja sin automatización, filas se desplazan; Julia sugirió BUSCARV desde otra hoja; Jose Duran adopta el archivo de Josue por visibilidad de aging.
+Gestión de Placas en Kavak: Jose Duran propuso centralizar la entrega de placas en Montejo y Campestre, con personal de apoyo (Oscar o Juan) y un canal en Slack o WhatsApp.
 
-SLAs abiertos y campañas: revisar SLAs lunes y viernes. Armando informó que ya se envió la encuesta del número de seguro social y que Fede pidió avance para el día siguiente. Cristian confirmó que todo está listo para la campaña en Guatemala; Armando salió de la sesión.
-
-Placas y Logística en Kavak: hueco de datos entre filas 527 y 536; movimientos de placas para 40 conductores. Centralizar entrega de placas en Montejo y Campestre; personal de apoyo (Oscar o Juan) con canal en Slack o WhatsApp. Fallas de carga en JotForm.
-
-Cancelación y Recreación de Servicios: servicios con más de 24 h sin ruta. Javi supervisa Mérida, Cancún y Monterrey; cancelar y recrear es válido. Servicios no deben superar 24 h; viajes sin conductor se suben al grupo general.
-
-León y cierre: Diego asume temporalmente 7 elementos en León (Campestre, Lerma 1, San Ángel, compra de piezas y talleres). Replicar depuración para Monterrey en próximas sesiones.
+Asignación de Operaciones en León: Diego asumirá temporalmente siete elementos en León. Julia y Josue acordaron replicar un proceso de depuración para Monterrey.

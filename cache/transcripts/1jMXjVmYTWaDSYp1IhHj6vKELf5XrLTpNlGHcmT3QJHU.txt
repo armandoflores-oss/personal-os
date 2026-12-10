@@ -1,0 +1,63 @@
+Diaria Spain Launch - 2026/12/09 08:30 CST - Notes by Gemini
+dic 9, 2026
+Asistentes: Daniel Escribano, Armando Flores, Artur Morais
+
+Resumen
+Evaluación de operaciones con Mercado Libre y automatización mediante inteligencia artificial y gestión fiscal.
+
+Oportunidad con Mercado Libre
+Analizaron la operación de entrega de paquetes con condiciones desfavorables y evaluaron una propuesta conjunta con Cabac para la venta o financiamiento de furgonetas. Descartaron adquirir vehículos propios debido a los bajos márgenes.
+- Armando evaluó una propuesta en Brasil con Mercadolibre que ofrece alto volumen pero márgenes bajos.
+- Armando descartó la compra de vans para la operación logística con Mercadolibre.
+- Armando elabora una propuesta conjunta con Cabac para el remercadeo y financiamiento de vans usadas.
+
+Automatización e inteligencia artificial
+- Daniel acordó con Juliana implementar un agente de IA para automatizar el soporte al cliente.
+- Juliana desarrollará un sistema automatizado para volcar los archivos de transportes enviados por correo.
+- Artur envió los datos de tickets de noviembre para actualizar la base de conocimientos de la IA.
+
+Gestión de facturación, impuestos y perfiles de conductores
+- Artur aclaró a Harman que los gastos de combustible se procesan como traspasos sin IVA.
+- Daniel propuso adaptar el sistema para permitir múltiples conductores asociados a un mismo CIF empresarial.
+- La validación del régimen fiscal requiere ajustes en Sales Force para gestionar los cobros de IVA.
+
+Coordinación financiera y reuniones de gestión
+- Gilberto y Cristian solicitaron los datos de facturación de octubre y noviembre para cerrar la contabilidad.
+- Las reuniones recientes de seguimiento con Finout registraron baja actividad y participación reducida.
+
+Decisiones — Requiere más debate
+- Solución de producto para facturación con CIF compartido: se aplazó la definición de una solución con producto para permitir registrar múltiples conductores asociados a un mismo CIF de facturación.
+- Desarrollo en Salesforce para regímenes fiscales: se dejó pendiente la implementación del registro de regímenes fiscales en Salesforce para el cálculo de IVA a la espera de la respuesta de Kevin.
+
+Próximos pasos
+Artur Morais
+- Responder el correo de la factura de octubre de Hartman incluyendo en copia a Daniel Escribano y Armando Flores para darles visibilidad sobre la aclaración de los suplidos de combustible sin IVA.
+- Emitir los pagos pendientes y ajustar las facturas de los conductores reemplazando manualmente el DNI por el CIF, pagando las diferencias de IRPF de 18 y 30 euros y enviando los documentos corregidos por WhatsApp antes de este viernes.
+- Validar la configuración del régimen fiscal en Salesforce revisando junto con Kevin si el desarrollo existente en México para el cobro diferenciado de IVA durante el registro puede aplicarse o si requiere una solución externa.
+Daniel Escribano
+- Confirmar con Pablo el proceso de pago de la factura de seguros enviada por Nico para verificar si Finout se encarga de ejecutar la domiciliación directamente.
+- Conectarse a la reunión de seguimiento de las 4:30 con Artur Morais para conversar con Pablo tras intentar contactarlo por teléfono sin éxito.
+Armando Flores
+- Escribir a Gilberto y Cristian para indicarles que descarguen directamente de Salesforce los informes de facturación y volumen de ventas.
+- Revisar con Rafa el alcance de la reunión con Finout para definir su propósito y frecuencia tras notar baja actividad en las últimas sesiones.
+Sin asignar
+- Retomar con el equipo de producto la solución de facturación para permitir la edición de impuestos y el alta de múltiples conductores asociados a un mismo CIF de empresa.
+
+Detalles
+Objetivos Generales y Oportunidad con Mercado Libre: Armando Flores informó sobre la reunión mantenida con Fede con un cliente potencial de gran envergadura en Brasil y México, Mercado Libre. El análisis de la operación de entrega de paquetes reveló condiciones desfavorables, tales como turnos de diez horas sin descansos, monitoreo intensivo, una remuneración inferior a la mitad de los transportes habituales y operación los siete días de la semana, lo que requiere un perfil de conductor diferente. A pesar de los bajos márgenes y el rechazo a adquirir furgonetas propias, se evaluó un volumen alto de operaciones y una propuesta conjunta con Cabac para el remercadeo, venta o financiamiento de tres mil furgonetas de un total de quince mil propiedad de Mercado Libre, además de arrendamientos a corto plazo.
+
+Automatización e Integración de Inteligencia Artificial con Juliana: Daniel Escribano expuso los resultados de la reunión mantenida con Juliana, del equipo de Tiago, respecto a la automatización de procesos mediante IA. Se acordó la implementación inicial de un agente de IA para soporte y la creación de una hoja de cálculo automatizada para clientes que no carguen transportes directamente en Command Center. Esta herramienta facilitará la gestión de Card 10 y Harman, permitiendo convertir correos electrónicos con archivos masivos de Harman en un formato compatible para su carga automática, evitando retrasos operativos.
+
+Actualización de la Base de Conocimientos y Gestión de Tickets: Artur Morais colaboró con el equipo de Tiago enviando los tickets de noviembre para mapear las principales razones de contacto de los conductores, enriqueciendo la base de conocimientos. Artur Morais se encargará de monitorear los tickets y actualizar la base de datos del sistema de IA para incrementar la resolución automatizada y reducir la escalada, estableciendo reuniones semanales con Juliana.
+
+Facturación y Disputa sobre Gastos de Combustible con Harman: Artur Morais indicó que envió las facturas faltantes a Pablo de Finout, quedando pendiente la oficialización de Harman tras el envío previo de una prefactura. Surgió una discrepancia con Harman respecto a la inclusión del gasoil como suplido exento de IVA en la factura de octubre, argumentando que el gasto de combustible abonado por la empresa no califica como suplido. Daniel Escribano y Artur Morais concluyeron que este modelo de traspaso de reembolso al conductor se aplica de forma estándar con todos los clientes, y Artur Morais procederá a aclararlo formalmente por correo copiando al equipo.
+
+Proceso de Pagos a Conductores y Gestión de Impuestos: Artur Morais confirmó que los viajes realizados ya fueron pagados la semana pasada y emitirá los pagos actuales para que Pin los ejecute al día siguiente, incluyendo las diferencias de IRPF. Debido a limitaciones del sistema que calcula los impuestos automáticamente, Artur Morais editará manualmente las facturas para los conductores afectados. Daniel Escribano señaló que este problema estructural debe revisarse con el producto para solucionar el registro de empresas y conductores autónomos bajo un mismo CIF con nombres y correos distintos.
+
+Diferencias de Régimen Fiscal y Solución Temporal para Conductores: Armando Flores y Daniel Escribano debatieron sobre los distintos regímenes fiscales y la falta de campos de registro específicos en el sistema europeo, a diferencia de la validación existente en Salesforce para México. Ante la queja de conductores sobre regímenes de módulos al cero por ciento, Artur Morais acordó con Daniel Escribano modificar manualmente el DNI por CIF en las facturas de octubre de los dos conductores inconformes y abonar las diferencias de dieciocho y treinta euros para este viernes.
+
+Control de Pagos de Seguros y Reuniones de Finanzas: Armando Flores consultó sobre la factura de seguros enviada por Nico, determinando Daniel Escribano que el pago se gestiona mediante domiciliación bancaria a través de Finout y comprometiéndose a confirmarlo con Pablo. Asimismo, se evaluó la utilidad de las reuniones periódicas con Finout y personal gerencial como José María y Rocío Sáez, las cuales han sido breves pero útiles para atender solicitudes de informes de ventas y facturación de octubre y noviembre requeridas por Cristian Herrera y Gilberto para el cierre contable.
+
+Acceso y Extracción de Informes de Ventas en Salesforce: Armando Flores y Daniel Escribano discutieron que el equipo de finanzas, incluyendo al nuevo director financiero Gilberto, debería extraer directamente los datos totales de facturación y ventas de Salesforce en lugar de solicitarlos manualmente. Artur Morais y Daniel Escribano señalaron que los informes están disponibles en artefactos y que el equipo financiero debe solicitar el acceso correspondiente a través de Kevin. Finalmente, se acordó revisar con Rafa el alcance de las reuniones recurrentes y asegurar la participación de Artur Morais en los seguimientos con Finout.
+
+[Transcripción literal omitida en este depósito; disponible en el documento de Drive.]
