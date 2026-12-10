@@ -19,6 +19,7 @@
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
 - **T-124** Seguimiento con Kavak: Spain data privacy register: NetSuite and Finout questions by Dec 4
+- **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026
 
 ## Reuniones España
 - **T-114** Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.
@@ -32,4 +33,5 @@
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
 - **T-139** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
+- **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
 
