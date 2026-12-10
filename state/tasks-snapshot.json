@@ -820,6 +820,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "3278d58814ef": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-140",
+  "counterparty": null,
+  "created": "2026-12-10T01:23:50+00:00",
+  "domain": "grandes-deals",
+  "due_date": null,
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "3278d58814ef",
+  "title": "Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "32c2942198ad": {
   "action": "responder",
   "applied": false,
