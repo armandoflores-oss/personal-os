@@ -7,10 +7,12 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**43 cards**
+**46 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-monto-t-32|Corrige el monto de T-32, que quedó truncado por un error de captura: el pago de]]
+- [[bca-deck-ftl-van|En el deck BCA/FTL sí van los fees discutidos con Nico (25-30k€ adaptación/días]]
+- [[bca-decks-aunque-equipo|En los decks para BCA (aunque esté el equipo tech del grupo) sí se dice que la a]]
 - [[borusan-ruido-clasificador|Borusan no es ruido: el clasificador suprimió 3 veces el hilo 'Borusan/Draiver']]
 - [[brief-llegar-dentro-app|El brief tiene que llegar DENTRO de la app de Claude Code, no solo al DM de Slac]]
 - [[brief-maximo-lineas|Brief: máximo dos líneas por item]]
@@ -31,6 +33,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[entrega-brief-diario|Entrega del brief diario: Slack y Claude Code]]
 - [[entrega-brief-va-dentro|La entrega del brief va DENTRO de la conversacion donde Armando ya esta trabajan]]
 - [[fragmentos-transcripcion-tareas|Fragmentos de transcripción no son tareas]]
+- [[graficos-decks-draiver-estilo|Gráficos para decks de Draiver: estilo Draiver profesional y de vanguardia (pale]]
 - [[hizo-brief-sirviera-despues|Lo que hizo que el brief sirviera, despues de tres quejas: (1) entregarlo dentro]]
 - [[items-notas-junta|Items de notas de junta llevan los accionables]]
 - [[libro-propuestas|Libro de propuestas]]

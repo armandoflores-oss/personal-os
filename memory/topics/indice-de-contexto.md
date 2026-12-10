@@ -7,7 +7,7 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**20 cards**
+**21 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[autosur|Autosur]]
@@ -18,6 +18,7 @@ _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; n
 - [[decision-permisos-rutinas|Decisión de permisos para rutinas desatendidas]]
 - [[dominios-correo-buzon|Los dos dominios de correo de Armando son un solo buzón]]
 - [[element-entregas-responsable-uriel|De las entregas de Element el responsable es Uriel Vargas, no Armando. Element s]]
+- [[fede-ranero-ceo-draiver|Fede Ranero es CEO de Draiver.]]
 - [[fuera-semana-2-6|Armando fuera la semana del 2 al 6 de noviembre de 2026; no agendar juntas esa s]]
 - [[jornada-laboral-08|Jornada laboral de Armando: 08:30–19:00 CDMX]]
 - [[jose-duran-clientes-resguardo-lleva|Clientes de resguardo los lleva José Durán]]

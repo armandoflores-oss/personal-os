@@ -7,7 +7,7 @@ no_weave: true
 
 _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Generado por `scripts/weave.py`; no editar a mano._
 
-**33 cards**
+**36 cards**
 
 - [[24-sep-2026-quito|24 sep 2026: Armando quito el candado sobre ~/.claude/settings.json, asi que aho]]
 - [[a-1-razon-social-matriz|A-1 (razon social de la matriz UK para COGESA) descartada: solo vuelve a ser acc]]
@@ -16,11 +16,13 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[carta-responsiva-escribe-9-sep|Armando escribe hoy (9 sep 2026) a Julianna por la carta responsiva.]]
 - [[carta-responsiva-juliana-confirmo-puede|Juliana confirmó que sí se puede usar la carta responsiva: T-9 deja de estar esp]]
 - [[centauro-arranque-piloto-9|El arranque del piloto Centauro (9 sep 2026) no salió bien según Dani; queda dud]]
+- [[ftl-hauler-planner-estructura|FTL hauler planner, estructura comercial acordada con Nico (WhatsApp 1-dic-2026)]]
 - [[p-3-reunion-ocurrio-demo|P-3 cerrada: la reunion ya ocurrio y el demo se hizo en vivo, no hubo que grabar]]
 - [[p-4-modulo-n18-kevin|P-4 (modulo N18 con Kevin) descartada: no es accionable de Armando.]]
 - [[p-5-penske-corrections-history-demo|P-5 (corrections history de Penske) cerrada: el demo ya se hizo.]]
 - [[p-6-hauler-capacity-paloma|P-6 (hauler capacity) cerrada: Paloma lo resolvio en una reunion que no quedo gr]]
 - [[penske-sesion-dan-rizzo|Armando ya tuvo la sesión con Dan Rizzo sobre el caso Penske (antes del 13-sep-2]]
+- [[t-140-pendiente-mandar-ftl-propuesta|T-140 · Pendiente de Armando: mandar a FTL la propuesta del Hauler Planner; draf]]
 - [[t-22-manos-artur-contesta|T-22 quedó en manos de Artur: él le contesta a Paloma cómo llegan shipper, carri]]
 - [[t-23-element-paso-entender-scope|T-23 Element: el paso de Armando es entender el scope que quiere Carolina; la ej]]
 - [[t-23-element-rides-variable-fleet-2|T-23 (Element/Rides Variable Fleet) no tiene correo pendiente de respuesta: Arma]]
@@ -42,6 +44,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[t-45-re-poliza-cancelada|T-45 (Re: Poliza cancelada) cerrada: resuelta.]]
 - [[t-46-hilo-repse-accionable|T-46 descartada: en el hilo de REPSE no hay accionable de Armando. T-34 se queda]]
 - [[t-9-turbofin-siguiente-paso-dar|T-9: el siguiente paso es de Armando, dar seguimiento de la carta responsiva con]]
+- [[workshop-ftl-dinamarca-19|Workshop FTL en Dinamarca (19-20 ene 2027): van Armando y Artur a hacer el mapeo]]
 
 ---
 [[home|← Mapa]]

@@ -17,6 +17,11 @@ _Hub. Concentra la densidad de enlaces para que las cards sueltas se mantengan l
 - [[bca-grid-ftl-n03|En la grid de BCA FTL, N03 (AI Pricing Engine) no tiene NINGUNA fila HAVE: 2 ADA]]
 - [[penske-fede-nico-piden|Fede y Nico piden 'usar Penske' en la sesión BCA del 17-sep. Significa el caso c]]
 
+## Reglas que aplican
+
+- [[bca-deck-ftl-van|En el deck BCA/FTL sí van los fees discutidos con Nico (25-30k€ adaptación/días]]
+- [[bca-decks-aunque-equipo|En los decks para BCA (aunque esté el equipo tech del grupo) sí se dice que la a]]
+
 ## Gente
 
 - [[dan-rizzo|Dan Rizzo]]
