@@ -13,6 +13,7 @@
 - **T-135** Seguimiento con Mendel: ¿Hablamos hoy? - Congelen sus precios antes del 16 de diciembre.
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
+- **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
@@ -31,6 +32,7 @@
 - **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
 - **T-139** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
 - **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
+- **T-146** Seguimiento con Element: [EXT]Detalle traslado Noviembre 2026 - Element Armada
 
 ## Operación semanal y márgenes
 - **T-144** Seguimiento con Camb: Requerimiento: carga del Certificado de Sello Digital (CSD) de drivers
