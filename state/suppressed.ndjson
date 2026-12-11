@@ -3504,3 +3504,11 @@
 {"action": "enviar", "counterparty": "camb", "detail": "ya abierto en T-144", "item_id": "1a2621abda25a6ae", "reason": "duplicado", "source": "gmail", "subject": "Re: Requerimiento: carga del Certificado de Sello Digital (CSD) de drivers", "ts": "2026-12-10T23:47:16+00:00"}
 {"detail": "Te comparto el detalle de VINs que tengo como pendientes de pago.", "item_id": "1a2621a22e6f5903", "reason": "entregado", "source": "gmail", "subject": "Re: Estado de cuenta Diciembre 2026 - DRDQ", "ts": "2026-12-10T23:47:16+00:00"}
 {"detail": "", "item_id": "1a2620abdb01e6f3", "reason": "sin_compromiso", "source": "gmail", "subject": "Fwd: DRIVERDO – Diagnóstico de la operación", "ts": "2026-12-10T23:47:16+00:00"}
+{"action": "enviar", "counterparty": "zapata", "detail": "ya abierto en T-128", "item_id": "1a2628bddadf8463", "reason": "duplicado", "source": "gmail", "subject": "Re: MUSTANG | AZUL | 1FA6P8R0XT5504513", "ts": "2026-12-11T14:47:45+00:00"}
+{"action": "otro", "counterparty": "zapata", "detail": "ya abierto en T-136", "item_id": "1a262924406d1de0", "reason": "duplicado", "source": "gmail", "subject": "Re: TERRITORY | BLANCO PERLA | LJXBS5A38VYF09467", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "", "item_id": "1a262bc2f08f6a67", "reason": "sin_compromiso", "source": "gmail", "subject": "Respuesta automática: Draiver Logística NR Finance", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "", "item_id": "1a264239b19060ac", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: BANCO SANTANDER OE GOYA & GRUPO KAVAK", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "\\bwe could\\b", "item_id": "1a2642c3643737a3", "reason": "exploratorio", "source": "gmail", "subject": "BCA / Kavak: Thursday's deck", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "", "item_id": "1a264c37f1a2c213", "reason": "sin_compromiso", "source": "gmail", "subject": "FW: Broker atama mektubu", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "", "item_id": "1a2653f89de8a390", "reason": "sin_compromiso", "source": "gmail", "subject": "INVENTARIO DE UNIDADES FORD EN PATIO BARRAGÁN 11-12-2026", "ts": "2026-12-11T14:47:45+00:00"}
+{"detail": "", "item_id": "1a265662859d424f", "reason": "sin_compromiso", "source": "gmail", "subject": "Draiver Turkey – Ilker / Armando / Paloma", "ts": "2026-12-11T14:47:45+00:00"}

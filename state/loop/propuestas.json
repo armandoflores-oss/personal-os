@@ -21,15 +21,6 @@
   "vence": "2026-11-24T00:47:39+00:00",
   "vetada": true
  },
- "19521111dd3d": {
-  "code": "T-114",
-  "creada": "2026-12-10T00:46:17+00:00",
-  "degradada": null,
-  "evidencia": "Era crear 5 transportes 'para el lunes' y ya pasaron 20 días sin movimiento; ese lunes ya pasó y se tocó en una junta, pero nada confirma que se hayan creado.",
-  "firewalled": false,
-  "titulo": "Sin asignar: crear los 5 transportes para el lunes una vez verificado que los viajes de mañana terminan bien.",
-  "vence": "2026-12-13T00:46:17+00:00"
- },
  "2132c8b45832": {
   "code": "T-96",
   "creada": "2026-11-19T01:41:22+00:00",
@@ -43,21 +34,21 @@
  },
  "32c2942198ad": {
   "code": "T-117",
-  "creada": "2026-12-10T00:46:17+00:00",
+  "creada": "2026-12-11T00:42:49+00:00",
   "degradada": null,
-  "evidencia": "Son las notas automáticas de la 'Diaria Spain Launch' del 20-nov; 19 días sin movimiento y unas notas de junta rara vez piden respuesta.",
+  "evidencia": "20 días sin movimiento: eran las notas automáticas de la 'Diaria Spain Launch' del 20-nov; nada indica que sigas debiendo una respuesta, pero tampoco hay registro de que la diste.",
   "firewalled": false,
   "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
-  "vence": "2026-12-13T00:46:17+00:00"
+  "vence": "2026-12-14T00:42:49+00:00"
  },
  "42c0427b2108": {
   "code": "T-118",
-  "creada": "2026-12-10T00:46:17+00:00",
+  "creada": "2026-12-11T00:42:49+00:00",
   "degradada": null,
-  "evidencia": "Es un newsletter de Substack, no un correo que pida respuesta; lleva 16 días sin movimiento.",
+  "evidencia": "17 días sin movimiento y el remitente es un boletín de Substack, no una persona esperando respuesta; parece tarea creada por error de la ingesta.",
   "firewalled": false,
   "titulo": "Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
-  "vence": "2026-12-13T00:46:17+00:00"
+  "vence": "2026-12-14T00:42:49+00:00"
  },
  "4eef98d452a7": {
   "aplicada": "2026-10-13T15:09:10+00:00",
@@ -84,12 +75,12 @@
  },
  "8e183c69518e": {
   "code": "T-120",
-  "creada": "2026-12-09T00:43:04+00:00",
+  "creada": "2026-12-11T00:42:49+00:00",
   "degradada": null,
-  "evidencia": "Es un comentario en el doc de Revenue Forecast que pedía algo y no se ha movido en 14 días. Puede que ya esté atendido en el doc, pero no hay confirmación.",
+  "evidencia": "16 días sin movimiento desde que te mencionaron en el doc de Revenue Forecast; no hay registro de que lo atendiste ni de que alguien insistió.",
   "firewalled": false,
   "titulo": "Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...",
-  "vence": "2026-12-12T00:43:04+00:00"
+  "vence": "2026-12-14T00:42:49+00:00"
  },
  "98a19d836c49": {
   "aplicada": "2026-11-23T18:36:41+00:00",

@@ -1,0 +1,91 @@
+{
+ "fecha": "2026-12-10",
+ "abiertas": 21,
+ "candidatos": [
+  {
+   "task_id": "32c2942198ad",
+   "code": "T-117",
+   "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
+   "dominio": "reuniones-espana",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 20
+    }
+   ]
+  },
+  {
+   "task_id": "42c0427b2108",
+   "code": "T-118",
+   "titulo": "Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 17
+    }
+   ]
+  },
+  {
+   "task_id": "8e183c69518e",
+   "code": "T-120",
+   "titulo": "Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "sin_movimiento",
+     "dias": 16
+    }
+   ]
+  },
+  {
+   "task_id": "42709e1f4cb6",
+   "code": "T-137",
+   "titulo": "Responder a Turbofin: CONTRATO DRAIVER",
+   "dominio": "cotizaciones-operativo",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  },
+  {
+   "task_id": "ae735cc04013",
+   "code": "T-138",
+   "titulo": "Seguimiento con Element: DRIVERDO – Diagnóstico de la operación",
+   "dominio": "pipeline-estrategico",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 2
+    }
+   ]
+  },
+  {
+   "task_id": "3278d58814ef",
+   "code": "T-140",
+   "titulo": "Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico",
+   "dominio": "grandes-deals",
+   "evidencia": [
+    {
+     "tipo": "armando_lo_dijo",
+     "detalle": "Nicolas Ariza: Cobraria el fee para que pague el tiempo dedicado esos 2-3 dias / 25-30k y pondría un sistema de creditos por consumo de IA sobre hauler optimizer / Armando Flores: ",
+     "tokens": 3
+    }
+   ]
+  },
+  {
+   "task_id": "81274e841723",
+   "code": "T-143",
+   "titulo": "Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún",
+   "dominio": "pipeline-estrategico",
+   "evidencia": [
+    {
+     "tipo": "se_trato_en_junta",
+     "tokens": 4
+    }
+   ]
+  }
+ ]
+}
