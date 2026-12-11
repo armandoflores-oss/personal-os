@@ -1,0 +1,101 @@
+DRIVERDO – Diagnóstico de la operación - 2026/12/10 12:54 GMT-03:00 - Notes by Gemini (Spanish)
+
+# **✍️ Notas rápidas**
+
+## **DRIVERDO – Diagnóstico de la operación**
+
+dic 10, 2026
+
+[Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [Jorge Somera](mailto:jsomera@camb.mx) [Carlos Muñoz](mailto:carlos@camb.mx) [Andrea Brambila](mailto:andrea@camb.mx) [Juliana Turin](mailto:juliana.turin@draiver.com) [Michael Teixeira](mailto:michael.teixeira@draiver.com) [Cristhian Herrera](mailto:cristhian.herrera@draiver.com) <agustin.lardies@kavak.com> [~~Armando Flores~~](mailto:armando.flores@draiver.com)
+
+Estrategia fiscal analizó riesgos tributarios, con la recolección de sellos digitales definida como prioridad operativa.
+
+## **Recopilación de sellos y facturación de conductores**
+
+  - Andrea Brambila indicó que se requieren los reportes de Driver Pay para generar los layouts.
+  - Andrea Brambila señaló que cada sello recibido debe probarse para validar el funcionamiento de contraseñas.
+  - La propuesta contempla enfocar esfuerzos en la recolección de sellos para la facturación actual.
+
+## **Evaluación de modelos fiscales y riesgos regulatorios**
+
+  - Andrea Brambila expuso que ambos modelos fiscales requieren obligatoriamente las facturas de los conductores.
+  - Cristhian Herrera compartió la recomendación de Kavak sobre implementar un modelo de autofacturación ante el SAT.
+  - Andrea Brambila advirtió que operar como plataforma digital genera contingencias por pagos retroactivos ante el IMSS.
+  - La autofacturación puede generar quejas y resistencia entre los conductores por motivos de formalización fiscal.
+  - Juliana Turin solicitó analizar detalladamente los riesgos y diferencias de cada modelo fiscal antes de decidir.
+  - Andrea Brambila sugirió alinear los documentos legales para reflejar coherentemente la operación real del negocio.
+
+# **Notas completas**
+
+ dic 10, 2026
+
+## **DRIVERDO – Diagnóstico de la operación**
+
+Invitado [Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [Jorge Somera](mailto:jsomera@camb.mx) [Carlos Muñoz](mailto:carlos@camb.mx) [Andrea Brambila](mailto:andrea@camb.mx) [Juliana Turin](mailto:juliana.turin@draiver.com) [Michael Teixeira](mailto:michael.teixeira@draiver.com) [Cristhian Herrera](mailto:cristhian.herrera@draiver.com) <agustin.lardies@kavak.com> [~~Armando Flores~~](mailto:armando.flores@draiver.com)
+
+### **Resumen**
+
+Estrategia fiscal analizó riesgos tributarios, con la recolección de sellos digitales definida como prioridad operativa.
+
+**Configuración de plataforma y facturación**
+La plataforma de facturación se encuentra en fase de configuración requiriendo reportes para elaborar los formatos correspondientes. Se decidió dejar intactos los ejercicios fiscales anteriores para evitar alertas de auditoría.
+
+**Evaluación del modelo de negocio**
+Se analizó el dilema de operar como plataforma digital o empresa de servicios descartando la descentralización de la facturación. Ambas opciones exigen contar con los sellos de los conductores para deducir costos.
+
+**Estrategia de recolección de sellos**
+Se evaluó el modelo de autofacturación y sus riesgos fiscales concluyendo que se debe enfocar la campaña en la recolección de sellos. Las acciones inmediatas se concentrarán en completar los reportes pendientes.
+
+### **Decisiones**
+
+## **Acordada**
+
+  - **Envio de reportes de pago** Se acordó enviar los reportes de pago de los conductores hoy mismo para que el equipo externo comience a elaborar las tablas y los diseños correspondientes.
+
+### **Próximos pasos**
+
+  - \[Cristhian Herrera\] Enviar los reportes de Driver Pay: a Andrea Brambila hoy sin falta para que puedan empezar a generar las tablas y los layouts de facturación.
+  - \[Cristhian Herrera\] Dar seguimiento a operaciones para la recolección de sellos: y la campaña correspondiente con el fin de poder facturar los pagos de los conductores de septiembre y del resto del año.
+  - \[Andrea Brambila\] Reenviar el documento de análisis fiscal en inglés y español: a los participantes de la reunión detallando los riesgos, beneficios y requisitos de los modelos de plataforma digital y empresa de servicios.
+  - \[Andrea Brambila\] Hacer seguimiento por correo electrónico por las autorizaciones: pendientes de los conductores para poder emitir facturas a su nombre.
+  - \[Andrea Brambila\] Probar los sellos digitales y contraseñas: a medida que se vayan recibiendo y avisar al equipo de Driver si alguna contraseña o sello no funciona para contactar al conductor.
+  - \[Unassigned\] Analizar y definir internamente el modelo fiscal de negocio: entre operar como plataforma digital o empresa de servicios para determinar la asunción de riesgos ante el SAT y las obligaciones de seguridad social ante el IMSS.
+  - \[Unassigned\] Alinear los documentos legales y contratos: para asegurar consistencia entre la postura de servicio completo frente a los clientes y la relación de intermediación con los conductores según el modelo elegido.
+
+### **Detalles**
+
+**Apertura de la reunión y coordinación logística**: Gilberto Beledeli explicó a Juliana Turin la dinámica de la agenda para el ajuste de horarios, señalando que el horario original se modificó a la mañana a petición de Armando y, al no poder conectarse el personal de la firma de contabilidad/fiscal Camb, se reprogramó para el momento actual. Posteriormente se sumaron a la llamada Jorge Somera desde la Ciudad de México, Cristhian Herrera y Andrea Brambila (de Camb) (00:05:19). Durante el saludo inicial, Gilberto Beledeli formalizó su presentación como nuevo integrante del equipo de finanzas en Driver desde la semana pasada, trabajando a la par de Cristhian Herrera, y comentó que, aunque reside en Brasil y la materia fiscal resulta compleja, el contexto tributario guarda bastantes similitudes con el brasileño (00:07:13).
+
+-----
+
+**Estado de la plataforma de facturación y requerimiento de insumos**: Andrea Brambila de Camb informó que la plataforma para el proceso de facturación ya se encuentra en fase de configuración. Sin embargo, aclaró que se requiere que el equipo de Driver provea los reportes de Driver Pay para poder elaborar las tablas y los formatos (\*layouts\*) de facturación correspondientes. Adicionalmente, especificó la necesidad de recolectar los sellos digitales de los conductores (\*drivers\*) para realizar pruebas de validación de contraseñas y corregir de inmediato cualquier falla operativa con los usuarios (00:08:43). Cristhian Herrera asumió la responsabilidad de enviar dichos reportes de Driver Pay ese mismo día (00:10:06).
+
+-----
+
+**Estrategia fiscal para los ejercicios anteriores y proyectados (2024-2026)**: Cristhian Herrera y Andrea Brambila abordaron la situación de los ejercicios fiscales de 2024 y 2025. Andrea Brambila desaconsejó modificar, cancelar o reemitir comprobantes de esos años pasados, explicando que, aunque el sistema del SAT lo permita tecnológicamente, la cancelación masiva de facturas de ejercicios cerrados despierta alertas de auditoría detallada en el SAT y en autoridades locales (citando el ejemplo de revisiones cruzadas en Querétaro). La recomendación fiscal de Camb es dejar intactos 2024 y 2025 al haber pagado ya los impuestos correspondientes, enfocar los esfuerzos en recolectar sellos para regularizar al máximo el año 2026 y definir la estructura operativa en adelante (00:10:59).
+
+-----
+
+**Evaluación del modelo de negocio e intermediación frente al SAT**: Cristhian Herrera y Andrea Brambila analizaron el dilema del modelo de negocio de Driver. Cristhian Herrera expuso que, al percibir la totalidad del ingreso pagado por el cliente final, resulta complejo defender ante las autoridades tributarias que operan estrictamente como una plataforma tecnológica intermediaria (00:10:06) (00:19:47). Andrea Brambila detalló que existen dos vías: operar como plataforma digital o como empresa de servicios, pero advirtió que ninguna elimina totalmente los riesgos o contingencias fiscales (00:12:16). Si Driver optara por ser plataforma estricta (tipo Uber), el cliente final tendría que recibir múltiples facturas individuales de cada conductor más la factura del honorario de Driver, lo cual generaría una carga administrativa inasumible para el cliente. Gilberto Beledeli y Cristhian Herrera descartaron categóricamente la opción de descentralizar la facturación hacia el cliente (00:13:20).
+
+-----
+
+**Inclusión del modelo de autofacturación y referencia al caso Kavak**: Cristhian Herrera relató que sostuvo una reunión previa con el director de finanzas de la empresa Kavak, quien les compartió su experiencia tras haber superado tres auditorías del SAT (00:14:17). Kavak sugirió implementar un modelo de autofacturación para aquellos casos donde los vendedores o conductores no están dados de alta en el régimen fiscal adecuado o no emiten la factura. Según lo compartido por Kavak, la postura ante el SAT consiste en demostrar que la empresa intentó solicitar la factura y, al no obtenerla, procedió a la autofacturación (00:15:25). Andrea Brambila reconoció que al SAT le agrada ese esquema porque le facilita el cobro de contribuciones y la fiscalización, aunque advirtió que genera fricciones con los conductores al exponer su situación informal ante la autoridad tributaria, requiriendo además la firma previa de un convenio de autorización por parte del conductor (00:16:50).
+
+-----
+
+**Revisión técnica en inglés sobre los modelos fiscales e implicaciones en Seguridad Social (IMSS)**: Cristhian Herrera tradujo los puntos centrales para Juliana Turin, reiterando la postura de Camb sobre los riesgos de catalogarse como plataforma digital (00:19:47). Juliana Turin intervino cuestionando la diferencia estructural, señalando que Driver no es una empresa de transportes tradicional al no poseer flotilla de vehículos propia. Andrea Brambila aclaró que Driver actúa como intermediario logístico entre el cliente y el grupo de conductores, y enfatizó que, bajo cualquier esquema (plataforma digital o empresa de servicios), Driver necesita indispensablemente contar con la factura o el sello del conductor para poder deducir el costo del servicio (00:24:10) (00:36:47). Asimismo, Andrea Brambila alertó sobre una contingencia importante: si se autodefinen como plataforma digital, se activa la obligación retroactiva de pagar cuotas de seguridad social (IMSS) por los conductores (aprox. 8% según las escalas de ingresos), lo que implicaría asumir montos omitidos en el pasado (00:29:39).
+
+-----
+
+**Análisis comparativo de ventajas e ineficiencia de la opción de plataforma**: Ante la duda de Gilberto Beledeli sobre si calificar como plataforma brindaba ventajas en tasas de IVA o deducciones, Andrea Brambila explicó que actuando como empresa de servicios se obtiene exactamente el mismo crédito fiscal de IVA mediante las facturas de los conductores (00:35:38). Andrea Brambila recalcó que calificar como plataforma no exime a Driver de recolectar los sellos de los conductores, poniendo como ejemplo que Uber recopila los sellos de todos sus usuarios conductores (00:36:47) (00:40:36). Adicionalmente, Andrea Brambila aclaró que la facturación obtenida servirá operativamente para 2027 y años futuros si los sellos están validados y los contratos de autorización firmados (00:39:20).
+
+-----
+
+**Riesgos del proceso de autofacturación ante el SAT vs. Campaña de recolección de sellos**: Gilberto Beledeli preguntó sobre los trámites necesarios si decidieran enviar una carta o solicitud al SAT para la autofacturación. Andrea Brambila precisó que la negociación con el SAT no es un proceso rápido, sino que toma meses de reuniones y sustento documental (00:45:38). Además, advirtió que solicitar autofacturación masiva para conductores recurrentes levanta la sospecha ante la autoridad de por qué dichos trabajadores no están contratados como empleados directos. Andrea Brambila enfatizó que solicitar el sello digital a los conductores es una práctica estándar y común en la industria (empleada por Didi y Uber) (00:48:01). Por ello, aconsejó enfocar los recursos en la campaña de recolección de sellos con los conductores actuales y establecerlo como requisito obligatorio para nuevos ingresos (00:46:53) (00:49:18).
+
+-----
+
+**Compromisos de entrega y cierre de la sesión**: Cristhian Herrera y Gilberto Beledeli acordaron concentrar las acciones inmediatas en la recolección intensiva de sellos con el equipo de operaciones, completar la facturación de septiembre y enviar los archivos faltantes a Camb (00:41:41) (00:44:31). Gilberto Beledeli mencionó que Michael se encontraba con incapacidad médica (enfermo) entre el día anterior y el actual, pero garantizó el seguimiento a las entregas de información (00:49:18). Andrea Brambila se comprometió a enviar nuevamente el documento de análisis fiscal traducido a ambos idiomas (inglés y español) para la toma de decisión ejecutiva (00:31:01) (00:44:31). Finalmente, los participantes dieron por concluida la reunión tras confirmar sesiones de seguimiento posteriores (00:41:41) (00:49:18).
+
+[Nota de la rutina: la transcripción palabra por palabra no se copió aquí; este archivo contiene las notas completas de Gemini. Original: https://docs.google.com/document/d/1A4GoXYuWOqb9XBRqaBIu_5B5-6sMP-23aoGQPFJGlj4/edit]

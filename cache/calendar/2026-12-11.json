@@ -1,0 +1,52 @@
+[
+  {
+    "start": "2026-12-11",
+    "summary": "Pendientes por cerrar: FTL, Tesla, boletos Dinamarca, Edenred, Mercado Libre",
+    "attendees": []
+  },
+  {
+    "start": "2026-12-11T08:30:00-06:00",
+    "summary": "Diaria Spain Launch",
+    "attendees": ["daniel.escribano@draiver.com", "armando.flores@driverdo.com", "artur.morais@draiver.com"]
+  },
+  {
+    "start": "2026-12-11T09:30:00-06:00",
+    "summary": "Daily Huddle - Ops MX",
+    "attendees": ["uriel.vargas@driverdo.com", "cristian.arizmendi@driverdo.com", "julia.diaz@draiver.com", "armando.flores@driverdo.com", "diego.diaz@draiver.com", "camila.flores@draiver.com", "jose.duran@driverdo.com"]
+  },
+  {
+    "start": "2026-12-11T10:00:00-06:00",
+    "summary": "MX Marketplace",
+    "attendees": ["rodrigo.trevino@draiver.com", "armando.flores@driverdo.com", "paulo.ferrato@driverdo.com", "alinefidencio@draiver.com", "camila.flores@driverdo.com", "julia.diaz@draiver.com", "cristian.arizmendi@driverdo.com", "julia.ivonne@live.com.mx"]
+  },
+  {
+    "start": "2026-12-11T10:30:00-06:00",
+    "summary": "catch up Julia",
+    "attendees": ["julia.diaz@draiver.com", "armando.flores@driverdo.com"]
+  },
+  {
+    "start": "2026-12-11T11:00:00-06:00",
+    "summary": "All Hands - Ops MX",
+    "attendees": ["uriel.vargas@draiver.com", "gerardo.acosta@draiver.com", "cristian.arizmendi@driverdo.com", "julia.diaz@draiver.com", "armando.flores@driverdo.com", "diego.diaz@draiver.com", "jose.duran@draiver.com"]
+  },
+  {
+    "start": "2026-12-11T11:00:00-06:00",
+    "summary": "Facturas Spain",
+    "attendees": ["artur.morais@driverdo.com", "kevin.burke@draiver.com", "daniel.escribano@draiver.com", "armando.flores@driverdo.com"]
+  },
+  {
+    "start": "2026-12-11T13:00:00-06:00",
+    "summary": "Mexico Tax Issues - Catchup with Armando",
+    "attendees": ["gilberto.beledeli@draiver.com", "armando.flores@driverdo.com", "juliana.turin@draiver.com", "cristhian.herrera@draiver.com", "rafael.andrade@draiver.com", "julia.diaz@draiver.com"]
+  },
+  {
+    "start": "2026-12-11T14:00:00-06:00",
+    "summary": "Mexico - Back Office",
+    "attendees": ["jaqueline.sanches@draiver.com", "juliana.turin@driverdo.com", "armando.flores@driverdo.com", "rafael.andrade@driverdo.com", "cristhian.herrera@draiver.com", "julia.diaz@draiver.com", "michael.teixeira@draiver.com", "gilberto.beledeli@draiver.com"]
+  },
+  {
+    "start": "2026-12-11T15:00:00-06:00",
+    "summary": "MX Finance review - weekly",
+    "attendees": ["julia.diaz@draiver.com", "marcelo.trevino@driverdo.com", "armando.flores@driverdo.com", "cristhian.herrera@draiver.com", "paulo.ferrato@draiver.com"]
+  }
+]

@@ -1,13 +1,77 @@
 Daily Huddle - Ops MX - 2026/12/08 09:29 CST - Notes by Gemini
+
+# **✍️ Quick notes**
+
+## **Daily Huddle - Ops MX**
+
 Dec 8, 2026
-Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
 
-Summary
-System checks preceded driver restriction reviews and workflow submissions and profitability metric evaluations. (Gemini notes are low quality / partly garbled.)
-- Jotform utilized for e-commerce driver submissions; driver ID fields verified for system records.
-- MCP integration reviewed; WhatsApp channels discussed for driver contacts.
-- Jose Duran raised concerns regarding driver red flags; Cristian addressed local restrictions concerning drivers.
-- Cristian analyzed profitability per client metrics for gig economy companies.
+[Uriel Vargas](mailto:uriel.vargas@driverdo.com) [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <camila.flores@draiver.com> [Jose Duran](mailto:jose.duran@driverdo.com) [Gerardo Acosta](mailto:gerardo.acosta@kavak.com)
 
-Next steps
-No suggested next steps were found for this meeting.
+System checks preceded driver restriction reviews and workflow submissions and profitability metric evaluations.
+
+## **Driver submissions and ID configuration**
+
+  - Jotform utilized for e-commerce driver submissions.
+  - Driver ID fields verified for system records.
+
+## **Platform tools and communication channels**
+
+  - MCP integration reviewed during the session.
+  - WhatsApp communication channels discussed for driver contacts.
+
+## **Client profitability and gig economy**
+
+  - Cristian analyzed profitability per client metrics for gig economy companies.
+  - Payment items and peso currency references were discussed regarding Facebook.
+
+## **Next steps**
+
+*No suggested next steps were found for this meeting.*
+
+# **Full notes**
+
+ Dec 8, 2026
+
+## **Daily Huddle - Ops MX**
+
+Invited [Uriel Vargas](mailto:uriel.vargas@driverdo.com) [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <camila.flores@draiver.com> [Jose Duran](mailto:jose.duran@driverdo.com) [Gerardo Acosta](mailto:gerardo.acosta@kavak.com)
+
+Attachments [Daily Huddle - Ops MX](https://calendar.google.com/calendar/event?eid=dm8wYWYwdjNqcDVva3FuM2c2N2lpMmhrbjVfMjAyNjEyMDhUMTUxNTAwWiBqdWxpYS5kaWF6QGRyYWl2ZXIuY29t) [Notes by Gemini](https://docs.google.com/document/d/19QZLS3Jc11L8DmOXEy6e7W4470DLZplNcfzD4FQtmc0/edit?usp=meet_tnfm_calendar)
+
+### **Summary**
+
+System checks preceded driver restriction reviews and workflow submissions and profitability metric evaluations.
+
+**Driver Red Flags Review**
+Concerns regarding driver red flags prompted discussions about local restrictions and Luna Middle East operations. Participants analyzed workflow submissions using JotForm and examined employee engagement metrics.
+
+**Driver Identification Management**
+Field usage for driver identification was explained alongside coordination through WhatsApp. Google systems were refreshed and contact details verified to ensure proper setup.
+
+**Profitability and Timeline Considerations**
+Profitability per client metrics were evaluated with reference to gig economy companies and chart inputs. Facebook platforms and payment items in pesos concluded the session.
+
+### **Details**
+
+**Connection Setup and MCP Review**: Uriel Vargas, Diego Diaz, and Julia Diaz initiate the meeting by verifying system connections and discussing MCP components. Following these preliminary checks, the participants organize and formally begin the session.
+
+-----
+
+**Driver Red Flags and Local Restrictions**: Jose Duran raises concerns regarding driver red flags during the discussion. Subsequently, Cristian Arizmendi addresses local restrictions concerning drivers, references Luna Middle East, and notes that an hour has elapsed in the meeting.
+
+-----
+
+**JotForm and E-Commerce Submissions**: Julia Diaz brings up JotForm and e-commerce submissions during the workflow review. Cristian Arizmendi then discusses employee engagement and examines the JotForm link forms and driver ID requirements.
+
+-----
+
+**Driver ID Management and System Refresh**: Cristian Arizmendi explains the field usage for driver identification and mentions Eric Martinez, while Julia Diaz coordinates via WhatsApp. Finally, Cristian Arizmendi suggests refreshing Google and verifying contact details, closing with a reference to MCP and a 10-minute timeframe.
+
+-----
+
+**Profitability and Gig Economy Considerations**: Cristian Arizmendi brought up the metric of profitability per client and referenced gig economy companies during the discussion, while Julia Diaz participated with chart input and feedback.
+
+-----
+
+**Timeline, Platform, and Payment References**: Cristian Arizmendi mentioned the months of October and August alongside references to Facebook and payment items involving pesos, while Julia Diaz responded with conversational acknowledgments and closing remarks.

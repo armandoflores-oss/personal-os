@@ -1,0 +1,127 @@
+Weekly Kavak / Draiver Leaders - 2026/12/09 12:59 CST - Notes by Gemini
+
+# **✍️ Notas rápidas**
+
+## **Weekly Kavak / Draiver Leaders**
+
+dic 9, 2026
+
+[Fede Ranero](mailto:fede.ranero@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) <josue.luevano@kavak.com> [Gerardo Acosta](mailto:gerardo.acosta@kavak.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <aristides.calvani@kavak.com> <jose.reyes.r@kavak.com> [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com)
+
+Revisión de volúmenes operativos y control de dry run con análisis financiero
+
+## **Volumen operativo y tendencias de movimientos**
+
+  - El volumen de noviembre superó los 9,272 movimientos, manteniéndose por debajo de octubre y agosto.
+  - La semana pasada registró menor actividad debido a un cierre temprano por posada y por contingencia.
+  - El backlog se mantiene controlado por debajo de 170 unidades a pesar de las intermitencias operativas.
+
+## **Indicadores de dry run y costos operativos**
+
+  - El dry run se redujo al 2.3% gracias a la revisión de la ubicación de estacionamiento de autos.
+  - El costo por entrega se mantiene en 400 pesos por la operación de rutas interestatales más largas.
+  - El precio local por entrega disminuyó a 223 pesos durante la última semana.
+
+## **Seguimiento y desempeño de operaciones regionales**
+
+  - Monterrey registra el porcentaje más alto de dry run, requiriendo reuniones diarias para mejorar indicadores.
+  - Querétaro, Mérida y Tabasco reciben un seguimiento operativo cercano para alinear indicadores y números.
+
+## **Evolución del proyecto Kavak Element**
+
+  - El proyecto Kavak Element alcanzó 71 unidades entregadas de 86 solicitudes registradas en noviembre.
+  - Las unidades manejadas en el proyecto corresponden principalmente a vehículos utilitarios de particulares.
+
+## **Cierres financieros y administrativos mensuales**
+
+  - José Luis Reyes Reyes encabeza la fase final del cierre financiero correspondiente a octubre.
+  - El cierre de noviembre presenta retrasos operativos debido a validaciones manuales pendientes en el proceso.
+
+# **Notas completas**
+
+ dic 9, 2026
+
+## **Weekly Kavak / Draiver Leaders**
+
+Invitado [Fede Ranero](mailto:fede.ranero@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) <josue.luevano@kavak.com> [Gerardo Acosta](mailto:gerardo.acosta@kavak.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <aristides.calvani@kavak.com> <jose.reyes.r@kavak.com> [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com)
+
+### **Resumen**
+
+Revisión de volúmenes operativos y control de dry run con análisis financiero
+
+**Volúmenes y dry run**
+Noviembre registró 8600 movimientos debido a días festivos y contingencias ambientales. El dry run se mantuvo controlado en un 2.3 por ciento tras revisiones de ubicaciones.
+
+**Kavak Element y costos**
+El proyecto Kavak Element entregó 76 unidades buscando escalar la operación a 300 vehículos. El costo por entrega se mantuvo alrededor de 400 pesos por rutas interestatales largas.
+
+**Cierres financieros y operaciones**
+El cierre de octubre presentó retrasos por integraciones técnicas ajenas a operaciones. Se discutieron los tiempos de entrega de noviembre y la gestión de contingencias ambientales.
+
+### **Decisiones**
+
+## **Requiere más debate**
+
+  - **Evaluación de horarios nocturnos por rezago** Se aplazó la definición sobre la extensión de horarios u operación nocturna hasta que el volumen de rezago supere las 170 o 180 unidades.
+
+### **Próximos pasos**
+
+## **Diego Diaz**
+
+  - **Comprar el boleto de avión para Pedro** con el fin de que llegue mañana a las 7 a. m. a Monterrey y apoye en los movimientos locales de Monterrey a Guadalajara.
+
+## **Gerardo Acosta Romero**
+
+  - **Reunirse con Julio Sulaik** para evaluar la extensión del horario operativo hasta las 10 p. m. en todos los hubs y poder mover las unidades rezagadas por la contingencia ambiental.
+
+## [**Armando Flores**](mailto:armando.flores@driverdo.com)
+
+  - **Confirmar el modelo operativo de Kavak Element** con Ricky o Ivana para aclarar si las unidades utilitarias se están comprando directamente o subastando e informar a Fede Ranero.
+
+## [**Julia Diaz**](mailto:julia.diaz@draiver.com)
+
+  - **Revisar los costos de octubre** de forma rápida una vez que los entregue el equipo de Jose Luis Reyes Reyes para enviarlos a facturar y completar el proceso.
+  - **Compartir la actualización semanal de operaciones** con el equipo durante la próxima semana sobre el avance en las regiones y el proyecto Kavak Element.
+  - **Dar seguimiento con Marcelo al cierre de noviembre** para revisar las validaciones manuales pendientes, ofrecer apoyo y agilizar la entrega del archivo de costos.
+
+## **Jose Luis Reyes Reyes**
+
+  - **Procesar el archivo de cierre de noviembre** tan pronto como el equipo de Draver le comparta la información correspondiente.
+
+## **Sin asignar**
+
+  - **Compartir el estatus de los pagos por chat** para mantener visibilidad sobre quién tiene cada pendiente y acelerar los tiempos del proceso administrativo.
+  - **Entender las validaciones manuales de Marcelo** para evaluar si el equipo operativo puede asumir el envío directo del archivo de noviembre a finanzas y evitar retrasos futuros.
+  - **Medir y rastrear los tiempos de cada PO y cierre mensual** estableciendo metas claras para monitorear su evolución y reducir los retrasos en los procesos de facturación y pagos.
+
+### **Detalles**
+
+**Volúmenes de Movimientos y Tendencias Mensuales**: Julia Diaz presentó las cifras de movimientos, indicando que en noviembre se registraron más de 8,600 movimientos, una cantidad menor a los 9,272 de octubre y a los más de 9,500 de agosto. La disminución se debió a los diversos puentes festivos de noviembre y a una disrupción el martes por el cierre anticipado debido a la posada de Kavak. Asimismo, la contingencia ambiental afectó los volúmenes, reduciendo los movimientos del jueves en casi 100 unidades frente a un día normal, aunque el fin de semana permitió una recuperación parcial.
+
+-----
+
+**Control del Indicador de Dry Run y Gestión por Regiones**: Julia Diaz reportó que el dry run se mantiene controlado en un 2.3%, bajando desde más de 15% gracias a las revisiones de las ubicaciones de estacionamiento realizadas junto con el equipo de verificaciones. Para atender a las demás regiones que impactan en los indicadores, se implementó un seguimiento cercano en cinco zonas, destacando a Monterrey con el dry run más alto y retos operativos por cierres y aperturas de hops. En Querétaro, Mérida y Tabasco se establecieron reuniones diarias y retroalimentación con los equipos locales, mientras que con Guadalajara se iniciarán conversaciones.
+
+-----
+
+**Análisis del Dry Run de Verificaciones y Costos por Entrega**: Julia Diaz explicó que el dry run de verificaciones se concentra en unidades en movimiento que no se ubican en los estacionamientos, principalmente en Monterrey, Cuernavaca, San Ángel y Lerma. El costo por entrega se mantuvo alrededor de 400 pesos tras un pico de 445 pesos el 26 de octubre, afectado por rutas interestatales más largas hacia destinos como Sinaloa, Sonora, Guadalajara, Tabasco y Puebla, a pesar de que el precio por milla se mantuvo estático. El precio local disminuyó de 249 a 223 pesos en la última semana.
+
+-----
+
+**Rendimiento de Operaciones durante los Fines de Semana**: Julia Diaz señaló que el fin de semana pasado tuvo un buen volumen de movimientos y una respuesta favorable de los drivers para mitigar el rezago causado por la contingencia, operando el domingo con 17 drivers propios y 8 externos, manteniendo un promedio de tres movimientos por driver.
+
+-----
+
+**Crecimiento y Modelo Operativo del Proyecto Kavak Element**: Julia Diaz expuso que el proyecto Kavak Element experimentó un repunte en noviembre con 76 unidades entregadas de 86 solicitudes de listado. Armando Flores indicó que se busca escalar la operación a 300 unidades mediante la compra directa de inventario de vehículos utilitarios a clientes y corporativos, lo que añade complejidad logística pero incrementa el volumen. Fede Ranero y Armando Flores discutieron la viabilidad de replicar este modelo de remarketing y posible financiamiento con socios como Meli.
+
+-----
+
+**Estado de los Cierres Financieros de Octubre y Noviembre**: Jose Luis Reyes Reyes señaló que se encuentra en la fase final del cierre de octubre, el cual presentó retrasos debido a integraciones técnicas ajenas al equipo de operaciones, mientras que el cierre de noviembre fue entregado a finanzas por parte del equipo de Julia Diaz.
+
+-----
+
+**Gestión de Contingencias Ambientales y Horarios de Operación**: Gerardo Acosta Romero advirtió que las contingencias ambientales han afectado la operación, generando un desbalance donde 100 unidades viajan hacia Lerma 1 frente a solo 20 que van hacia Ciudad de México, por lo que propuso ofrecer bonos opcionales para reajustar las rutas y evitar rezagos. Además, Gerardo Acosta Romero indicó que se reunirá con Julio Sulaik para evaluar la ampliación del horario de operación en los hops hasta las 10 de la noche, manteniendo el backlog controlado por debajo de las 170 o 180 unidades.
+
+-----
+
+**Seguimiento y Tiempos en el Cierre de Procesos Financieros**: Fede Ranero expresó su desacuerdo con los tiempos de entrega del archivo de noviembre al 9 de diciembre, solicitando establecer métricas y un seguimiento estricto de cada proceso para evitar retrasos operativos. Julia Diaz acordó revisar con Marcelo la posibilidad de agilizar las validaciones manuales pendientes en dicho archivo.

@@ -1,0 +1,111 @@
+Diaria Spain Launch - 2026/12/10 08:30 CST - Notes by Gemini
+
+# **✍️ Notas rápidas**
+
+## **Diaria Spain Launch**
+
+dic 10, 2026
+
+[Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) [Artur Morais](mailto:artur.morais@draiver.com)
+
+Revisión de la facturación de Harman con evaluación de candidatos y configuración en Salesforce
+
+## **Facturación y discrepancias con Harman**
+
+  - Daniel Escribano indicó que la factura de noviembre de Harman está aprobada, pero persiste un desacuerdo sobre el IVA.
+  - Harman solicita que los proveedores asuman la deducción del IVA de los tickets de combustible.
+  - El volumen actual de transportes de Harman es bajo y genera 0 € de beneficio por sobrecostes logísticos.
+  - Armando Flores propuso evaluar un proceso de facturación específico para Harman dado su potencial de cuenta empresarial.
+
+## **Negociaciones financieras con BCA**
+
+  - Las fechas tentativas para la reunión con el equipo de BCA continúan fijadas para el 19 y 20 de enero.
+
+## **Evaluación de candidatos en el proceso de selección**
+
+  - Daniel Escribano y Armando Flores descartaron al candidato André por su inestable historial laboral que representa un riesgo.
+  - Los entrevistadores rechazaron al candidato Sergio por requerir soporte de visado y mostrar deficiencias en la geografía española.
+  - El candidato Luca Misiruski fue evaluado sin pasar por el filtro previo establecido con Daniel Escribano.
+
+## **Adaptación del sistema de facturación para conductores y empresas**
+
+  - Artur Morais y Daniel Escribano analizaron modificar Salesforce para incluir el CIF y asociar múltiples conductores a una empresa.
+  - Los porcentajes de retención legalmente aplicables son el 0%, el 7% para el primer año y el 15% habitual.
+
+# **Notas completas**
+
+ dic 10, 2026
+
+## **Diaria Spain Launch**
+
+Invitado [Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) [Artur Morais](mailto:artur.morais@draiver.com)
+
+### **Resumen**
+
+Revisión de la facturación de Harman con evaluación de candidatos y configuración en Salesforce
+
+**Facturación y tratamiento del IVA**
+Discusión sobre los problemas con el IVA en los tickets de combustible del cliente. Se evaluó la viabilidad de modificar el formato de facturación automatizado.
+
+**Evaluación de perfiles de candidatos**
+Revisión de los perfiles de varios candidatos para el puesto vacante. Se descartaron opciones por antecedentes de inestabilidad laboral y requisitos de visado.
+
+**Modelos fiscales y Salesforce**
+Análisis de los modelos legales de retención aplicables a autónomos. Se acordó añadir campos específicos en el sistema para mejorar la facturación corporativa.
+
+### **Decisiones**
+
+## **Requiere más debate**
+
+  - **Revisión del proceso de facturación para Harman** Se acordó consultar con Finout y evaluar el volumen de Harman antes de modificar el proceso de facturación de tiquetes de combustible.
+
+## **Acordada**
+
+  - **Aplicación de retención predeterminada a autónomos** Se acordó aplicar por defecto la retención del 15% a los conductores autónomos y modificarla únicamente a solicitud expresa del conductor.
+
+### **Próximos pasos**
+
+  - \[Daniel Escribano\] Hablar con Pablo sobre la facturación de suplidos: para evaluar la posibilidad de desgravar el IVA de los tickets de combustible en lugar de que lo haga Harman.
+  - \[Daniel Escribano\] Reunirse con Lucía de Harman: para negociar el envío de un volumen real y rentable de transportes antes de implementar cambios personalizados en el sistema de facturación y ofrecer capacitación sobre la plataforma para la nueva empleada.
+  - \[Daniel Escribano\] Consultar con el proveedor de seguros sobre el uso del CIF: para confirmar si la automatización en Salesforce permite asegurar matrículas a nombre de una empresa utilizando el CIF en lugar del DNI.
+  - \[Daniel Escribano\] Verificar los datos de noviembre para el town hall: corrigiendo específicamente la cifra errónea de 200 movimientos en marketplace vehículo y validando la presentación con Armando.
+  - \[Artur Morais\] Modificar la factura de octubre de Harman: para separar el IVA del suplido de combustible de 40 € y enviarla a Daniel y Armando para su validación.
+  - \[Artur Morais\] Preparar los temas de facturación para la reunión con Kevin: planteando las complejidades de los modelos de retención y los campos de identificación para conductores y empresas.
+  - \[Armando Flores\] Confirmar las fechas de la reunión de BCA: avisando a Artur hoy por la tarde o noche si se mantienen las fechas tentativas del 19 y 20 de enero para que pueda gestionar la compra de sus boletos.
+  - \[Armando Flores\] Escribir a Jacki sobre el proceso de selección: para averiguar por qué le asignó directamente la entrevista con el candidato Luca Misiruski sin haberlo pasado primero por Daniel.
+  - \[Unassigned\] Verificar con Kevin las opciones de facturación en Salesforce: evaluando si es posible desglosar el IVA de los suplidos en el sistema y crear campos nuevos para el CIF, el nombre de la empresa y el modelo de facturación.
+  - \[Unassigned\] Definir un proceso de alerta para el cambio de retención de conductores: solicitando documentación al conductor cuando pida el 7% del primer año y programando un recordatorio para revertir la retención al 15% al cumplirse el plazo.
+
+### **Detalles**
+
+**Discusión sobre la factura de Harman y el tratamiento del IVA en los tickets de combustible**: Daniel Escribano y Artur Morais discuten un mensaje recibido de Harman, donde autorizan el pago de una factura tras revisar los transportes con Cristina, pero expresan su preocupación por el IVA de los tickets de combustible, solicitando que el proveedor desglose y absorba dicho impuesto. Armando Flores confirma que contablemente el cobro de un ticket con IVA más un recargo adicional de IVA es incorrecto, aclarando que el modelo actual emite facturas con servicios y suplidos sin duplicar impuestos (00:00:47). Daniel Escribano señala que en Draimy el procedimiento era similar y que a Harman le resulta engorroso gestionar los tickets individualmente para su desgravación fiscal, por lo que planea consultarlo con Pablo (00:03:06).
+
+-----
+
+**Viabilidad técnica de modificar el formato de facturación para clientes en Salesforce y Finout**: Daniel Escribano y Artur Morais evalúan la posibilidad de adaptar el sistema automatizado en Salesforce para generar un formato de facturación específico para Harman, lo cual requeriría desglosar el IVA de los suplidos. Armando Flores sugiere que dicho desglose debería realizarse al momento de cargar el suplido en la aplicación (00:04:21). Daniel Escribano rechaza la creación de protocolos distintos para un solo cliente a menos que este proporcione un volumen real de operaciones, destacando que los transportes actuales para Harman generan cero beneficios, registran altas tasas de cancelación y se sitúan en ubicaciones remotas de Zaragoza (00:05:28).
+
+-----
+
+**Estrategia de reunión con el cliente y gestión de pagos pendientes**: Daniel Escribano planea reunirse con Lucía de Harman para exigir un volumen real de transporte y ofrecer apoyo en la formación del personal nuevo (00:07:56). Artur Morais detalla que el conflicto actual se centra en un suplido de 40 euros correspondiente a octubre, dado que la factura de noviembre ya fue aprobada. Armando Flores propone enviar una factura independiente para los suplidos o delegar el proceso en Finout para que modifiquen la factura según los requerimientos del cliente, aunque Artur Morais advierte sobre la complejidad de realizar modificaciones manuales fuera del sistema automatizado (00:08:55).
+
+-----
+
+**Comparativa de procesos de facturación internacional y consolidación del proceso manual**: Armando Flores comenta que en México operan formatos de facturación específicos para cuentas grandes debido a exigencias particulares, mientras que en Brasil y Estados Unidos los volúmenes y procesos varían (00:11:13). Artur Morais advierte que alterar el flujo automatizado para un volumen reducido de Harman genera complejidad operativa y riesgos de errores contables manuales (00:12:13). Armando Flores concluye que no se debe perder un cliente por este motivo y sugiere aplicar un proceso manual específico para Harman, condicionado a que incrementen su volumen de operaciones, evaluando además posibles restricciones legales similares a las de México con la venta y facturación de combustibles (00:13:28).
+
+-----
+
+**Evaluación de candidatos y gestión de visados de trabajo**: Armando Flores y Daniel Escribano revisan los perfiles de los candidatos André y Sergio enviados por Jacki (00:17:42). Descartan a André debido a antecedentes de inestabilidad laboral mencionados en sus empleos previos, identificándolo como un perfil problemático a mediano y largo plazo (00:19:35) (00:21:31). Respecto a Sergio, aunque demuestra buen dominio geográfico y manejo de casos prácticos con Google Maps, se descarta debido a que requiere patrocinio de visa de estudiante, lo que implica responsabilidades legales y la necesidad de justificar la contratación frente a la disponibilidad de personal local cualificado (00:20:40).
+
+-----
+
+**Coordinación del proceso de selección y revisión de nuevos perfiles**: Daniel Escribano cuestiona la alteración del proceso de recursos humanos acordado tras recibir candidatos fuera de los filtros habituales durante días festivos (00:25:14). Armando Flores explica que la presión ejercida por la visita de Rafa motivó a Jacki a acelerar el envío de perfiles. Posteriormente, evalúan un nuevo candidato llamado Luca Misiruski, con experiencia en la gestión operativa y administrativa de flotas de Amazon en Arval, destacando su capacidad para trabajar bajo alta exigencia y estrés operativo, aunque se señala que la mayoría de los postulantes son extranjeros y escasean los perfiles españoles para el puesto (00:27:58) (00:30:27).
+
+-----
+
+**Modelos de facturación para autónomos y configuración de sistemas con Kevin**: Artur Morais y Daniel Escribano revisan los modelos legales de facturación aplicables a autónomos junto con Kevin, identificando las opciones del 0 por ciento por módulos anuales, del 7 por ciento para el primer año y del 15 por ciento como tarifa habitual, descartando la del 1 por ciento por su nulo uso (00:31:47). Acuerdan que sea el conductor quien comunique su condición de primer año para aplicar la retención del 7 por ciento, estableciendo alertas en el sistema (00:32:48). Asimismo, discuten la automatización de los campos de identificación fiscal, incluyendo NIF, CIF y carnet de conducir en Salesforce, para asegurar que los seguros de los vehículos y la generación de facturas corporativas funcionen correctamente sin fallos de validación (00:34:19).
+
+-----
+
+**Estructura de datos empresariales en Salesforce y revisión de métricas para la reunión general**: Artur Morais y Daniel Escribano acuerdan añadir un campo específico en el sistema para el nombre de la empresa y el CIF, permitiendo asociar múltiples conductores independientes a una misma entidad jurídica y automatizar la facturación corporativa de forma estructurada (00:36:41). Daniel Escribano presenta los datos numéricos de noviembre sobre facturación e ingresos para la próxima reunión general de la empresa, comprometiéndose a verificar una discrepancia en el indicador de vehículos de marketplace antes de la presentación (00:38:58).
+
+[Nota de la rutina: la transcripción palabra por palabra no se copió aquí; este archivo contiene las notas completas de Gemini. Original: https://docs.google.com/document/d/1HRXzpWiM97nvfA7zCF5A4SL-j4nS_-KLT_Y66eACa8U/edit]

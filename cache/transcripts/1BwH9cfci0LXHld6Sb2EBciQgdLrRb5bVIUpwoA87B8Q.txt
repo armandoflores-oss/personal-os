@@ -1,12 +1,36 @@
 Daily Huddle - Ops MX - 2026/12/09 09:32 CST - Notes by Gemini
-Dec 9, 2026
-Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
 
-Summary
-Application parameters reviewed with vehicle operations and media event coordination addressed. (Gemini notes are low quality / largely garbled.)
-- Driver and application parameters: Cristian Arizmendi discussed application conditions and driver-related metrics; Jose Duran brought up notification settings.
-- Personnel and event coordination: scheduling and details for an upcoming media summit; communication via WhatsApp.
-- Vehicle operations involving Tesla units were discussed.
+# **Notes**
 
-Next steps
-None listed.
+ Dec 9, 2026
+
+## **Daily Huddle - Ops MX**
+
+Invited [Uriel Vargas](mailto:uriel.vargas@driverdo.com) [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <camila.flores@draiver.com> [Jose Duran](mailto:jose.duran@driverdo.com) [Gerardo Acosta](mailto:gerardo.acosta@kavak.com)
+
+Attachments [Daily Huddle - Ops MX](https://calendar.google.com/calendar/event?eid=dm8wYWYwdjNqcDVva3FuM2c2N2lpMmhrbjVfMjAyNjEyMDlUMTUxNTAwWiBqdWxpYS5kaWF6QGRyYWl2ZXIuY29t) [Notes by Gemini](https://docs.google.com/document/d/19QZLS3Jc11L8DmOXEy6e7W4470DLZplNcfzD4FQtmc0/edit?usp=meet_tnfm_calendar)
+
+### **Summary**
+
+Application parameters reviewed with vehicle operations and media event coordination addressed.
+
+**Driver and Application Parameters**
+Application conditions and driver metrics were reviewed with input on notification settings. Discussions included specific regional references.
+
+**Personnel and Event Coordination**
+Clothing references and scheduling details were coordinated for an upcoming media summit. Communication methods were established among the participants.
+
+**Vehicle Operations and Media**
+Vehicle operations involving Tesla units were discussed alongside quarantine conditions. The session concluded with final remarks and farewells.
+
+### **Details**
+
+**Driver and Application Parameters**: Cristian Arizmendi discussed application conditions and driver-related metrics with input from Julia Diaz, Uriel Vargas, and Jose Duran. Jose Duran also brought up notification settings and mentioned Mexico during the initial discussion.
+
+-----
+
+**Personnel and Event Coordination**: Uriel Vargas, Jose Duran, Diego Diaz, and Julia Diaz discussed clothing references, scheduling, and event details involving individuals named Ramirez, Marco, Armando, Heidi, Rafael, and Armando Harrison. The participants also referenced communication via WhatsApp and preparations for a media summit.
+
+-----
+
+**Vehicle Operations and Media References**: Uriel Vargas, Diego Diaz, Julia Diaz, Jose Duran, and Cristian Arizmendi touched upon vehicle operations involving Tesla and other vehicles, alongside quarantine conditions and media entities such as Continental Aluna Noticia. Diego Diaz and Julia Diaz subsequently coordinated closing remarks and farewells to conclude the session.
