@@ -2034,6 +2034,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "732389ce4a4a": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-147",
+  "counterparty": "edenred",
+  "created": "2026-12-11T23:47:03+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Reunión de Microsoft Teams\nUnirse: https://teams.microsoft.com/meet/3968057448480269?p=88twaSJ7sFLbL6Nj7I\nId.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a26767e2f58a610",
+  "status": "open",
+  "task_id": "732389ce4a4a",
+  "title": "Responder a Edenred: AVANCES DRAIVER - EDENRED",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "73f11825b541": {
   "action": "enviar",
   "applied": false,

@@ -14,6 +14,7 @@
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
 - **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
+- **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
