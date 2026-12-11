@@ -7,9 +7,10 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**48 cards**
+**49 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
+- [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
 - [[avasa-monto-t-32|Corrige el monto de T-32, que quedó truncado por un error de captura: el pago de]]
 - [[bca-deck-ftl-van|En el deck BCA/FTL sí van los fees discutidos con Nico (25-30k€ adaptación/días]]
 - [[bca-decks-aunque-equipo|En los decks para BCA (aunque esté el equipo tech del grupo) sí se dice que la a]]

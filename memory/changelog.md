@@ -11,8 +11,9 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-11
 
-  - Tamaño: 41 proyectos · 48 reglas · 21 contexto · 11 gente · 1 fuentes
-  - Sin cards nuevas.
+  - Tamaño: 41 proyectos · 49 reglas · 22 contexto · 11 gente · 1 fuentes
+  - **context**: [[avasa-traslados-cancun-merida]]
+  - **rules**: [[avasa-hallazgos-updates-gasolina]]
 
 ## 2026-12-10
 

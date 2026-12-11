@@ -7,10 +7,11 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**21 cards**
+**22 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[autosur|Autosur]]
+- [[avasa-traslados-cancun-merida|Los traslados Avasa Cancún–Mérida de noviembre 2026 los creó/lleva José Durán; a]]
 - [[bca-grid-ftl-n03|En la grid de BCA FTL, N03 (AI Pricing Engine) no tiene NINGUNA fila HAVE: 2 ADA]]
 - [[bca-nota-pricing|nota-bca-pricing]]
 - [[brief-diario-09|Brief diario a las 09:00, no a las 07:00]]
