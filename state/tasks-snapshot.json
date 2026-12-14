@@ -898,7 +898,7 @@
  "32c2942198ad": {
   "action": "responder",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-117",
   "counterparty": "uber",
@@ -906,7 +906,13 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "Harman solicitó 96 transportes con un margen actual reducido del 18.2%.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:loop:quietas",
+    "note": "archivado: quieta: 21 días sin movimiento",
+    "ts": "2026-12-12T00:47:52+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a1f99165492c446",
@@ -1412,11 +1418,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Re: Re: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic\n@Uriel Vargas @JERONIMO ALEXANDER MORALES GONZALEZ buena tarde, Les mando el programa de carga del día de mañana a PV.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-12T00:08:58Z a tesla: «Re: Mexico Quotes Contract Renewal»",
+    "ts": "2026-12-14T14:48:36+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a257bd2293bf665",
-  "status": "open",
+  "status": "done",
   "task_id": "57d041b70026",
   "title": "Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic",
   "vetoed": false,
@@ -4055,6 +4067,27 @@
   "status": "done",
   "task_id": "f3be1b8affb6",
   "title": "RV: Constancias de Situación Fiscal",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "f4e5e4a5de11": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-148",
+  "counterparty": "draiver",
+  "created": "2026-12-14T14:48:36+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Paloma Calderon comentado (Pick-up photos): @Andres Felipe Chia Avila is the case the same for drop off photos?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a272488d87c3193",
+  "status": "open",
+  "task_id": "f4e5e4a5de11",
+  "title": "Responder a Draiver: [Confluence] DRAIVER > Production HotFix - ART-3601 - Tracker pick-up photos and signatures",
   "vetoed": false,
   "waiting_on": null
  },

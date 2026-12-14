@@ -15,6 +15,7 @@
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
 - **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 - **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
+- **T-148** Responder a Draiver: [Confluence] DRAIVER > Production HotFix - ART-3601 - Tracker pick-up photos and signatures
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
@@ -22,7 +23,6 @@
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026
 
 ## Reuniones España
-- **T-117** Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026
 - **T-141** Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP
 
 ## Grandes deals / RFPs
@@ -31,7 +31,6 @@
 ## Pipeline estratégico
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
-- **T-139** Seguimiento con Tesla: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic
 - **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
 - **T-146** Seguimiento con Element: [EXT]Detalle traslado Noviembre 2026 - Element Armada
 
