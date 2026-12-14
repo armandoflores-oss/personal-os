@@ -15,7 +15,6 @@
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
 - **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 - **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
-- **T-148** Responder a Draiver: [Confluence] DRAIVER > Production HotFix - ART-3601 - Tracker pick-up photos and signatures
 - **T-149** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-151** Responder a Nrfm: Draiver Logística NR Finance
 
@@ -26,7 +25,6 @@
 
 ## Reuniones España
 - **T-141** Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP
-- **T-150** Seguimiento con Rafael Andrade: Spain data privacy register: NetSuite and Finout questions by Dec 4
 
 ## Grandes deals / RFPs
 - **T-140** Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico
@@ -37,4 +35,5 @@
 - **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
 - **T-146** Seguimiento con Element: [EXT]Detalle traslado Noviembre 2026 - Element Armada
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
+- **T-153** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438
 

@@ -2363,11 +2363,17 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "Please reply by Wednesday, December 16.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-14T20:43:58Z a rafael.andrade: «Re: Spain data privacy register: NetSuite and Finout questions by Dec 4»",
+    "ts": "2026-12-14T22:11:55+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a275c3bf4772edc",
-  "status": "open",
+  "status": "done",
   "task_id": "846bd81c33ff",
   "title": "Seguimiento con Rafael Andrade: Spain data privacy register: NetSuite and Finout questions by Dec 4",
   "vetoed": false,
@@ -3686,6 +3692,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "df4ed96cbf4f": {
+  "action": "confirmar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-153",
+  "counterparty": "tesla",
+  "created": "2026-12-14T22:11:55+00:00",
+  "domain": "pipeline-estrategico",
+  "due_date": null,
+  "evidence": "Can you please confirm the trip?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27643202115510",
+  "status": "open",
+  "task_id": "df4ed96cbf4f",
+  "title": "Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "dfb9ace1e790": {
   "action": "otro",
   "applied": false,
@@ -4171,11 +4198,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Paloma Calderon comentado (Pick-up photos): @Andres Felipe Chia Avila is the case the same for drop off photos?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-14T21:28:12Z a draiver: «Re: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzam»",
+    "ts": "2026-12-14T22:11:55+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a272488d87c3193",
-  "status": "open",
+  "status": "done",
   "task_id": "f4e5e4a5de11",
   "title": "Responder a Draiver: [Confluence] DRAIVER > Production HotFix - ART-3601 - Tracker pick-up photos and signatures",
   "vetoed": false,
