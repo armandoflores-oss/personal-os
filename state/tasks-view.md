@@ -17,6 +17,8 @@
 - **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
 - **T-149** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-151** Responder a Nrfm: Draiver Logística NR Finance
+- **T-154** Seguimiento con Paulo Ferrato: Spain data privacy register: NetSuite and Finout questions by Dec 4
+- **T-155** Seguimiento con Jaqueline Sanches: Mexico team: Julia's promotion and a new junior hire (confidential)
 
 ## Operación Kavak
 - **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
