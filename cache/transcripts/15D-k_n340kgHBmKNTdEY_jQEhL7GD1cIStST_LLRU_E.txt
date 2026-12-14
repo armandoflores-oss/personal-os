@@ -1,0 +1,607 @@
+# **✍️ Quick notes**
+
+*Please* ***rate the new Quick notes tab*** *by taking a* [*short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=HwsHK14D8IC7LzHJgRaIDxIXOAIIigIgABgBCA&entryPoint=footerQuickNotes&isGoogler=False&lang=en-US)*.*
+
+
+
+## **MX Finance review - weekly**
+
+
+
+Dec 11, 2026
+
+[Julia Diaz](mailto:julia.diaz@draiver.com) [Marcelo Trevino](mailto:marcelo.trevino@driverdo.com) [Armando Flores](mailto:armando.flores@draiver.com) [Paulo Ferrato](mailto:paulo.ferrato@draiver.com) [Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [~~Cristhian Herrera~~](mailto:cristhian.herrera@draiver.com)
+
+
+
+Marketplace control strategies discussed with port costs and Salesforce integration timelines established for payment operations
+
+
+
+## **Salesforce and Tesla integration schedule**
+
+  - Salesforce payment and charge tracking is discussed for September and November.
+  - Tesla integration is reviewed alongside Salesforce system updates planned for December.
+
+
+
+## **Regional operations and payment terms**
+
+  - Mexico marketplace operations and associated trip costs are actively discussed.
+  - Payment terms and specific dealership system configurations are carefully evaluated.
+
+
+
+## **Next steps**
+
+*No suggested next steps were found for this meeting.*
+
+
+
+
+
+**Want to see more?** [View the full notes
+](about:blank)Tip: You can always access your full notes from the left sidebar.
+
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes****
+***](https://support.google.com/meet/answer/14754931)
+
+# **ð Full notes***
+*
+
+ Dec 11, 2026
+
+## **MX Finance review - weekly**
+
+Invited [Julia Diaz](mailto:julia.diaz@draiver.com) [Marcelo Trevino](mailto:marcelo.trevino@driverdo.com) [Armando Flores](mailto:armando.flores@draiver.com) [Paulo Ferrato](mailto:paulo.ferrato@draiver.com) [Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [~~Cristhian Herrera~~](mailto:cristhian.herrera@draiver.com)
+
+Attachments [MX Finance review - weekly](https://calendar.google.com/calendar/event?eid=M2M0dDFlMWdpMXNxdm9lMXM1MWw4bzhsZTJfMjAyNjEyMTFUMjEwMDAwWiBtYXJjZWxvLnRyZXZpbm9AZHJpdmVyZG8uY29t)
+
+Meeting records [Transcript](https://docs.google.com/document/d/15D-k_n340kgHBmKNTdEY_jQEhL7GD1cIStST_LLRU_E/edit?usp=drive_web&tab=t.pacdhqaxbsam)
+
+
+
+
+### **Summary**
+
+Marketplace control strategies discussed with port costs and Salesforce integration timelines established for payment operations
+
+**Marketplace Control and Port Costs**
+Marketplace differences and management systems were reviewed alongside Mexico port operations. Collection verification and driver data were examined for the October program.
+
+**Salesforce Integration and Payment Timeline**
+Integration of Salesforce drivers and associated charge payments were reviewed. A scheduling timeline covering September through November was mapped out for payment operations.
+
+**Dealership Terms and Salesforce Deadline**
+Payment terms for dealerships and CCL system inclusions were discussed. A Salesforce target deadline was set for December to finalize remaining details.
+
+
+
+
+### **Details**
+
+**Marketplace Control and Mexico Port Costs**: Marcelo Trevino, Armando Flores, and Julia Diaz discussed marketplace control, trip costs, and operations related to the Mexico port. The participants reviewed marketplace differences and management systems, touching upon a program planned for October with Gilberto Beledeli joining the conversation to discuss collection verification and driver data ([00:00:47](https://docs.google.com/document/d/15D-k_n340kgHBmKNTdEY_jQEhL7GD1cIStST_LLRU_E/edit?ouid=107114406729300780928#heading=h.uf395ksmv0j2)).
+
+-----
+
+**Salesforce Integration and Charge Payment Timeline**: Marcelo Trevino and Armando Flores reviewed the integration of Salesforce drivers and associated charge payments. The team mapped out a scheduling timeline covering September, October, and November for these payment operations, with input from Julia Diaz and Gilberto Beledeli ([00:17:09](https://docs.google.com/document/d/15D-k_n340kgHBmKNTdEY_jQEhL7GD1cIStST_LLRU_E/edit?ouid=107114406729300780928#heading=h.i0hpik5ko71l)).
+
+-----
+
+**Drive Away Plates and Uber Tax Discussion**: Armando Flores brought up Rodrigo in connection with drive away plates and a discussion on Uber tax. Gilberto Beledeli, Marcelo Trevino, and Julia Diaz contributed to the conversation regarding information analysis and contact processes ([00:24:31](https://docs.google.com/document/d/15D-k_n340kgHBmKNTdEY_jQEhL7GD1cIStST_LLRU_E/edit?ouid=107114406729300780928#heading=h.mwpvweu62pxe)).
+
+-----
+
+**Dealership Payment Terms and December Salesforce Deadline**: Gilberto Beledeli and Marcelo Trevino discussed payment terms for dealerships and system inclusions under the CCL system. Armando Flores and Marcelo Trevino also noted a Salesforce target deadline set for December, wrapping up the meeting notes and final details ([00:33:43](https://docs.google.com/document/d/15D-k_n340kgHBmKNTdEY_jQEhL7GD1cIStST_LLRU_E/edit?ouid=107114406729300780928#heading=h.jytb7285fg32)).
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes*](https://support.google.com/meet/answer/14754931)
+
+*How is the quality of* ***these specific notes?*** [*Take a short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=HwsHK14D8IC7LzHJgRaIDxIXOAIIigIgABgBCA&detailLevel=standard&hasImages=False&entryPoint=footerMain&isGoogler=False&lang=en-US) *to let us know your feedback, including how helpful the notes were for your needs.****
+***
+
+# **ð Transcript***
+*
+
+ Dec 11, 2026
+
+## **MX Finance review - weekly - Transcript**
+
+### **00:00:47**
+
+
+
+**Armando Flores:** Marcelo,
+
+**Marcelo Trevino:** Come on.
+
+**Armando Flores:** sorry.
+
+**Marcelo Trevino:** Hold up.
+
+**Julia Diaz:** Yes sir.
+
+**Armando Flores:** Then
+
+**Marcelo Trevino:** Let's go.
+
+**Julia Diaz:** Right.
+
+**Marcelo Trevino:** Come back.
+
+**Julia Diaz:** See?
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Mexico. forchech. control marketplace. Jose etc. See that?
+
+**Julia Diaz:** Where to support?
+
+**Marcelo Trevino:** Okay.
+
+**Armando Flores:** the cost or the trips.
+
+**Marcelo Trevino:** Um, Um,
+
+**Armando Flores:** No trip. I don't know.
+
+**Marcelo Trevino:** See marketplace differences. Huh? See,
+
+**Julia Diaz:** Okay.
+
+**Marcelo Trevino:** come on.
+
+**Julia Diaz:** Full time. speed.
+
+**Marcelo Trevino:** Mhm. Uhhuh. Mayor is the
+
+**Julia Diaz:** for
+
+**Marcelo Trevino:** light. Uh
+
+**Julia Diaz:** me.
+
+**Marcelo Trevino:** for.
+
+**Julia Diaz:** foreign.
+
+**Marcelo Trevino:** Mhm.
+
+**Armando Flores:** doesn't know.
+
+**Marcelo Trevino:** MS compost.
+
+**Julia Diaz:** Look at correct.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Damn.
+
+**Julia Diaz:** Mhm.
+
+**Marcelo Trevino:** See foreign.
+
+**Julia Diaz:** See you again.
+
+**Marcelo Trevino:** Okay.
+
+**Julia Diaz:** Hold open. to this port.
+
+**Marcelo Trevino:** Okay. Poor for no connection.
+
+
+
+
+### **00:09:32**
+
+
+
+**Marcelo Trevino:** The fort Mexico. I just beans. Louis. Continental. What? Uh-huh.
+
+**Armando Flores:** No, no, the same. Sorry.
+
+**Julia Diaz:** sad. Okay. Okay.
+
+**Marcelo Trevino:** Fore.
+
+**Armando Flores:** Mhm.
+
+**Marcelo Trevino:** Um, see element.
+
+**Armando Flores:** Mhm. Mhm. Okay.
+
+**Marcelo Trevino:** Okay. October.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Okay.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** program. Julio, but I want to see the Julio.
+
+**Armando Flores:** No. Yes.
+
+**Marcelo Trevino:** Okay.
+
+**Julia Diaz:** Okay.
+
+**Armando Flores:** No, no, no.
+
+**Marcelo Trevino:** All right. Uh, no.
+
+**Julia Diaz:** without course
+
+**Armando Flores:** closed. Driver
+
+**Marcelo Trevino:** Uh,
+
+**Julia Diaz:** Mhm.
+
+**Marcelo Trevino:** all right.
+
+**Armando Flores:** change.
+
+**Marcelo Trevino:** See, collection.
+
+**Gilberto Beledeli:** Hola.
+
+**Armando Flores:** This was no Julia.
+
+**Gilberto Beledeli:** Hola.
+
+**Julia Diaz:** And I think
+
+**Gilberto Beledeli:** Foreign
+
+**Marcelo Trevino:** Okay. Verific.
+
+**Julia Diaz:** Okay. And you want to be done.
+
+**Armando Flores:** James.
+
+**Marcelo Trevino:** Okay. Bye.
+
+**Julia Diaz:** Tesla
+
+**Marcelo Trevino:** Okay.
+
+**Julia Diaz:** value.
+
+**Marcelo Trevino:** Okay. Contest
+
+**Julia Diaz:** Fore.
+
+
+
+
+### **00:17:09**
+
+
+
+**Marcelo Trevino:** So we quer.
+
+**Julia Diaz:** Okay.
+
+**Marcelo Trevino:** Yes. Yes.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Drivers. Forement.
+
+**Armando Flores:** Oops.
+
+**Marcelo Trevino:** Okay. Three,
+
+**Armando Flores:** See
+
+**Marcelo Trevino:** three, drivers. Okay. Salesforce drivers.
+
+**Armando Flores:** Sapata.
+
+**Marcelo Trevino:** Uhhuh.
+
+**Armando Flores:** Yes.
+
+**Marcelo Trevino:** Super. Huh? Mhm.
+
+**Armando Flores:** See?
+
+**Marcelo Trevino:** See force. Salesforce charge
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** payment.
+
+**Armando Flores:** Sweet.
+
+**Marcelo Trevino:** Uh-huh. Uh-huh.
+
+**Armando Flores:** Salesforce.
+
+**Marcelo Trevino:** H. Mhm. Mhm. Sure.
+
+**Armando Flores:** the Tesla.
+
+**Marcelo Trevino:** See
+
+**Armando Flores:** September.
+
+**Marcelo Trevino:** See?
+
+**Armando Flores:** September.
+
+**Marcelo Trevino:** Mhm. See force.
+
+**Armando Flores:** November,
+
+**Marcelo Trevino:** Uh
+
+**Armando Flores:** September, October.
+
+**Marcelo Trevino:** charge payment. foreign.
+
+**Armando Flores:** Okay. Jose. Okay.
+
+**Marcelo Trevino:** Okay.
+
+**Gilberto Beledeli:** Marcelo style
+
+**Marcelo Trevino:** See follow is the
+
+**Gilberto Beledeli:** Armando This is
+
+**Armando Flores:** Gilberto
+
+**Julia Diaz:** See yellow.
+
+**Armando Flores:** etc.
+
+**Gilberto Beledeli:** Mhm. Mhm. Mhm.
+
+**Armando Flores:** blah blah blah.
+
+
+
+
+### **00:24:31**
+
+
+
+**Armando Flores:** No. Okay.
+
+**Marcelo Trevino:** Mhm.
+
+**Armando Flores:** Rodrigo Rodrigo.
+
+**Marcelo Trevino:** Mhm.
+
+**Armando Flores:** forch.
+
+**Gilberto Beledeli:** Mhm.
+
+**Julia Diaz:** So,
+
+**Armando Flores:** Drive away plates.
+
+**Julia Diaz:** let me do a safe
+
+**Armando Flores:** Yes. Fore\! Foreign\! Foreign\! foreign. No. is a discussion. Okay. Jose
+
+**Marcelo Trevino:** Um,
+
+**Armando Flores:** No.
+
+**Marcelo Trevino:** say
+
+**Gilberto Beledeli:** See,
+
+**Armando Flores:** Okay.
+
+**Gilberto Beledeli:** I can't
+
+**Armando Flores:** Contact
+
+**Gilberto Beledeli:** Let's see.
+
+**Armando Flores:** us.
+
+**Gilberto Beledeli:** Hey
+
+**Armando Flores:** Yep.
+
+**Julia Diaz:** Hey, love grew up.
+
+**Armando Flores:** No.
+
+**Julia Diaz:** Yes. I thought it
+
+**Armando Flores:** Okay.
+
+**Julia Diaz:** was
+
+**Gilberto Beledeli:** See,ch.
+
+**Armando Flores:** Total. Total.
+
+**Julia Diaz:** Awesome.
+
+**Gilberto Beledeli:** Right. Off. in Bueno. Uh then
+
+**Marcelo Trevino:** Mhm.
+
+**Gilberto Beledeli:** See?
+
+**Marcelo Trevino:** See?
+
+**Julia Diaz:** etc. I don't know.
+
+**Armando Flores:** Masses.
+
+**Marcelo Trevino:** Mhm.
+
+**Armando Flores:** Uber tax.
+
+**Marcelo Trevino:** The cassette does not see analysis. Yes. You can receive it. information. Say foreign.
+
+
+
+
+### **00:33:43**
+
+
+
+**Marcelo Trevino:** Mhm.
+
+**Gilberto Beledeli:** No, see
+
+**Marcelo Trevino:** No. See
+
+**Armando Flores:** Oh,
+
+**Gilberto Beledeli:** See,
+
+**Armando Flores:** commitment.
+
+**Gilberto Beledeli:** Violet seeking Okay.
+
+**Marcelo Trevino:** See respond to Come on.
+
+**Armando Flores:** Yes.
+
+**Marcelo Trevino:** But man,
+
+**Armando Flores:** No brainer. Manchester.
+
+**Julia Diaz:** What is
+
+**Armando Flores:** That's See, see, see.
+
+**Julia Diaz:** Thank you.
+
+**Gilberto Beledeli:** See client.
+
+**Armando Flores:** Hey,
+
+**Gilberto Beledeli:** No, no.
+
+**Marcelo Trevino:** Say
+
+**Gilberto Beledeli:** See Maz Jones.
+
+**Marcelo Trevino:** me comfort. I for Kevin for Armando. Jabarita see Foreign
+
+**Gilberto Beledeli:** payment term.
+
+**Marcelo Trevino:** Seement terms.
+
+**Gilberto Beledeli:** Huh. Bueno. See?
+
+**Marcelo Trevino:** Mhm. No, I know.
+
+**Gilberto Beledeli:** See? But I've obain it.
+
+**Marcelo Trevino:** Say the point.
+
+**Gilberto Beledeli:** No, no,
+
+**Marcelo Trevino:** Okay. Mhm. See, box.
+
+**Gilberto Beledeli:** ter. Is it
+
+**Armando Flores:** See problem.
+
+**Gilberto Beledeli:** Foreign
+
+**Marcelo Trevino:** See? Mhm. Foreign speech. Foreign speech. dealerships. H
+
+**Gilberto Beledeli:** See, just for see me.
+
+**Marcelo Trevino:** Okay. Welcome.
+
+**Gilberto Beledeli:** See
+
+**Armando Flores:** No,ch.
+
+**Gilberto Beledeli:** Mhm.
+
+**Marcelo Trevino:** See CCL. See,
+
+**Armando Flores:** system.
+
+**Marcelo Trevino:** see the inclusion is the
+
+**Armando Flores:** Carando.
+
+**Marcelo Trevino:** No, it's Call please.
+
+**Armando Flores:** for trying to
+
+**Julia Diaz:** See getting Daddy.
+
+**Armando Flores:** driver. So, no need.
+
+**Julia Diaz:** I don't know.
+
+**Marcelo Trevino:** Mhm.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Say
+
+**Armando Flores:** Salesforce.
+
+**Marcelo Trevino:** H.
+
+**Armando Flores:** December.
+
+**Marcelo Trevino:** No, we haven't.
+
+**Armando Flores:** Let's come on.
+
+**Marcelo Trevino:** Uh-huh. Thank you.
+
+**Gilberto Beledeli:** Who is it?
+
+**Marcelo Trevino:** Gracias.
+
+**Julia Diaz:** Nine is
+
+**Armando Flores:** is Anyway,
+
+**Marcelo Trevino:** No, it's looking
+
+**Julia Diaz:** room. Put the phone That's
+
+**Armando Flores:** Autour is more.
+
+**Marcelo Trevino:** to ismo.
+
+**Armando Flores:** Uh
+
+**Marcelo Trevino:** Mhm. Okay. Three.
+
+**Armando Flores:** Okay.
+
+**Marcelo Trevino:** Mhm. Kawak.
+
+**Armando Flores:** Mhm. Sorry. List. Gracias.
+
+**Julia Diaz:** 45 Thanks.
+
+**Armando Flores:** Don't stop taking notes.
+
+
+
+
+### **Transcription ended after 00:46:51**
+
+
+
+*This editable transcript was computer generated and might contain errors. People can also change the text after it was cre

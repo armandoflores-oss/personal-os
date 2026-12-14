@@ -1,0 +1,37 @@
+[
+  {
+    "start": "2026-12-14T08:00:00-06:00",
+    "summary": "Draiver Turkey – Ilker / Armando / Paloma",
+    "attendees": ["paloma.calderon@driverdo.com", "armando.flores@driverdo.com", "ibay06@gmail.com", "orcun.kiziltepe@sigortaladim.com"]
+  },
+  {
+    "start": "2026-12-14T08:30:00-06:00",
+    "summary": "Diaria Spain Launch",
+    "attendees": ["daniel.escribano@draiver.com", "armando.flores@driverdo.com", "artur.morais@draiver.com"]
+  },
+  {
+    "start": "2026-12-14T09:30:00-06:00",
+    "summary": "Daily Huddle - Ops MX",
+    "attendees": ["uriel.vargas@driverdo.com", "cristian.arizmendi@driverdo.com", "julia.diaz@draiver.com", "armando.flores@driverdo.com", "diego.diaz@draiver.com", "jose.duran@driverdo.com", "gerardo.acosta@kavak.com"]
+  },
+  {
+    "start": "2026-12-14T10:00:00-06:00",
+    "summary": "follow up open positions spain",
+    "attendees": ["daniel.escribano@draiver.com", "jaqueline.sanches@driverdo.com", "armando.flores@driverdo.com"]
+  },
+  {
+    "start": "2026-12-14T10:30:00-06:00",
+    "summary": "1-1 Sam",
+    "attendees": ["armando.flores@driverdo.com", "sam.kloppenburg@draiver.com"]
+  },
+  {
+    "start": "2026-12-14T11:00:00-06:00",
+    "summary": "catch up Julia",
+    "attendees": ["julia.diaz@draiver.com", "armando.flores@driverdo.com"]
+  },
+  {
+    "start": "2026-12-14T16:30:00-06:00",
+    "summary": "Draiver - Kavak CDMX",
+    "attendees": ["alan.tovar@kavak.com", "armando.flores@driverdo.com", "josue.luevano@kavak.com", "gerardo.acosta@kavak.com", "luis.mapelvelazco@kavak.com", "camila.flores@draiver.com", "cristian.arizmendi@draiver.com", "diego.diaz@draiver.com", "maron.hurtado@draiver.com", "julia.diaz@draiver.com", "jose.duran@draiver.com", "julia.ivonne@live.com.mx"]
+  }
+]

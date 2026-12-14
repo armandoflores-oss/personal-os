@@ -1,0 +1,661 @@
+# **✍️ Quick notes**
+
+*Please* ***rate the new Quick notes tab*** *by taking a* [*short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=4Ue8k3OT5igks02gxiaHDxIYOAIIigIgABgBCA&entryPoint=footerQuickNotes&isGoogler=False&lang=en-US)*.*
+
+
+
+## **Facturas Spain**
+
+
+
+Dec 11, 2026
+
+[Artur Morais](mailto:artur.morais@driverdo.com) [Kevin Burke](mailto:kevin.burke@draiver.com) [Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com)
+
+
+
+Tax deduction scenarios were reviewed with Salesforce requirements defined for first-year and corporate drivers.
+
+
+
+## **Spain tax deduction categories and invoice requirements**
+
+  - Standard IRPF deduction remains at 15% for the majority of active drivers.
+  - Autonomous drivers in their initial year qualify for a 7% IRPF deduction.
+  - Corporate entity drivers receive 0% IRPF deduction while retaining standard IVA deductions.
+  - Corporate driver invoices display the driver name, company name, and company CIF.
+
+
+
+## **Next steps**
+
+  - \[Kevin Burke\] Configure autonomous driver expiration tracking: in Salesforce to record a driver's first-year autonomy end date and create a scheduled daily job that automatically clears the date upon expiration.
+  - \[Kevin Burke\] Update IRPF tax deduction logic: to apply a 7% deduction instead of the default 15% when a driver has an active first-year autonomy date, and apply 0% IRPF while keeping only IVA when a driver has company details stored.
+  - \[Kevin Burke\] Implement company identifier fields and invoice formatting: in Salesforce to store the company name and CIF, and modify invoice generation to retain the driver's name, add the company name below it, remove the NIF, and display the company CIF.
+  - \[Kevin Burke\] Rerun invoice generation for 2 company drivers: who were paid last Friday after deploying the new invoice and tax updates so their records reflect their company details.
+  - \[Kevin Burke\] Share the new Salesforce field locations: with Artur Morais once implemented so they can enter company CIF details and enable the configuration when drivers submit company documentation.
+  - \[Armando Flores\] Review company invoice requirements with the accountants: to verify how driver and company tax details should be reflected on invoices.
+
+
+
+
+
+
+**Want to see more?** [View the full notes
+](about:blank)Tip: You can always access your full notes from the left sidebar.
+
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes****
+***](https://support.google.com/meet/answer/14754931)
+
+# **ð Full notes***
+*
+
+ Dec 11, 2026
+
+## **Facturas Spain**
+
+Invited [Artur Morais](mailto:artur.morais@driverdo.com) [Kevin Burke](mailto:kevin.burke@draiver.com) [Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com)
+
+Attachments [Facturas Spain](https://calendar.google.com/calendar/event?eid=N2ljNWx1NTZuMnZ1aWh2bWRsYzAwY2w4MTMgYXJ0dXIubW9yYWlzQGRyaXZlcmRvLmNvbQ)
+
+Meeting records [Transcript](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?usp=drive_web&tab=t.rybroh87xy7m)
+
+
+
+
+### **Summary**
+
+Tax deduction scenarios were reviewed with Salesforce requirements defined for first-year and corporate drivers.
+
+**Tax Deduction Scenarios Reviewed**
+Artur Morais outlined three types of tax deductions for drivers in Spain, noting exceptions for first-year autonomous drivers and independent companies. These scenarios require new Salesforce fields and tracking mechanisms.
+
+**Salesforce Configuration Approaches**
+Kevin Burke proposed storing an autonomy expiration date on contact records with a daily automated job to remove indicators. Contact identifiers will manage company CIF data while aligning with internal accounting controls.
+
+**Invoice Layout Adjustments**
+Invoices must display driver names followed by company names, replacing individual NIFs with company CIFs. Development work was scheduled to re-run previous invoices and implement the finalized technical scope.
+
+
+
+
+### **Decisions**
+
+## **Aligned**
+
+  - **First-Year Autonomous Driver Tax Deduction** Kevin Burke and Artur Morais aligned on tracking first-year autonomous drivers with a 7% IRPF deduction rate based on an expiration date field, which will be automatically cleared by a scheduled daily job.
+  - **Corporate-Affiliated Driver Invoicing and Tax Rules** Kevin Burke and Artur Morais agreed that corporate-affiliated drivers will have zero IRPF deduction, and invoices will display the driver name, company name, and company CIF identifier.
+
+
+
+
+### **Next steps**
+
+  - \[Kevin Burke\] Configure autonomous driver expiration tracking: in Salesforce to record a driver's first-year autonomy end date and create a scheduled daily job that automatically clears the date upon expiration.
+  - \[Kevin Burke\] Update IRPF tax deduction logic: to apply a 7% deduction instead of the default 15% when a driver has an active first-year autonomy date, and apply 0% IRPF while keeping only IVA when a driver has company details stored.
+  - \[Kevin Burke\] Implement company identifier fields and invoice formatting: in Salesforce to store the company name and CIF, and modify invoice generation to retain the driver's name, add the company name below it, remove the NIF, and display the company CIF.
+  - \[Kevin Burke\] Rerun invoice generation for 2 company drivers: who were paid last Friday after deploying the new invoice and tax updates so their records reflect their company details.
+  - \[Kevin Burke\] Share the new Salesforce field locations: with Artur Morais once implemented so they can enter company CIF details and enable the configuration when drivers submit company documentation.
+  - \[Armando Flores\] Review company invoice requirements with the accountants: to verify how driver and company tax details should be reflected on invoices.
+
+
+
+
+### **Details**
+
+**Overview of Tax Deduction Scenarios and Salesforce Requirements**: Artur Morais outlined three types of tax deductions for drivers in Spain, noting that the EVA deduction remains unchanged while the ERPF deduction varies. Currently, a standard 15 percent deduction is applied to approximately 90 percent or more of drivers, but two additional scenarios need to be accommodated ([00:01:57](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.7mwjj5ecd7yi)). The first exception involves autonomous drivers in their first year, requiring a special field and an alert or control mechanism to track when the first year ends while keeping invoices under the driver name and SSN ([00:03:24](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.k4lbiex3ohju)). The second exception involves drivers with an independent company, requiring two extra fields in Salesforce for the company name and CIF so invoices can be generated under the company name and CIF rather than the individual driver ([00:05:07](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.637g7nct38gi)).
+
+-----
+
+**Configuration and Automation for First-Year Autonomous Drivers**: Kevin Burke and Artur Morais clarified that the first-year 7 percent ERPF deduction applies only to drivers who recently started doing the job in the last year, rather than those merely in their first year with the company ([00:06:43](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.oq1ssj9honxw)). Instead of altering the registration process, Artur Morais explained that status updates will occur when drivers signalize their eligibility, and Kevin Burke proposed storing an autonomy expiration date on the contact record. Kevin Burke committed to building a daily automated job that removes the indicator once the expiration date passes, causing drivers to automatically revert to the standard 15 percent deduction ([00:07:43](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.6g520e3nh7t9)).
+
+-----
+
+**Technical Approach for Storing Company and Tax Identifiers in Salesforce**: Kevin Burke and Artur Morais discussed managing drivers who operate under a third-party company or individual corporate entity, establishing that two pieces of information are required: the company name and the CIF ([00:10:01](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.kpr337wejtbd)). Reviewing Salesforce layouts, Kevin Burke explained the migration from legacy encrypted fields like SSN to a flexible identifier framework used across countries like Brazil and Mexico, as noted by Armando Flores ([00:12:25](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.7yf8rpd5t3mn)). Kevin Burke proposed utilizing contact identifiers for company CIF data while adding an autonomy expiration date field at the contact level ([00:15:34](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.r22i6obbwt6k)) ([00:18:22](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.x1v1z5hy1fy7)). Daniel Escribano and Armando Flores joined the discussion to confirm internal accounting controls and invoice requirements, ensuring alignment with accountants ([00:20:59](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.qbsp6faz95yn)).
+
+-----
+
+**Invoice Structure and Layout Adjustments for Company Drivers**: Daniel Escribano, Artur Morais, and Kevin Burke reviewed the required invoice layout for drivers operating under a company. Artur Morais and Daniel Escribano specified that invoices must display the driver name, followed by the company name on a new line, removing the individual NIF and replacing it with the company CIF to maintain internal control over multiple drivers under a single corporate entity ([00:22:56](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.2u4jd16v7yrs)). Kevin Burke agreed to implement these layout changes ([00:24:53](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.68g2m559acgw)).
+
+-----
+
+**Implementation Scope and Retroactive Invoice Adjustments**: Addressing retroactivity, Artur Morais requested that invoices be re-run for two specific drivers paid the previous Friday who had company accounts, rather than relying solely on manual fixes. Kevin Burke agreed to execute the development work the same day, summarizing the finalized technical scope: tracking driver autonomy and expiration dates with a clearing job, applying a 7 percent ERPF deduction when applicable, storing company names and CIF values, skipping ERPF for corporate-backed drivers while retaining EVA, and modifying invoice templates to display driver names, company names, and company CIFs ([00:26:21](https://docs.google.com/document/d/1Lep2f9Xx3MGJxs_dE8IzClTERynuKdzQscNl5L9WoRQ/edit?ouid=107114406729300780928#heading=h.igwr3ls5oezr)).
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes*](https://support.google.com/meet/answer/14754931)
+
+*How is the quality of* ***these specific notes?*** [*Take a short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=4Ue8k3OT5igks02gxiaHDxIYOAIIigIgABgBCA&detailLevel=standard&hasImages=False&entryPoint=footerMain&isGoogler=False&lang=en-US) *to let us know your feedback, including how helpful the notes were for your needs.****
+***
+
+# **ð Transcript***
+*
+
+ Dec 11, 2026
+
+## **Facturas Spain - Transcript**
+
+### **00:00:10**
+
+
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** Hey man, I think I'm not listening to you. Yeah, I think now we're good. How you doing?
+
+**Kevin Burke:** Oh, good. I'm a little little into the weather, but other than that, got like a cold or something.
+
+**Artur Morais:** Yeah, it's already snowy over there.
+
+**Kevin Burke:** No, not yet. It's It hasn't been too cold yet.
+
+**Artur Morais:** Yeah. Well, I'm feeling it for the first time. So,
+
+**Kevin Burke:** Yeah. Yeah.
+
+**Artur Morais:** yeah.
+
+**Kevin Burke:** You're kind of like switching uh switching times of the year.
+
+**Artur Morais:** Yeah. Well, at least I got a little bit of summer when I got here, but now it's comes to the the worst scenario. Should be doing the opposite,
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** right? like leaving always in the summer like in Brazil in December,
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** January and come to Spain in
+
+**Kevin Burke:** Yeah. You did two winners instead of two summers.
+
+**Artur Morais:** Yeah, kind of. Uh okay. Uh I think we can start uh if Danny comes in uh we can catch up.
+
+
+
+
+### **00:01:57**
+
+
+
+**Artur Morais:** But basically we already kind of discussed there in the Slack channel. I just wanted to I I actually shared the document with you just to make sure that we are on the same FA page. Uh I kind of mapped what are the current scenarios and what we would need. Uh so not this one here. Okay. So basically we currently have this I mean we should have three different types of uh deductions uh on the taxes. Uh the EVA should be the same and keep it as as it is but the ERPF which is the one that we deduct from the service it will depend on the type of uh situation that the driver has. Okay. Currently we are doing this 15% less for all of the trips and I believe it covers I would say 90% of drivers or even more at this point. Uh but we do have other two possibilities that we would like to to take care of. So uh one of them is the drivers that are autonomous during their first year after they sign up as an autonomous driver their deduction is only 7%.
+
+
+
+
+### **00:03:24**
+
+
+
+**Artur Morais:** So uh we will need to have like a special field to to signalize that and the other is whenever the driver is has a company under his name. So on this scenario we don't deduct anything and then the company will do that contability on their own based on the service they provide. Okay. Uh so these are the three possible scenarios. Okay. Uh and then what I done here was kind of mapping not only the type of deductions they would need but also in possible change that we would might need to do as well in terms of sales force because for the second one uh the autonomous in the first year it's not a big deal. we would just need to have like a field like you mentioned we have in Mexico to let us know that this driver is into that group and internally to find a way to create an alert u to whenever this first year finished right so the the the invoices the Facturas would still be under the driver name the the DN so the SSN would be the same and we only need to match that to to charge to deduct the 7% and find a way to create a control so we can change it back whenever this first year is over because I assume that the driver won't be notifying us on pre uh spontaneously you know since we are deducting
+
+
+
+
+### **00:05:07**
+
+
+
+**Artur Morais:** less might be a problem for him in terms of uh with the the government or whatever But the goal would be us to have a way to to do so. Uh and last is the companies. I think it's partially what we discussed in the past. We we about creating child accounts for drivers or things like that. Uh if we cover this scenario, I don't think would be necessary. What we would need to do is basically let's say a company has multiple drivers. we activate and register them as a autonomous but we would need to create uh the the invoices under the company name and sip and my idea here uh don't know how complex would be is to create like two extra fields in Salesforce uh for those drivers so not only the the ones that say how much we would be deducting but also one with the company name and the SE which is the ID for the company and whenever a driver has this field we generate that the invoices under the company and SIP name and if it's blank uh we consider like the driver name and the DNA is that clear any questions any complexity any concerns what you think you're mooded you're muted
+
+
+
+
+### **00:06:43**
+
+
+
+**Kevin Burke:** Yeah, it's a always a little. Um, all right. Well, let's start off with the the one-year one. So, we and I have to look at what we're doing right now. Are we taking off too much currently? Because every driver should be in the first year period. So, they should really be getting 7%, right? Not 15%.
+
+**Artur Morais:** No, it's not it's not the first year with us is the first years as they are since they are autonomous. So if they do this kind of work for five years through other companies and they just sign up with us,
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** we should keep it the 15%. It's only for the drivers that recently started to do this job uh in the last year, you know,
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** so they have a different documentation. And honestly, uh what I kind of align with Danny is like we don't look it up for that in the registration or anything, but in case the driver signalize it, we change it their status to this new one, you know.
+
+
+
+
+### **00:07:43**
+
+
+
+**Kevin Burke:** Okay. So,
+
+**Artur Morais:** But then if
+
+**Kevin Burke:** we don't need to worry about any process changes. We just need to have the ability to configure this to say they're in their first year window.
+
+**Artur Morais:** yeah exactly I would say that yeah the reminder and let's
+
+**Kevin Burke:** And then a reminder
+
+**Artur Morais:** say if we want to get the process perfect who is auditing the documents of the driver we need to check that you know and configurate
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** that since the beginning but
+
+**Kevin Burke:** Yeah. That's almost what I'm thinking a little bit is that you kind of have a uh expiration date for whatever it is. So like they submit the document, re-review the document and and add the indicator, I guess. And then it also has an expiration time. And then maybe we don't have any alerts. All we have is a job that runs every day that says when that time is passed to remove that indicator and then they just fall back to the standard, you know, 1500% deal.
+
+
+
+
+### **00:08:43**
+
+
+
+**Artur Morais:** Yep.
+
+**Kevin Burke:** Okay. Um Okay. And maybe maybe all we need to store is just the date because there's no real reason unless we need the the value itself. Can we just store the date that their autonomy expires?
+
+**Artur Morais:** I guess uh but yes we will need to make sure that uh
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** there 7% is still being considered until that date. Yeah.
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** So whenever he has a trip the deduction need to be 7% under that
+
+**Kevin Burke:** Okay. Yeah. because I'm thinking about just automating the date and the the application and then if you get something all you do is go to the contact record and if they submit a document you review it and you set the date that it expires and then it should from that point forward you know apply 7% until the date expires and then the job will change the value to be empty and then they'll be a non-autonomous driver.
+
+**Artur Morais:** Yeah,
+
+**Kevin Burke:** Let me take some notes here.
+
+**Artur Morais:** because what what normally happens is after the driver received their first payment, they would get in touch and say, "Hey, I'm in still in my first year. I need to be deducted 7%." And then we would change the status or
+
+
+
+
+### **00:10:01**
+
+
+
+**Artur Morais:** the field in Salesforce uh and addit the date if possible because otherwise we need to change the process through registration or through anything like that. So I'm trying to make it simpler as possible. Uh because I said drivers would know like would complain if that the case you know
+
+**Kevin Burke:** Yeah. Okay. Okay. Um yeah, I mean that one kind of has two components because we're going to need a job and we're going to need a um a field, but uh that that's not a problem. Okay. The impress ones I think is the one that's a little bit more complicated. So this is for people that are like employees but of a of a third party company, right?
+
+**Artur Morais:** Yeah, they're autonomous, but they have like a manager that uh cover them. Or it can be like a single driver, but instead of being autonomous, he had a company under his name and he wants to be paid into their company name, you know, like uh something like that.
+
+**Kevin Burke:** Okay. Okay.
+
+
+
+
+### **00:11:15**
+
+
+
+**Kevin Burke:** And the two we need two pieces of information. We need to know the company name and then the sift to use instead of their value. I don't know which value we're Yeah.
+
+**Artur Morais:** Yeah, that we are currently using their name and their SSN or DNA and instead of that we will need to charge over SIF and company
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** name.
+
+**Kevin Burke:** Okay. Okay. And every trip they do on the platform would follow those same general rules, right? Like we don't have to do something unique.
+
+**Artur Morais:** No, that's it. If he has the rule, every trip that he does follows the same rule.
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** So basically,
+
+**Kevin Burke:** Um
+
+**Artur Morais:** if we have one field to signalize what type of deduction so minus5 minus 7 or zero, that's one thing. And maybe creating two new fields to company name and s whenever a driver has it. So we leave it for all of drivers. But in case the driver is autonomous, we leave it blank and it's not a concern.
+
+
+
+
+### **00:12:25**
+
+
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** That's how I how I thought about it. But if you have a different idea or
+
+**Kevin Burke:** Yeah. I just need to see like what fields that we can put it in because one thing um is and I'll I'll show you how well I should have already migrated some people in there. Let me go here. Oh, because it's an employee. I see. Uh, let me go find some currency. Okay. So, what I what I did for the Spain conversion is that um we used to store these values in like SSN encrypted in the sorry, I'll make this bigger. Um, SSN encrypted in the contractor company ID. So, that's where we used to store these fields. But like SSN was a very US thing and we only kind of had two fields. Like this one was kind of like their background one and this was their tax ID. What I started adding is this concept of identifiers. And so I've migrated everyone that's there.
+
+
+
+
+### **00:13:32**
+
+
+
+**Kevin Burke:** But for example, now we're saying this identifer is from Spain. The identifier type is a DNI. And hold on, I need to put some more fields into the layout. uh you need the plane value and the encrypted value and then depending on the country um oh I don't have access to the fields hold on one second when these just get pushed it doesn't deal with the um the field security but while I'm explaining this so basically instead of just having two fields to work with we have infinite fields to work with. And so the idea is um that we could create like uh a company where contact um we could create a new value that's like company whatever it's called CPF or something like that and that would go in this list this uh
+
+**Artur Morais:** Okay. It's for Brazil. Yeah.
+
+**Kevin Burke:** this oh that's Brazil. Yeah. What was CIF?
+
+**Artur Morais:** Yeah. Yeah.
+
+**Kevin Burke:** CIF.
+
+**Artur Morais:** Yeah.
+
+**Kevin Burke:** Okay. Yeah. Um I was just on with Jago talking about ID wall.
+
+
+
+
+### **00:14:43**
+
+
+
+**Kevin Burke:** So I think that's why CPF is on my mind. Anyway, um we could create a new value in here that would be like identifier be like company CIF and then it could hold an encrypted value or a plain text value. Now I'm seeing them because I have encrypted view but basically like it's is how we treat the field and then when we generate the the invoices for driver pay we basically will go through and say like pull this person's identifiers and be able to specify it but then we could just add whatever we want in here in theory.
+
+**Armando Flores:** Kevin, isn't it similar to what we I mean we just set up in Mexico for the raime fiscal that we
+
+**Kevin Burke:** Yeah.
+
+**Armando Flores:** have?
+
+**Kevin Burke:** Yeah. So that's that was the other topic that we talked about because there's the the and I don't even know if it's on the
+
+**Armando Flores:** Mhm.
+
+**Kevin Burke:** layout here. Uh there's a fiscal regime that has like different values but it's like a drop down kind of pick list.
+
+**Armando Flores:** Mhm.
+
+
+
+
+### **00:15:34**
+
+
+
+**Kevin Burke:** Um so because we have to store the um the actual value itself the CIF we we can't use a drop-own field because it's not like picked from these eight options. It's literally like all these individual unique those. Now, we could use that field to technically indicate if they were, you know, like this type of person. Um, but the main thing that I don't have a spot for would be the um the company name to go with it. Now, I'm just kind of getting going with this identifier concept. Maybe within here, I actually want to put like a date because we could even do like if we had the autonomous ID and a date, we could store that there. Um, or for the company, I could have like a a name value to go along with it, like a label, and then I could pull that from there. I don't know. I'll think about that. Like, um, it adds a little bit of size, but we can put it there. Or I can put the plane value.
+
+
+
+
+### **00:16:31**
+
+
+
+**Kevin Burke:** I could put like the name there or something. I don't know. I'll have to think about it. But figure out some way to populate this. What I'm trying to get away from is creating so many fields on the contact record that are like just specific to one purpose in one country because eventually we get so many of these. So that's where I'm kind of trying to do the other thing um a little bit.
+
+**Artur Morais:** Yeah.
+
+**Kevin Burke:** But anyways, I think I Oh,
+
+**Artur Morais:** But basically,
+
+**Kevin Burke:** go ahead.
+
+**Artur Morais:** no. Yeah. Basically, what would you do that contact uh that you're showing that you adding the fields is what you consult to populate the the invoices. Is that it?
+
+**Kevin Burke:** Yeah. So this will be start well this will pull like any identifier. So in the US it's like SSN or their tax ID. In Brazil it's their CIF. In Mexico it might be their NSS, their RFC, their uh I don't remember what else there is.
+
+
+
+
+### **00:17:22**
+
+
+
+**Kevin Burke:** So for in Spain it could be like the DNI or the CIF or whatever your other fields are. Um, so instead of creating a field for each of those or trying to reuse the same field like SSN for Spain, we're just going to create this identifier and then registration should set the
+
+**Artur Morais:** I think.
+
+**Kevin Burke:** field, you know, here and and create a record. Now if these people are coming onboarding manually what you would have to do is come in here and say new contact identifier you know ES and you would choose whatever it would be like CIF business Right.
+
+**Artur Morais:** Yes.
+
+**Kevin Burke:** And and then you'd put in the value that you you do and then you hit save. And then that'll basically be us recording that record.
+
+**Artur Morais:** Okay.
+
+**Kevin Burke:** And if they have that whenever we generate invoices, if it only matters when we create the invoice. Wait, but it matters on the tax though too, right?
+
+**Artur Morais:** Yeah. Yeah.
+
+**Kevin Burke:** Because we have to skip it.
+
+**Artur Morais:** I mean, for the tax, we don't need that identifier.
+
+
+
+
+### **00:18:22**
+
+
+
+**Artur Morais:** We just need to make sure that we won't deduct anything.
+
+**Kevin Burke:** Yeah.
+
+**Artur Morais:** So we only add the the the EVA uh EVA and then we would not deduct anything. So that's it. Like there are two two different uh uh quests, right? So one is for how much we deduct and the other is how much how we going to generate the the invoices.
+
+**Kevin Burke:** Yeah. Okay. I think I'm going to have to add one more thing to the query to go pull in these child values so I can actually read do they have it? And maybe I'll are drivers issued an autonomy ID or it's just a piece of paperwork.
+
+**Artur Morais:** No, it's a it's a document that they upload, but we don't put that number anywhere.
+
+**Kevin Burke:** Okay. Because I was going to say if we needed to do that, I could create an identifier as well. You know, I could create an identifier here that's like autonomy ID and then we can put the date and use it here. But if we don't have a need to keep the the ID, then maybe I'll just do something at the contact level like uh expiration time, you know, like we have background check expiration date.
+
+
+
+
+### **00:19:36**
+
+
+
+**Kevin Burke:** It would be like autonomy expiration date instead.
+
+**Artur Morais:** Yeah, I guess it would cover uh the the the the what we need.
+
+**Kevin Burke:** Okay. So, uh figure
+
+**Artur Morais:** Yeah. My my first thought would be to uh because since basically the driver license and your SSN DNE is the same uh number here in Spain. So we don't need two fields.
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** Uh my idea at first to not necessarily need to create a new one would be okay uh we let the DNA for the SSN but in the driver license or the opposite we put the SE you know and then for the drivers they're not company they will have duplicated the same but we use only one of them to generate the the invoices you
+
+**Kevin Burke:** Okay. Yeah, I mean we could use another field like the expiration date um that's used for the the driver's license expiration date, but if we don't store that, but it looks like we collect the value and get their license expiration. So, I don't know it if it's just this environment.
+
+
+
+
+### **00:20:59**
+
+
+
+**Kevin Burke:** It's not that big of a deal. Um, I don't know. I'll get some thought to it. I think I'm going to do the company stuff through the identifier, but I'll have to think about how to do the um other thing for the autonom
+
+**Artur Morais:** Yes,
+
+**Kevin Burke:** ID.
+
+**Artur Morais:** sounds good.
+
+**Kevin Burke:** Okay. Okay. I don't know if he heard you. Yeah, because what do we put on it right now? Is it we add the drivers um NIF, right? Or whatever the field is or DNI on the facto.
+
+**Artur Morais:** Yeah.
+
+**Kevin Burke:** Okay. So, the question is, do we need to include both theirs and now the companies or do we just need the companies? Yeah, maybe get Danny, are you there?
+
+**Armando Flores:** I think this we'll need to to review with the accountants I think a little bit
+
+**Daniel Escribano:** See?
+
+**Kevin Burke:** Oh,
+
+**Armando Flores:** further
+
+**Kevin Burke:** why don't you ask your question again, Artur?
+
+**Artur Morais:** Yeah, Danny.
+
+**Kevin Burke:** Okay.
+
+**Daniel Escribano:** for
+
+**Artur Morais:** See?
+
+
+
+
+### **00:22:56**
+
+
+
+**Kevin Burke:** Okay.
+
+**Daniel Escribano:** conductor. for control. No.
+
+**Artur Morais:** says no. No, no, no. value.
+
+**Daniel Escribano:** Right. Internal control. The fat is the thief.
+
+**Kevin Burke:** Just going to look at the PDF here.
+
+**Artur Morais:** Yeah, I was open in here, but yeah,
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** you're ready.
+
+**Kevin Burke:** So that's the company. Okay. So we include the driver name and then their NIF here. So if the driver is for a company, we would in just show the company name here and then this would say CIF instead of NIF. Correct? Or sorry, do we need to include both? I got confused when
+
+**Artur Morais:** Yeah. No, we would need ideally the name of the driver and under it the name of the company and then the SIF.
+
+**Kevin Burke:** Okay. Okay. So we always keep the name of the driver but then we would add a new line
+
+**Artur Morais:** Yeah, it's it's what Denny said more like for us to control because imagine like the company
+
+
+
+
+### **00:24:53**
+
+
+
+**Kevin Burke:** here.
+
+**Artur Morais:** has five drivers. We need we have five invoices and we won't wouldn't know like who's from who, you know,
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** like
+
+**Kevin Burke:** Okay. So name of driver company name and then we won't show n. I'll delete it and then we'll add the CIF of the company.
+
+**Artur Morais:** Yeah.
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** Yeah,
+
+**Daniel Escribano:** Send autonomous.
+
+**Artur Morais:** perfect.
+
+**Kevin Burke:** Okay. All right. Um, I think this makes sense. I just have to figure out, you know, how do I want to do the fields and make it work.
+
+**Artur Morais:** How?
+
+**Kevin Burke:** Um, but that's that's small. Okay. I'll I'll yeah, I'll work on it today and and see what I can do and let you know kind of what I'm
+
+**Artur Morais:** Okay,
+
+**Kevin Burke:** thinking.
+
+**Artur Morais:** sounds good, man.
+
+**Armando Flores:** Good.
+
+**Artur Morais:** Uh, awesome. Dude,
+
+**Kevin Burke:** So,
+
+**Artur Morais:** do you guys want to
+
+**Kevin Burke:** a couple more questions. Um, when I do this, do we need to go do anything backwards in time to correct anything or it's just when I deploy it, we're good.
+
+
+
+
+### **00:26:21**
+
+
+
+**Artur Morais:** Yeah, we have I mean we have two drivers that we paid last Friday, not this one that the ones that complained. They're exactly this situation. They have uh uh companies under their names.
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** I was thinking about like changing manually the the the the the invoices just to send out to him them. But if we can run it again uh for them would be better.
+
+**Kevin Burke:** Okay. Okay, cool.
+
+**Artur Morais:** And then we have like of course the same invoices in our system and the ones that they they they consult they have it.
+
+**Kevin Burke:** All right, sounds good. Well, I don't have a lot on on my plate today. So, I'll just see if I can do this today. Um, so to recap, we're going to track that the driver is autonomous. We're going to track the date that their autonomy ends. I'll create a job that clears that date so we don't have to think about it and just schedule it. And then, so that covers the kind of the contractors.
+
+
+
+
+### **00:27:19**
+
+
+
+**Kevin Burke:** And then when that calculates the what is it like the IRPF or whatever.
+
+**Artur Morais:** Yep.
+
+**Kevin Burke:** So instead of the default 15, if they have the date, then I make it 7%. And then for the contractors, we're going to store the company name and the company CIF in the system. And when we generate an invoice or and sorry, when we calculate taxes, if they have that value, they don't get any IRPF. It only keeps the IVA. Um,
+
+**Artur Morais:** Yep.
+
+**Kevin Burke:** and then when we generate an invoice, we're going to modify it to keep the name of the driver, but then add the company name below it, delete the in uh the NIF, and add the company SIF.
+
+**Artur Morais:** Exactly.
+
+**Kevin Burke:** Okay.
+
+**Artur Morais:** And then I just need to understand where those fields are. So in case whenever a driver we can go through it but like the driver shared their company file I can edit the SIF and and turn it on uh whenever it's necessary.
+
+**Kevin Burke:** Okay, bye.
+
+**Artur Morais:** Awesome.
+
+**Kevin Burke:** Cool.
+
+**Artur Morais:** Thank you man.
+
+**Kevin Burke:** Yep. See you guys.
+
+**Armando Flores:** Damn.
+
+**Artur Morais:** Yeah.
+
+**Daniel Escribano:** Kevin, thank you. Thank you, Kevin.
+
+**Kevin Burke:** Yep. Adios.
+
+
+
+
+### **Transcription ended after 00:28:33**
+
+
+
+*This editable transcript was computer generated and might contain errors. People can also change the text after it was cre

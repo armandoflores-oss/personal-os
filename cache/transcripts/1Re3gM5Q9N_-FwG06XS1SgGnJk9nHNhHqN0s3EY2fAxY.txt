@@ -1,0 +1,763 @@
+# **✍️ Quick notes**
+
+*Please* ***rate the new Quick notes tab*** *by taking a* [*short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=t5NbQY70blkAmamceBFyDxIVOAIIigIgABgBCA&entryPoint=footerQuickNotes&isGoogler=False&lang=en-US)*.*
+
+
+
+## **Mexico Tax Issues - Catchup with Armando**
+
+
+
+Dec 11, 2026
+
+[Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Juliana Turin](mailto:juliana.turin@draiver.com) [Cristhian Herrera](mailto:cristhian.herrera@draiver.com) [Rafael Pagliuso De Andrade](mailto:rafael.andrade@draiver.com) [Julia Diaz](mailto:julia.diaz@draiver.com)
+
+
+
+CAM team split discussion transitioned into operational work plans and detailed Mexican tax compliance reviews.
+
+
+
+## **CAM work plan and strategy**
+
+  - Reviewed the work plan to resolve immediate operational issues in December and plan for 2027.
+  - Julia split into a separate team to resolve ongoing issues with Kevin.
+
+
+
+## **Tax and VAT management for drivers in Mexico**
+
+  - Armando highlighted risks when billing $1,200 for drivers earning $100 monthly due to implicit taxes.
+  - Rafael clarified that VAT credits apply toward outgoing VAT liabilities.
+  - Clients maintain a weekly net pay cycle with monthly tax filings in Mexico.
+
+
+
+## **Next steps**
+
+  - \[Rafael Pagliuso De Andrade\] Schedule a separate follow-up call: with Armando Flores to address the Gemini issues and Mexico client weekly net pay and monthly tax matters after closing the current session.
+
+
+
+
+
+
+**Want to see more?** [View the full notes
+](about:blank)Tip: You can always access your full notes from the left sidebar.
+
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes****
+***](https://support.google.com/meet/answer/14754931)
+
+# **ð Full notes***
+*
+
+ Dec 11, 2026
+
+## **Mexico Tax Issues - Catchup with Armando**
+
+Invited [Gilberto Beledeli](mailto:gilberto.beledeli@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Juliana Turin](mailto:juliana.turin@draiver.com) [Cristhian Herrera](mailto:cristhian.herrera@draiver.com) [Rafael Pagliuso De Andrade](mailto:rafael.andrade@draiver.com) [Julia Diaz](mailto:julia.diaz@draiver.com)
+
+Attachments [Mexico Tax Issues - Catchup with Armando](https://calendar.google.com/calendar/event?eid=MGdsbnJramsycXVjN3JjMXBlMDU4dWkzOXAgZ2lsYmVydG8uYmVsZWRlbGlAZHJhaXZlci5jb20)
+
+Meeting records [Transcript](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?usp=drive_web&tab=t.w94zuh3aaixn)
+
+
+
+
+### **Summary**
+
+CAM team split discussion transitioned into operational work plans and detailed Mexican tax compliance reviews.
+
+**Team Split and Priorities**
+Armando Flores noted team adjustments while Gilberto Beledeli outlined December strategies and projected plans for 2027. Certification requirements and tracking procedures were reviewed by the participants.
+
+**Mexican Tax Frameworks**
+Salesforce integrations and driver compensation metrics were evaluated against Mexican tax frameworks. Financial metrics including VAT limits and income tax obligations received detailed review.
+
+**Billing and Compliance Review**
+Billing scenarios and tax retention calculations were analyzed to address implicit tax risks. Rafael Pagliuso De Andrade concluded the session by reviewing client payment schedules in Mexico.
+
+
+
+
+### **Next steps**
+
+  - \[Rafael Pagliuso De Andrade\] Schedule a separate follow-up call: with Armando Flores to address the Gemini issues and Mexico client weekly net pay and monthly tax matters after closing the current session.
+
+
+
+
+### **Details**
+
+**CAM Meeting and Team Split Discussion**: Armando Flores noted that Jul would not join the session due to resolving an issue with Kevin, leading to split teams. Gilberto Beledeli mentioned they included Jul after observing their involvement in relevant emails, and reported on a meeting held yesterday with the CAM folks to discuss operational details ([00:07:11](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.qq6r6yqingms)).
+
+-----
+
+**Work Plan and December Priorities**: Gilberto Beledeli handed the discussion over to Cristhian Herrera to brief Armando Flores on the current status of the work plan. Cristhian Herrera and Gilberto Beledeli outlined the December strategy focused on resolving urgent issues, while also establishing projected plans for 2027 ([00:08:18](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.463m32se98r2)).
+
+-----
+
+**Certification and Tracking Processes**: Rafael Pagliuso De Andrade, Armando Flores, and Cristhian Herrera reviewed certification requirements, text-checking mechanisms, and tracking procedures ([00:15:25](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.d8kcqfpp374r)).
+
+-----
+
+**Driver Tax and Compensation in Mexico**: The team discussed Salesforce integrations and driver pay structures concerning tax frameworks in Mexico. Gilberto Beledeli and Rafael Pagliuso De Andrade reviewed specific financial metrics, including VAT limits, income tax obligations, and monitoring driver accounts in Mexico ([00:22:50](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.g2lzj08673rk)).
+
+-----
+
+**Network Taxes and Driver Fiscal Status**: Armando Flores, Cristhian Herrera, and Gilberto Beledeli evaluated extra monthly network provisions, control factors, and driver fiscal rights regarding taxation. The participants addressed complexities in network taxation and how driver statuses impact these calculations ([00:32:41](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.j16o3ipjy3zq)).
+
+-----
+
+**Privacy Notice and Authorization Processes**: Rafael Pagliuso De Andrade, Julia Diaz, and Cristhian Herrera addressed privacy notices, platform authorizations, and compliance processes involving drivers, with references to a September implementation timeline ([00:41:40](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.l227y8ljx50e)).
+
+-----
+
+**Billing and Tax Retention Calculations**: Armando Flores raised concerns regarding billing scenarios where drivers earning $100 per month generate a corresponding bill of $1,200 with matching compensation. Armando Flores highlighted the risk of implicit taxes previously declared as zero being charged, emphasizing the need to properly stamp ISR and VAT retentions on a monthly basis to accurately track and match those collections ([00:47:31](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.dnlorow3y4)).
+
+-----
+
+**VAT Credit Management**: Rafael Pagliuso De Andrade and Cristhian Herrera discussed VAT credit management, explaining that accumulated VAT credits can be applied toward outgoing VAT liabilities. They also contrasted these mechanisms with specific operating procedures used in Brazil ([00:50:42](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.u45zt56l3pc4)).
+
+-----
+
+**Client Payment Schedule and Meeting Closure**: Rafael Pagliuso De Andrade, Julia Diaz, and Cristhian Herrera reviewed outstanding concerns, presentation details, and privacy notice processors. To conclude the meeting, Rafael Pagliuso De Andrade noted that clients in Mexico operate on a weekly net pay schedule with taxes settled monthly, before formally closing the session ([00:54:19](https://docs.google.com/document/d/1Re3gM5Q9N_-FwG06XS1SgGnJk9nHNhHqN0s3EY2fAxY/edit?ouid=107114406729300780928#heading=h.2bnpfwpr7pm2)).
+
+
+
+
+*You should review Gemini's notes to make sure they're accurate.* [*Get tips and learn how Gemini takes notes*](https://support.google.com/meet/answer/14754931)
+
+*How is the quality of* ***these specific notes?*** [*Take a short survey*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=t5NbQY70blkAmamceBFyDxIVOAIIigIgABgBCA&detailLevel=standard&hasImages=False&entryPoint=footerMain&isGoogler=False&lang=en-US) *to let us know your feedback, including how helpful the notes were for your needs.****
+***
+
+# **ð Transcript***
+*
+
+ Dec 11, 2026
+
+## **Mexico Tax Issues - Catchup with Armando - Transcript**
+
+### **00:05:20**
+
+
+
+**Rafael Pagliuso De Andrade:** Got
+
+**Gilberto Beledeli:** Hola
+
+**Rafael Pagliuso De Andrade:** to shut the
+
+**Gilberto Beledeli:** was the statements of work.
+
+**Rafael Pagliuso De Andrade:** killer.
+
+**Gilberto Beledeli:** No, if no
+
+**Rafael Pagliuso De Andrade:** Say in for Uh,
+
+**Cristhian Herrera:** Hello.
+
+**Rafael Pagliuso De Andrade:** please
+
+**Gilberto Beledeli:** like this
+
+**Cristhian Herrera:** What's the news?
+
+**Rafael Pagliuso De Andrade:** I'll make some extra money this year with being Santa Claus.
+
+**Gilberto Beledeli:** I say is that time of the year?
+
+**Rafael Pagliuso De Andrade:** Yeah. When Oh, yeah. Look at how my beard is white.
+
+**Armando Flores:** Hello.
+
+**Gilberto Beledeli:** Get down.
+
+**Cristhian Herrera:** Come fast.
+
+**Rafael Pagliuso De Andrade:** By the way,
+
+**Gilberto Beledeli:** I think
+
+**Rafael Pagliuso De Andrade:** just just to remind you, I'm a better dartthrower than you.
+
+**Armando Flores:** Yeah, totally. I mean, that was out of question. But who are you?
+
+**Gilberto Beledeli:** Mhm.
+
+**Armando Flores:** Who are you telling? You didn't you didn't went against me, didn't you, Rafa?
+
+**Rafael Pagliuso De Andrade:** No, because you were afraid to play against me.
+
+**Armando Flores:** I'm a better bowler though.
+
+
+
+
+### **00:07:11**
+
+
+
+**Rafael Pagliuso De Andrade:** You are. I suck at bullying, man. Always have, always will.
+
+**Armando Flores:** Me too. Me too. I mean that's not a compliment. Uh
+
+**Rafael Pagliuso De Andrade:** I Yeah, but you know, because I have to be like a little bit like fed and win and everything. Uh, I was the best in not hitting the pins and Cristhian was there to be to be uh the the the witness.
+
+**Cristhian Herrera:** We need to go more often so I can improve my my numbers.
+
+**Armando Flores:** Yeah, Jul is not going to join because she needs to resolve another issue with um with Kevin. So, we splitted teams. Um,
+
+**Gilberto Beledeli:** Yep. Yeah, I added her uh Armando uh cuz I saw that she was dealing in some emails that she was dealing with this as well, right? So, I thought that should include her. But uh so um we had a meeting yesterday uh with the CAM folks, right? Um, and then they we discussed some details and so on and so on.
+
+
+
+
+### **00:08:18**
+
+
+
+**Gilberto Beledeli:** Uh, but but I I'll let Chris talk because he's the the expert in the matter. Go ahead, Chris. I guess uh probably to the benefit of Armando to put him up to speed with um where we stand with the the the work plan, right? What what we uh what we'll probably do. uh and I think it's December for now to to put down the fire and uh and then going forward 2027 what what we imagine the plan is right
+
+**Cristhian Herrera:** See? Um Juliana Eleance. Uber driver. camp. ETA etc. for some legend. limbs. Seems etc. driver, etc. Come
+
+**Gilberto Beledeli:** El director finak.
+
+**Cristhian Herrera:** see
+
+**Armando Flores:** Ah. Ah. Yeah. Yeah. Yeah. Aos. Okay. s\*\*\*.
+
+**Cristhian Herrera:** me. Foreign speech. Foreign speech. Foreign speech.
+
+**Armando Flores:** No. information. information. No.
+
+
+
+
+### **00:15:25**
+
+
+
+**Cristhian Herrera:** Mhm.
+
+**Armando Flores:** Say better not.
+
+**Cristhian Herrera:** No.
+
+**Armando Flores:** No.
+
+**Cristhian Herrera:** Mhm.
+
+**Armando Flores:** That's nothing new. clusion.
+
+**Cristhian Herrera:** Two, two,
+
+**Armando Flores:** Foreign speech. Foreign speech. Foreign speech.
+
+**Cristhian Herrera:** Mhm.
+
+**Rafael Pagliuso De Andrade:** See, Armando certific FK. Um, quala. Uh,
+
+**Cristhian Herrera:** Same
+
+**Rafael Pagliuso De Andrade:** Okay.
+
+**Cristhian Herrera:** Soup of
+
+**Rafael Pagliuso De Andrade:** Correct. See,
+
+**Armando Flores:** What's that?
+
+**Rafael Pagliuso De Andrade:** I know I know the
+
+**Cristhian Herrera:** heat. Hey, I I I look I Hold on. I don't
+
+**Armando Flores:** Whatever that means.
+
+**Cristhian Herrera:** you see
+
+**Armando Flores:** Kevince.
+
+**Rafael Pagliuso De Andrade:** Good.
+
+**Armando Flores:** Okay. fores.
+
+**Cristhian Herrera:** Okay.
+
+**Armando Flores:** Okay.
+
+**Cristhian Herrera:** Mhm.
+
+**Armando Flores:** Yes. CTO.
+
+**Cristhian Herrera:** two 10
+
+**Armando Flores:** Cleared out. for
+
+**Rafael Pagliuso De Andrade:** Fore\! Foreign\! Foreign\!
+
+**Armando Flores:** Julia.
+
+**Cristhian Herrera:** the text. I use this
+
+**Armando Flores:** Juliana.
+
+**Cristhian Herrera:** forchech. house.
+
+
+
+
+### **00:22:50**
+
+
+
+**Cristhian Herrera:** Okay. drive.
+
+**Armando Flores:** for
+
+**Rafael Pagliuso De Andrade:** Look at that.
+
+**Cristhian Herrera:** Mhm.
+
+**Armando Flores:** Salesforce. CI C
+
+**Cristhian Herrera:** Look at her.
+
+**Armando Flores:** Fine. We oversimplifying.
+
+**Cristhian Herrera:** You know, it's
+
+**Armando Flores:** Repositori Fore
+
+**Cristhian Herrera:** J is dead.
+
+**Armando Flores:** self management. Fine.
+
+**Cristhian Herrera:** Muslim.
+
+**Julia Diaz:** No.
+
+**Armando Flores:** Juliana for correct Mass.
+
+**Cristhian Herrera:** Let's confirm. No.
+
+**Armando Flores:** They make
+
+**Cristhian Herrera:** No,
+
+**Rafael Pagliuso De Andrade:** Bletch.
+
+**Cristhian Herrera:** Mexico. taxision. Heat. Heat.
+
+**Rafael Pagliuso De Andrade:** Call Montto.
+
+**Gilberto Beledeli:** Per say
+
+**Armando Flores:** Driver pay is
+
+**Rafael Pagliuso De Andrade:** Okay. In Mexico.
+
+**Gilberto Beledeli:** C The VAT Max dollars. Yes.
+
+**Cristhian Herrera:** Custom President
+
+**Gilberto Beledeli:** See the income?
+
+**Armando Flores:** Jul.
+
+**Gilberto Beledeli:** See the in the income tax.
+
+**Rafael Pagliuso De Andrade:** No. So
+
+**Gilberto Beledeli:** Please.
+
+**Rafael Pagliuso De Andrade:** notice Cristhian of those drivers. See
+
+**Cristhian Herrera:** Mhm.
+
+**Rafael Pagliuso De Andrade:** I don't know.
+
+**Cristhian Herrera:** Hey.
+
+
+
+
+### **00:32:41**
+
+
+
+**Julia Diaz:** Carlos. No, see
+
+**Armando Flores:** No provision. SMS
+
+**Cristhian Herrera:** Mhm.
+
+**Gilberto Beledeli:** Seago.
+
+**Armando Flores:** extra amount.
+
+**Cristhian Herrera:** No.
+
+**Armando Flores:** The
+
+**Cristhian Herrera:** CI CI extra month.
+
+**Gilberto Beledeli:** Correct.
+
+**Cristhian Herrera:** CI extra month.
+
+**Armando Flores:** Mhm.
+
+**Cristhian Herrera:** Driver.
+
+**Armando Flores:** Control factor.
+
+**Cristhian Herrera:** No, no, no.
+
+**Armando Flores:** for
+
+**Cristhian Herrera:** Electric.
+
+**Armando Flores:** Hey, okay.
+
+**Cristhian Herrera:** Joe
+
+**Armando Flores:** This is driver.
+
+**Cristhian Herrera:** See,
+
+**Gilberto Beledeli:** See? Yeah.
+
+**Armando Flores:** Inress Forever
+
+**Julia Diaz:** They don't miss.
+
+**Cristhian Herrera:** indeed.
+
+**Armando Flores:** drivers. Fore
+
+**Cristhian Herrera:** Stay.
+
+**Armando Flores:** simplications.
+
+**Cristhian Herrera:** two
+
+**Armando Flores:** driver. No,
+
+**Cristhian Herrera:** driver.
+
+**Armando Flores:** no. No, Okay. Drivers. No,
+
+**Cristhian Herrera:** No,
+
+**Armando Flores:** no, this
+
+**Cristhian Herrera:** you know.
+
+**Gilberto Beledeli:** for dollar is the Yes.
+
+**Cristhian Herrera:** Yes.
+
+**Gilberto Beledeli:** Mazos.
+
+**Cristhian Herrera:** See
+
+**Gilberto Beledeli:** See?
+
+**Armando Flores:** Oh, okay.
+
+**Cristhian Herrera:** No fiscal right
+
+**Gilberto Beledeli:** See, see.
+
+**Cristhian Herrera:** Um,
+
+**Armando Flores:** No, the rest of the network is
+
+**Cristhian Herrera:** taxes drivers.
+
+**Rafael Pagliuso De Andrade:** Armando status contak.
+
+
+
+
+### **00:41:40**
+
+
+
+**Rafael Pagliuso De Andrade:** Okay. Bye. Ciao.
+
+**Cristhian Herrera:** Bueno Joles Joim.
+
+**Armando Flores:** ret.
+
+**Cristhian Herrera:** There's another
+
+**Armando Flores:** No.
+
+**Julia Diaz:** Platform.
+
+**Armando Flores:** Okay. It doesn't
+
+**Julia Diaz:** Uhhuh. Uh
+
+**Gilberto Beledeli:** September.
+
+**Julia Diaz:** normal. See That was like
+
+**Cristhian Herrera:** Oh, look at
+
+**Gilberto Beledeli:** El
+
+**Cristhian Herrera:** see Kevin, Mexico.
+
+**Julia Diaz:** Mhm.
+
+**Armando Flores:** There's a No, no, no.
+
+**Cristhian Herrera:** Who's
+
+**Armando Flores:** Okay.
+
+**Cristhian Herrera:** the Maybe
+
+**Rafael Pagliuso De Andrade:** Sequenc. Still allowed to run in.
+
+**Julia Diaz:** Oh.
+
+**Cristhian Herrera:** true boy.
+
+**Gilberto Beledeli:** See that? See the equipment.
+
+**Armando Flores:** Okay. No. Okay. for saychech. foreign. Fore
+
+**Rafael Pagliuso De Andrade:** CL.
+
+**Armando Flores:** information.
+
+**Cristhian Herrera:** What's that?
+
+**Rafael Pagliuso De Andrade:** No, no, no.
+
+**Armando Flores:** Mhm.
+
+**Rafael Pagliuso De Andrade:** Roberto and Cristhian privacy notice. There
+
+**Cristhian Herrera:** a\*\*\*\*\*\*. That's
+
+**Armando Flores:** Orients.
+
+**Rafael Pagliuso De Andrade:** was the process. Christians.
+
+**Armando Flores:** Don't.
+
+
+
+
+### **00:47:31**
+
+
+
+**Rafael Pagliuso De Andrade:** Okay.
+
+**Julia Diaz:** Privacy notice and authoriz Mhm.
+
+**Cristhian Herrera:** Mhm. See?
+
+**Rafael Pagliuso De Andrade:** Oh,
+
+**Julia Diaz:** Mhm. That's
+
+**Cristhian Herrera:** Must
+
+**Armando Flores:** Camp driver
+
+**Cristhian Herrera:** give us the moon.
+
+**Armando Flores:** complete.
+
+**Rafael Pagliuso De Andrade:** Cross drivers.
+
+**Cristhian Herrera:** I'd like to
+
+**Armando Flores:** No sound driver.
+
+**Rafael Pagliuso De Andrade:** See drivers.
+
+**Armando Flores:** Mhm.
+
+**Rafael Pagliuso De Andrade:** Driver. See
+
+**Armando Flores:** You mean we we would let's say let's say they earned $100 a month. So, we gave we give them well we bill uh $1,200 and we give them a compensation for that bill. That's what you're saying because they're going to be implicit taxes that they already declared as zero and they will be charged as whatever right now, right? But my point is that those taxes we already collected them the ISR and the EVA. So, so that is that is what I think is the dangerous part because they will have them We we need to also stamp those that we should have stamped on a monthly basis and we would need to stamp those that and I don't know how are we matching those retentions.
+
+
+
+
+### **00:50:42**
+
+
+
+**Cristhian Herrera:** Star boy.
+
+**Armando Flores:** See, This is him.
+
+**Cristhian Herrera:** Fine. as as consumed.
+
+**Rafael Pagliuso De Andrade:** I'm Okay.
+
+**Cristhian Herrera:** Mhm. Mhm. Was that you?
+
+**Rafael Pagliuso De Andrade:** The to the VAT. We can always say no
+
+**Cristhian Herrera:** No. No.
+
+**Rafael Pagliuso De Andrade:** credit to the VAT. VAT credit.
+
+**Cristhian Herrera:** Mhm.
+
+**Rafael Pagliuso De Andrade:** No, you can use it towards outgoing VAT.
+
+**Cristhian Herrera:** H Okay.
+
+**Rafael Pagliuso De Andrade:** No.
+
+**Cristhian Herrera:** Okay.
+
+**Rafael Pagliuso De Andrade:** See,
+
+**Cristhian Herrera:** Yeah. To make it creditable. Mhm.
+
+**Rafael Pagliuso De Andrade:** see. The Ed to leave or not.
+
+**Cristhian Herrera:** Clark driver told me
+
+**Armando Flores:** No. No.
+
+**Rafael Pagliuso De Andrade:** in Brazil.
+
+**Cristhian Herrera:** Mhm. She say you're Come on. Come on.
+
+**Rafael Pagliuso De Andrade:** M. Oh. Oh. Oh no. Oh no. Ready?
+
+**Cristhian Herrera:** know I said No.
+
+**Armando Flores:** them.
+
+
+
+
+### **00:54:19**
+
+
+
+**Cristhian Herrera:** See?
+
+**Rafael Pagliuso De Andrade:** Hey
+
+**Julia Diaz:** Welcome.
+
+**Cristhian Herrera:** Okay. Join. Gentiles.
+
+**Rafael Pagliuso De Andrade:** thinko.
+
+**Armando Flores:** He All right.
+
+**Rafael Pagliuso De Andrade:** No, no, no.
+
+**Julia Diaz:** Mhm.
+
+**Armando Flores:** Mr. Yakon drinks fast.
+
+**Rafael Pagliuso De Andrade:** No, no, no.
+
+**Julia Diaz:** Mr. Poas. Um,
+
+**Armando Flores:** This is most important.
+
+**Julia Diaz:** Let's put
+
+**Cristhian Herrera:** Stink up the on.
+
+**Armando Flores:** Damn.
+
+**Cristhian Herrera:** No,
+
+**Rafael Pagliuso De Andrade:** Sink
+
+**Cristhian Herrera:** see
+
+**Rafael Pagliuso De Andrade:** Julacy
+
+**Armando Flores:** Yeah. Okay.
+
+**Rafael Pagliuso De Andrade:** notice. Um um processor. Okay.
+
+**Armando Flores:** You don't
+
+**Julia Diaz:** on the temple. Mhm.
+
+**Rafael Pagliuso De Andrade:** See yesterday concerns
+
+**Julia Diaz:** Mhm.
+
+**Cristhian Herrera:** I don't know.
+
+**Julia Diaz:** Prevention. All right,
+
+**Armando Flores:** Okay.
+
+**Rafael Pagliuso De Andrade:** Sinkia
+
+**Cristhian Herrera:** Exactly.
+
+**Julia Diaz:** you see
+
+**Rafael Pagliuso De Andrade:** say presentation says
+
+**Cristhian Herrera:** Where?
+
+**Armando Flores:** Hey, driver.
+
+**Cristhian Herrera:** Okay. Yeah.
+
+**Armando Flores:** Alak and Elon Hops and Montter and
+
+**Julia Diaz:** Same.
+
+**Armando Flores:** etc. So no cricket.
+
+**Rafael Pagliuso De Andrade:** No, no.
+
+**Armando Flores:** No, wait.
+
+**Julia Diaz:** Boy,
+
+**Rafael Pagliuso De Andrade:** Okay, Armando, let's let's just close this one. So, so Gemini issues and then uh I'll I'll call it on a separate one
+
+**Armando Flores:** Okay.
+
+**Rafael Pagliuso De Andrade:** or or just before uh let me see here.
+
+**Julia Diaz:** you
+
+**Rafael Pagliuso De Andrade:** We have the clients. They pay Mexico uh weekly net pay taxes monthly, right? Okay. I'll Yeah. All right. Let's close this one.
+
+**Armando Flores:** You guys.
+
+**Rafael Pagliuso De Andrade:** And another body.
+
+**Cristhian Herrera:** I
+
+
+
+
+### **Transcription ended after 00:59:46**
+
+
+
+*This editable transcript was computer generated and might contain errors. People can also change the text after it was cre
