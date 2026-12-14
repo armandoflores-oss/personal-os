@@ -7,7 +7,7 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**49 cards**
+**50 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
@@ -33,6 +33,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[diga-haga|Cuando le diga a Armando que NO haga algo y a la vez que SÍ haga una variante, s]]
 - [[entrega-brief-diario|Entrega del brief diario: Slack y Claude Code]]
 - [[entrega-brief-va-dentro|La entrega del brief va DENTRO de la conversacion donde Armando ya esta trabajan]]
+- [[facturacion-calcular-driver-pay|Al calcular driver pay como % de facturación, separar los pass-throughs (gasolin]]
 - [[fragmentos-transcripcion-tareas|Fragmentos de transcripción no son tareas]]
 - [[graficos-decks-draiver-estilo|Gráficos para decks de Draiver: estilo Draiver profesional y de vanguardia (pale]]
 - [[hizo-brief-sirviera-despues|Lo que hizo que el brief sirviera, despues de tres quejas: (1) entregarlo dentro]]

@@ -14,6 +14,7 @@ _Hub. Concentra la densidad de enlaces para que las cards sueltas se mantengan l
 
 ## Reglas que aplican
 
+- [[facturacion-calcular-driver-pay|Al calcular driver pay como % de facturación, separar los pass-throughs (gasolin]]
 - [[zapata-correos-facturacion-cobranza|Los correos de facturación y cobranza (Zapata Logistics y similares) los ejecuta]]
 
 ## Gente
