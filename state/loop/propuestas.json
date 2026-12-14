@@ -32,23 +32,14 @@
   "vence": "2026-11-22T01:41:22+00:00",
   "vetada": true
  },
- "32c2942198ad": {
-  "code": "T-117",
-  "creada": "2026-12-11T00:42:49+00:00",
-  "degradada": null,
-  "evidencia": "20 días sin movimiento: eran las notas automáticas de la 'Diaria Spain Launch' del 20-nov; nada indica que sigas debiendo una respuesta, pero tampoco hay registro de que la diste.",
-  "firewalled": false,
-  "titulo": "Responder a Uber: Notes: “Diaria Spain Launch” Nov 20, 2026",
-  "vence": "2026-12-14T00:42:49+00:00"
- },
  "42c0427b2108": {
   "code": "T-118",
-  "creada": "2026-12-11T00:42:49+00:00",
+  "creada": "2026-12-12T00:48:14+00:00",
   "degradada": null,
-  "evidencia": "17 días sin movimiento y el remitente es un boletín de Substack, no una persona esperando respuesta; parece tarea creada por error de la ingesta.",
+  "evidencia": "18 días sin movimiento y es un boletín de Substack, no un correo que espere respuesta tuya; nada confirma que lo hayas atendido.",
   "firewalled": false,
   "titulo": "Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
-  "vence": "2026-12-14T00:42:49+00:00"
+  "vence": "2026-12-15T00:48:14+00:00"
  },
  "4eef98d452a7": {
   "aplicada": "2026-10-13T15:09:10+00:00",
@@ -73,14 +64,23 @@
   "vetada": true,
   "vetada_el": "2026-09-29T15:08:38+00:00"
  },
+ "711f1e0f78ac": {
+  "code": "T-124",
+  "creada": "2026-12-12T00:48:14+00:00",
+  "degradada": null,
+  "evidencia": "14 días sin movimiento y la fecha que pedía el hilo (4-dic, registro de privacidad España) ya pasó; no hay registro de que se contestó.",
+  "firewalled": false,
+  "titulo": "Seguimiento con Kavak: Spain data privacy register: NetSuite and Finout questions by Dec 4",
+  "vence": "2026-12-15T00:48:14+00:00"
+ },
  "8e183c69518e": {
   "code": "T-120",
-  "creada": "2026-12-11T00:42:49+00:00",
+  "creada": "2026-12-12T00:48:14+00:00",
   "degradada": null,
-  "evidencia": "16 días sin movimiento desde que te mencionaron en el doc de Revenue Forecast; no hay registro de que lo atendiste ni de que alguien insistió.",
+  "evidencia": "17 días sin movimiento en la mención del doc Revenue Forecast; parece ya atendida o caducada, pero no hay registro de que respondiste.",
   "firewalled": false,
   "titulo": "Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...",
-  "vence": "2026-12-14T00:42:49+00:00"
+  "vence": "2026-12-15T00:48:14+00:00"
  },
  "98a19d836c49": {
   "aplicada": "2026-11-23T18:36:41+00:00",
@@ -159,5 +159,14 @@
   "titulo": "Seguimiento con Mg: JULIANA TURIN mentioned you in Contrato de Traslado - TURBOFIN DRIVERDO  06102026 (6ac99886fe)",
   "vence": "2026-11-24T00:47:39+00:00",
   "vetada": true
+ },
+ "fe4eaee277c3": {
+  "code": "T-121",
+  "creada": "2026-12-12T00:48:14+00:00",
+  "degradada": null,
+  "evidencia": "14 días sin movimiento en el hilo de Santander (financiación de circulante España); no hay confirmación de que se cerró, solo silencio.",
+  "firewalled": false,
+  "titulo": "Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante",
+  "vence": "2026-12-15T00:48:14+00:00"
  }
 }

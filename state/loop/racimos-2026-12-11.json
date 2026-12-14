@@ -1,0 +1,19 @@
+{
+ "desde": "2026-12-04",
+ "correcciones": 6,
+ "racimos": [
+  {
+   "n": 2,
+   "textos": [
+    "En slides de townhall/all hands usar la terminología de México: Revenue = venta neta (no 'Billings') y Gross margin = margen después de pago a conductor y segur",
+    "En el slide de España del townhall se dejan las cifras absolutas en euros (revenue y gross margin), aunque en general el all-hands evita mostrar dinero."
+   ]
+  }
+ ],
+ "sueltas": [
+  "En los decks para BCA (aunque esté el equipo tech del grupo) sí se dice que la adaptación del Hauler Planner lleva fee, con la parte comercial pendiente de defi",
+  "Gráficos para decks de Draiver: estilo Draiver profesional y de vanguardia (paleta Asphalt/Mocha/Teal, motivo de líneas con punto), no sketchy/hand-drawn.",
+  "En el deck BCA/FTL sí van los fees discutidos con Nico (25-30k€ adaptación/días en sitio + IA por créditos o ~1k€/mes), como rango por acordar.",
+  "Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancún van con copia a Julia Diaz: usar el grupo de Slack Armando + José Durán + Juli"
+ ]
+}

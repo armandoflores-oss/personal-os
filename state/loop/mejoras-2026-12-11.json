@@ -1,0 +1,8 @@
+{"mejoras":[
+  {"titulo":"Que `weekly.py cluster` imprima el texto completo de cada corrección",
+   "toca":"scripts/weekly.py (salida de `cluster`)",
+   "por":"La salida corta cada corrección a ~160 caracteres. En la semana del 2026-12-04 cuatro de las seis quedaron cortadas a media frase (BCA fee, terminología del townhall, copia a Julia Diaz), y el pase semanal tiene que decidir si son regla durable sin poder leer la excepción ni el alcance, y sin permiso de abrir otro archivo."},
+  {"titulo":"Detectar en la captura la corrección que repite una ya guardada sobre el mismo cliente/deck",
+   "toca":"scripts/capture.py (`signal --kind correction`) y el agrupador de scripts/weekly.py",
+   "por":"Esta semana hubo dos correcciones que dicen lo mismo con otras palabras (en el deck de BCA sí van los fees del Hauler Planner) y el agrupador las dejó como sueltas, mientras que juntó en un racimo dos correcciones del townhall que son reglas distintas (terminología vs. cifras en euros de España). Comparar por palabras agrupa por tema, no por regla: 1 racimo falso y 1 par real perdido en 6 correcciones."}
+]}
