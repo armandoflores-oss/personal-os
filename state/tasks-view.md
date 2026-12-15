@@ -36,3 +36,6 @@
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
 - **T-153** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438
 
+## Operación semanal y márgenes
+- **T-160** Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
+

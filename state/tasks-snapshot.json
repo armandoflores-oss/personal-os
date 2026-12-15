@@ -3522,6 +3522,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "c9bcc840f992": {
+  "action": "preparar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-160",
+  "counterparty": "fede",
+  "created": "2026-12-15T16:49:02+00:00",
+  "domain": "operacion-semanal",
+  "due_date": null,
+  "evidence": "Armando, ask for the answer by Thursday 17 December.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27a7c099f78cc4",
+  "status": "open",
+  "task_id": "c9bcc840f992",
+  "title": "Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "cc7640c70557": {
   "action": "preparar",
   "applied": false,
