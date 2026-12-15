@@ -1,0 +1,13 @@
+{"decisiones": [
+ {"task_id": "8e183c69518e", "clase": "blanda", "evidencia": "20 días sin ningún movimiento en la tarea del Revenue Forecast; nadie confirmó que se entregó, pero tampoco se ha vuelto a tocar. Se propone cerrar por inactividad."},
+ {"task_id": "fe4eaee277c3", "clase": "blanda", "evidencia": "17 días sin movimiento en el seguimiento de la financiación de circulante con Santander; no hay confirmación de cierre, solo silencio. Se propone cerrar por inactividad."},
+ {"task_id": "711f1e0f78ac", "clase": "blanda", "evidencia": "17 días sin movimiento y la fecha del propio asunto (preguntas de NetSuite/Finout para el 4-dic) ya pasó hace 10 días; no hay confirmación de que se contestó. Se propone cerrar por inactividad."},
+ {"task_id": "cf7b6989a820", "clase": "blanda", "evidencia": "14 días sin movimiento en el seguimiento del seguro de salud de diciembre con Pylc; sin confirmación de cierre. Se propone cerrar por inactividad."},
+ {"task_id": "42709e1f4cb6", "clase": "ninguna", "evidencia": "Solo consta que el tema del contrato con Turbofin se tocó en una junta (2 palabras coincidentes); eso no dice que ya se le respondió."},
+ {"task_id": "ae735cc04013", "clase": "ninguna", "evidencia": "Solo consta que el diagnóstico de Element se tocó en una junta (2 palabras coincidentes); no hay registro de que el seguimiento quedó hecho."},
+ {"task_id": "3278d58814ef", "clase": "ninguna", "evidencia": "Lo que hay es a Nico opinando sobre el fee (25-30k y créditos por consumo de IA); la parte de Armando viene vacía y nada dice que la propuesta ya se mandó a FTL."},
+ {"task_id": "81274e841723", "clase": "ninguna", "evidencia": "La entrega Mérida-Cancún de Tesla se mencionó en una junta (3 palabras coincidentes), sin registro de que el seguimiento se cerró."},
+ {"task_id": "f5564078cc10", "clase": "ninguna", "evidencia": "El contrato con Ayvens se trató en una junta (4 palabras coincidentes), pero tratarlo no es haber enviado la revisión de status."},
+ {"task_id": "732389ce4a4a", "clase": "ninguna", "evidencia": "Edenred se mencionó en una junta (2 palabras coincidentes); nada indica que ya se respondió el correo de avances."},
+ {"task_id": "b6d59f7cf8a3", "clase": "ninguna", "evidencia": "NR Finance se trató en una junta (3 palabras coincidentes); no hay registro de que ya se le respondió."}
+]}

@@ -3,8 +3,6 @@
 <!-- Vista generada — NO editar a mano. Regenerar: python3 scripts/task.py rebuild -->
 
 ## Cotizaciones y pendientes operativos
-- **T-118** Responder a Substack: “But in the more tender moments, I still sometimes wonder whether I’ve failed them”
-- **T-120** Preparar a Docs: Revenue Forecast ... - @armando.flores@draiver.com Can you p...
 - **T-125** Seguimiento con Pylc: DriverDo December Health Insurance
 - **T-127** Enviar a Gruhaber: CONCILIAR
 - **T-128** Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221
@@ -15,14 +13,13 @@
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
 - **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 - **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
-- **T-149** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-151** Responder a Nrfm: Draiver Logística NR Finance
 - **T-154** Seguimiento con Paulo Ferrato: Spain data privacy register: NetSuite and Finout questions by Dec 4
 - **T-155** Seguimiento con Jaqueline Sanches: Mexico team: Julia's promotion and a new junior hire (confidential)
+- **T-156** Revisar a Docs: Draiver Platform ... - @armando.flores@draiver.com Hey Arman...
+- **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
 
 ## Operación Kavak
-- **T-121** Seguimiento con Kavak: BANCO SANTANDER Draiver España: financiación de circulante
-- **T-124** Seguimiento con Kavak: Spain data privacy register: NetSuite and Finout questions by Dec 4
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026
 
 ## Reuniones España
