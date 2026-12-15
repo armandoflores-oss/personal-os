@@ -1,0 +1,1136 @@
+# **✍️ Notas rápidas**
+
+## **Diaria Spain Launch**
+
+dic 14, 2026
+
+[Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) [Artur Morais](mailto:artur.morais@draiver.com)
+
+Incidencias logísticas y automatización de procesos y optimización de flujos con inteligencia artificial definieron las operaciones.
+
+## **Gestión de incidencias operativas y conductores**
+
+  - Daniel gestionó un golpe de vehículo con Clicars organizando una reparación estética antes de la entrega.
+  - Daniel determinó dar de baja al conductor responsable de una multa no registrada y solicitar dinero.
+
+## **Protocolo de incorporación para nuevos transportistas**
+
+  - Daniel y Artur implementaron alertas automáticas para enviar manuales y videos ante la primera reserva.
+
+## **Reestructuración organizativa del área logística**
+
+  - Jacob asumirá la coordinación logística diaria desde enero relevando a Jesús en sus funciones operativas.
+  - Jesús pasará a liderar los proyectos relacionados con la IA a partir del próximo mes.
+
+## **Optimización de la IA en los canales de soporte**
+
+  - La IA funciona como filtro temporal actual, aunque presenta limitaciones operativas y excesivos escalados de tickets.
+  - Daniel propuso implementar menús desplegables estructurados para optimizar la categorización de consultas de los conductores.
+  - El equipo evaluará la integración entre WATI y HubSpot para automatizar el enrutamiento de casos.
+  - Artur creará viajes genéricos en producción para simular incidencias y evaluar el rendimiento del sistema automatizado.
+
+## **Márgenes financieros y estrategia de contratación comercial**
+
+  - El margen operativo aumentó desde un 20% hasta rozar el 40% mediante normas estrictas.
+  - El tiempo medio de reserva se redujo a 1 hora conforme los conductores adoptaron la aplicación.
+  - El equipo acordó priorizar la contratación de un perfil comercial Hunter frente a un recurso de soporte.
+
+## **Próximos pasos**
+
+  - \[Daniel Escribano\] Enviar la plantilla y los manuales de procedimiento y protocolo: a los conductores nuevos desde WATI al recibir la alerta de reserva de su primer transporte.
+  - \[Daniel Escribano\] Dar de baja al conductor del incidente de la multa: tras haber recogido el vehículo la tarde anterior sin registrarlo en la aplicación y solicitado dinero al comercial y al cliente final para gasolina.
+  - \[Daniel Escribano\] Revisar la implementación y eficacia de la IA con Juliana y Artur Morais: para asegurar que el sistema filtre y derive correctamente los casos operativos tanto en WATI como por teléfono antes de que escale el volumen.
+  - \[Daniel Escribano\] Gestionar el soporte operativo de las cuentas: a corto plazo mientras se incorporan los nuevos perfiles de área manager y la IA asume el filtrado inicial.
+  - \[Artur Morais\] Procesar las deducciones de los conductores: una vez que Kevin ha solucionado la incidencia técnica, enfocándose principalmente en los 2 casos ya identificados.
+  - \[Artur Morais\] Revisar con Juliana el flujo de escalado de tickets y el manejo entre HubSpot y WATI: durante la próxima reunión con el equipo de Yaque para definir la mejor forma de gestionar las conversaciones y el enrutamiento automático de casos.
+  - \[Artur Morais\] Realizar un análisis del desempeño de la IA: a mitad de semana para identificar mejoras y reducir la tasa excesiva de escalado de tickets hacia los agentes.
+  - \[Artur Morais\] Platicar con Juliana sobre cómo replicar y configurar la IA: el día de hoy para entender sus limitaciones actuales, definir los desarrollos futuros del equipo y establecer un flujo de derivación claro hacia los humanos antes de que aumente el volumen operativo.
+  - \[Artur Morais\] Gestionar el soporte técnico de la aplicación a corto plazo: mientras se termina de entrenar y configurar la IA para que filtre y derive automáticamente las incidencias de funcionamiento.
+  - \[Unassigned\] Revisar el historial del conductor de primer año: para verificar y ajustar su porcentaje de deducción al 7%.
+  - \[Unassigned\] Crear viajes genéricos o cuentas de prueba en producción: para que el equipo pueda simular incidencias de conductores y evaluar las respuestas de la IA.
+  - \[Unassigned\] Abrir una vacante para el área comercial: priorizando la contratación de un perfil Hunter en lugar de soporte, tras confirmar que el candidato previo Pablo ya aceptó otro empleo y acordar que la IA cubrirá el soporte inicial.
+
+*Revisa las notas de Gemini para asegurarte de que sean precisas.*
+
+# **📖 Notas completas**
+
+ dic 14, 2026
+
+## **Diaria Spain Launch**
+
+Invitado [Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) [Artur Morais](mailto:artur.morais@draiver.com)
+
+Archivos adjuntos [Diaria Spain Launch](https://calendar.google.com/calendar/event?eid=MzY3dWlhYW9qYXQxOG5qdjRkcDh2MGEwdjRfMjAyNjEyMTRUMTQzMDAwWiBhcm1hbmRvLmZsb3Jlc0Bkcml2ZXJkby5jb20) [Notes - Diaria Dani/ Armando](https://docs.google.com/document/d/1j5t5mWLyC4RxCiFJqWGKgFX75xHRLXBB2cbRmXrQGI8/edit)
+
+Registros de la reunión [Transcripción](https://docs.google.com/document/d/18CRU774UUt4SPMLIEyP44UWlcxPpkANEwew88NoT_pA/edit?usp=drive_web&tab=t.cvzm9shv9s27)
+
+### **Resumen**
+
+Incidencias logísticas y automatización de procesos y optimización de flujos con inteligencia artificial definieron las operaciones.
+
+**Gestión de incidentes de transporte**
+El percance con un vehículo fue resuelto directamente en la campa con una reparación superficial. La baja definitiva de un conductor se aplicó debido al uso irregular de un automóvil y solicitudes de dinero.
+
+**Automatización con inteligencia artificial**
+El rendimiento del asistente virtual evidenció limitaciones conversacionales y la necesidad de rediseñar los flujos operativos. Se propuso implementar menús desplegables para agilizar la resolución de consultas.
+
+**Estrategia logística y márgenes**
+La aplicación de normas internas incrementó el margen de beneficio hasta casi el 40 por ciento. La prioridad presupuestaria se enfocará en el área comercial en lugar de la contratación para soporte.
+
+### **Decisiones**
+
+## **Acordada**
+
+  - **Envio de protocolo a conductores nuevos** Se acordó enviar un protocolo y manual de procedimiento a los conductores nuevos de forma inmediata en cuanto reserven su primer transporte.
+  - **Baja de conductor por incidencias graves** Se decidió dar de baja al conductor que acumuló incidencias graves y solicitó dinero de forma irregular para gasolina.
+  - **Reorganizacion de roles de logistica** Se estableció que a partir de enero Jesús se encargará de la inteligencia artificial, Pablo asumirá el mando de logística y Jacob liderará la organización del día a día.
+  - **Priorizacion de recursos en comercial** Se acordó priorizar la asignación de recursos en el área comercial en lugar de soporte, confiando en que la inteligencia artificial y la gestión de cada área manager cubran las incidencias.
+
+### **Próximos pasos**
+
+  - \[Daniel Escribano\] Enviar la plantilla y los manuales de procedimiento y protocolo: a los conductores nuevos desde WATI al recibir la alerta de reserva de su primer transporte.
+  - \[Daniel Escribano\] Dar de baja al conductor del incidente de la multa: tras haber recogido el vehículo la tarde anterior sin registrarlo en la aplicación y solicitado dinero al comercial y al cliente final para gasolina.
+  - \[Daniel Escribano\] Revisar la implementación y eficacia de la IA con Juliana y Artur Morais: para asegurar que el sistema filtre y derive correctamente los casos operativos tanto en WATI como por teléfono antes de que escale el volumen.
+  - \[Daniel Escribano\] Gestionar el soporte operativo de las cuentas: a corto plazo mientras se incorporan los nuevos perfiles de área manager y la IA asume el filtrado inicial.
+  - \[Artur Morais\] Procesar las deducciones de los conductores: una vez que Kevin ha solucionado la incidencia técnica, enfocándose principalmente en los 2 casos ya identificados.
+  - \[Artur Morais\] Revisar con Juliana el flujo de escalado de tickets y el manejo entre HubSpot y WATI: durante la próxima reunión con el equipo de Yaque para definir la mejor forma de gestionar las conversaciones y el enrutamiento automático de casos.
+  - \[Artur Morais\] Realizar un análisis del desempeño de la IA: a mitad de semana para identificar mejoras y reducir la tasa excesiva de escalado de tickets hacia los agentes.
+  - \[Artur Morais\] Platicar con Juliana sobre cómo replicar y configurar la IA: el día de hoy para entender sus limitaciones actuales, definir los desarrollos futuros del equipo y establecer un flujo de derivación claro hacia los humanos antes de que aumente el volumen operativo.
+  - \[Artur Morais\] Gestionar el soporte técnico de la aplicación a corto plazo: mientras se termina de entrenar y configurar la IA para que filtre y derive automáticamente las incidencias de funcionamiento.
+  - \[Unassigned\] Revisar el historial del conductor de primer año: para verificar y ajustar su porcentaje de deducción al 7%.
+  - \[Unassigned\] Crear viajes genéricos o cuentas de prueba en producción: para que el equipo pueda simular incidencias de conductores y evaluar las respuestas de la IA.
+  - \[Unassigned\] Abrir una vacante para el área comercial: priorizando la contratación de un perfil Hunter en lugar de soporte, tras confirmar que el candidato previo Pablo ya aceptó otro empleo y acordar que la IA cubrirá el soporte inicial.
+
+### **Detalles**
+
+**Incidente con el vehículo de transporte de Clicars**: Daniel Escribano informó sobre un percance con un coche de Clicars durante su primer transporte, en el cual el conductor intentó evadir la responsabilidad utilizando un seguro privado para evitar el pago de la franquicia, argumentando que le habían dado un golpe estando estacionado sin solicitar las grabaciones de la gasolinera (00:02:46). Daniel Escribano exigió la entrega del parte oficial en lugar de una captura de pantalla y advirtió sobre las repercusiones de dicha conducta. Asimismo, Daniel Escribano se comunicó de inmediato con Jesús y Gabi, quienes agradecieron la notificación oportuna y coordinaron el pulido o reparación superficial de la pieza afectada directamente en la campa antes de la recepción por parte del cliente final de Clicars (00:03:56) (00:06:42).
+
+-----
+
+**Protocolo para nuevos conductores y prevención de cancelaciones**: Daniel Escribano y Artur Morais analizaron que las principales incidencias ocurren habitualmente con transportistas novatos durante el primer servicio (00:06:42). Para contrarrestar las cancelaciones acompañadas de múltiples motivos, Daniel Escribano configuró una alarma en el sistema de tráfico para enviar de forma automatizada un paquete informativo tan pronto se reserve el servicio. Dicho envío incluye una plantilla en WATI denominada Primer viaje, acompañada de un video elaborado por Artur Morais y dos documentos en PDF creados por Daniel Escribano que detallan los procedimientos y protocolos operativos obligatorios sobre tickets y matrículas (00:07:45) (00:09:51).
+
+-----
+
+**Baja de conductor por incidencias graves y revisión de deducciones**: Daniel Escribano comunicó la decisión de dar de baja definitiva a un conductor que recogió un vehículo la tarde previa sin registrarlo en la aplicación, lo utilizó para fines personales, acumuló una multa matutina y solicitó dinero en efectivo tanto al comercial como al cliente final para realizar la entrega (00:10:58). Por otro lado, Artur Morais y Daniel Escribano comentaron que Kevin resolvió el asunto relativo a las deducciones y acordaron revisar el historial operativo de un transportista que solicitó una deducción del siete por ciento (00:13:08).
+
+-----
+
+**Cambios en la estructura logística y relaciones con clientes**: Daniel Escribano anunció que a partir de enero Jacob asumirá la coordinación de la logística diaria en sustitución de Jesús, quien pasará a liderar los proyectos de inteligencia artificial, mientras que Pablo continuará al frente de la dirección general de logística (00:14:17). Daniel Escribano destacó el buen entendimiento con Jacob, nacido en Polonia, y contrastó la fluidez de la relación comercial con Clicars frente a las discrepancias surgidas con clientes como Yomobo a raíz de problemas con los conductores (00:15:44).
+
+-----
+
+**Evaluación del rendimiento del asistente de inteligencia artificial con Juliana**: Artur Morais y Daniel Escribano evaluaron junto a Armando Flores el funcionamiento actual de la inteligencia artificial implementada por Juliana, coincidiendo en que, si bien resulta útil para ganar tiempo durante los fines de semana y ofrece un trato cordial, carece de capacidad resolutiva y tiende a escalar los tickets o a repetir respuestas circulares (00:18:05) (00:29:00). Daniel Escribano expuso el caso de un transportista de nombre Felipe que realiza llamadas insistentes, evidenciando que la herramienta se limita a recapitular la información aportada sin proporcionar soluciones directas, por lo que resulta necesario rediseñar los flujos conversacionales (00:20:43).
+
+-----
+
+**Gestión de tickets y automatización en Hubspot y WATI**: Daniel Escribano y Artur Morais debatieron la estrategia para canalizar adecuadamente los tickets mediante Hubspot y WATI, determinando que los asuntos operativos se asignen de forma automática a los gestores logísticos y las incidencias relacionadas con la aplicación o productos se deriven a Artur Morais (00:23:58). Artur Morais confirmó que Hubspot almacena métricas e indicadores clave de rendimiento para medir los tiempos de resolución de cada gestor, lo cual permitirá liberar a Artur Morais de las tareas de soporte técnico a corto y mediano plazo conforme se incorpore el nuevo personal (00:25:04).
+
+-----
+
+**Capacidades de la inteligencia artificial y sincronización de datos con Shirsa**: Artur Morais y Daniel Escribano examinaron la aptitud de la inteligencia artificial para interpretar los rangos de fechas de inicio y límite establecidos en los movimientos, lo que facilitará que los conductores modifiquen las horas en servicios flexibles de manera automatizada (00:30:22). Adicionalmente, Artur Morais confirmó que ya reportó un fallo detectado el viernes pasado referente a la sincronización de datos en los viajes finalizados con los concesionarios de Shirsa, observando una evolución favorable en el sistema (00:31:20).
+
+-----
+
+**Propuestas de mejora para los flujos de interacción de la inteligencia artificial**: Daniel Escribano sugirió estructurar las interacciones del asistente virtual mediante menús desplegables para clasificar las consultas en operaciones, sistema u otras categorías, requiriendo el identificador del transporte y el problema específico para agilizar la solución en pocos pasos (00:33:43) (00:35:57). Aunque Artur Morais y Armando Flores plantearon que un formato de menú rígido podría disminuir la naturalidad conversacional frente al procesamiento de lenguaje natural, acordaron consultar esta alternativa con el equipo, además de revisar el tratamiento de imágenes y la gestión de mensajes de audio enviados por los transportistas (00:36:59).
+
+-----
+
+**Pruebas del asistente virtual y futura integración de llamadas telefónicas**: Armando Flores propuso realizar pruebas prácticas simulando ser un conductor en situaciones reales como accidentes o repostaje de combustible para comprobar las respuestas de la inteligencia artificial directamente en el entorno de producción mediante la creación de viajes de prueba en Salesforce (00:40:41). Asimismo, Daniel Escribano planteó extender la automatización a las llamadas telefónicas en el futuro, derivando las comunicaciones hacia el responsable correspondiente según la naturaleza de la consulta, un modelo operativo inspirado en el funcionamiento en Estados Unidos que se analizará con Juliana (00:41:44).
+
+-----
+
+**Revisión de la operativa con Clicars y preocupación por el volumen estacional**: Daniel Escribano confirmó que la operativa con Clicars comenzó exitosamente tras solventar el incidente matutino del vehículo con daños, subrayando que en el sector empresarial la capacidad de respuesta define la calidad de una organización (00:44:44). Daniel Escribano y Artur Morais repasaron el estado de las cuentas, señalando que Shirsa genera transportes con rapidez a pesar de algún aplazamiento puntual, mientras que Daniel Escribano manifestó inquietud ante la baja actividad general registrada los lunes de diciembre y la ausencia de volumen de rent a car, situación que obliga a depender fundamentalmente del mercado de vehículos de ocasión, permaneciendo a la espera de coordinar una reunión con Lucía de Harman (00:48:29).
+
+-----
+
+**Reducción en el tiempo de reserva y mejora de los márgenes de beneficio**: Daniel Escribano atribuyó la disminución del tiempo medio de reserva a una hora, frente a las veinticuatro horas del mes anterior, a la mayor familiaridad de los transportistas con la aplicación y a la superación de problemas técnicos y huelgas previas (00:50:59). Adicionalmente, Daniel Escribano resaltó que la aplicación rigurosa de las normas internas incrementó el margen de beneficio desde aproximadamente el veinte por ciento hasta casi el cuarenta por ciento, puntualizando que dicho indicador se reajustará de manera transitoria cuando Harman reactive su volumen de operaciones (00:52:25).
+
+-----
+
+**Estrategia de contratación y priorización de recursos comerciales frente a soporte**: Ante la pérdida de un candidato de respaldo que aceptó una oferta laboral en otra entidad, Armando Flores y Daniel Escribano analizaron la asignación de recursos, coincidiendo en que la prioridad presupuestaria debe enfocarse en el área comercial y en la captación para competir con Lucía e impulsar la facturación. Daniel Escribano argumentó que, si la inteligencia artificial y los gestores logísticos logran asumir eficazmente el soporte mediante la derivación estructurada por cuentas, no será preciso contratar personal exclusivo para atención al usuario, permitiendo que cada área manager gestione sus propias incidencias y liberando a Daniel Escribano de dichas labores (00:53:37) (00:55:40).
+
+*Revisa las notas de Gemini para asegurarte de que sean precisas.*
+
+# **📖 Transcripción**
+
+ dic 14, 2026
+
+## **Diaria Spain Launch - Transcripción**
+
+### **00:01:29**
+
+**Daniel Escribano:** Artur,
+
+**Artur Morais:** Dan, ¿qué tal?
+
+**Daniel Escribano:** ¿qué dice el cumpleañero?
+
+**Artur Morais:** ¿Cómo estás?
+
+**Daniel Escribano:** Bien.
+
+**Artur Morais:** Bien,
+
+**Daniel Escribano:** ¿Y tú no te has ido a comer por ahí con tu
+
+**Artur Morais:** bien.
+
+**Daniel Escribano:** chica?
+
+**Artur Morais:** No, no. Hicimos un desayuno un poco más elaborado,
+
+**Daniel Escribano:** Hm.
+
+**Artur Morais:** eh, pero ahora el almuerzo más práctico mismo, sin gran sin nada de muy especial.
+
+**Daniel Escribano:** Pero que no hacía falta que te conectaras. Cógete la tarde libre y descansa un rato.
+
+**Artur Morais:** No, no, no preocupes. Ya, ya lo celebré durante el fin de Ah, bien,
+
+**Daniel Escribano:** Vale,
+
+**Artur Morais:** pero gracias por la tarde noche.
+
+**Daniel Escribano:** de nada.
+
+**Artur Morais:** Ah, veo si hay algo hacer, pero hoy está bastante frío también, entonces se quiere ir a la calle.
+
+**Daniel Escribano:** Bueno, si si el frío te va a impedir de hacer cosas, olvídate hacer cosas en dos o tres meses.
+
+**Artur Morais:** No, no, hasta que estamos, pero lunes sabes, pergo, son una somatoria de cosas, pero los últimos días ya estoy más bien preparado para el frío, creo.
+
+### **00:02:46**
+
+**Artur Morais:** Estamos con las con ropas más calientes y salir a la calle no está tan tan malo. Entonces, si está bien preparado, ah, está bien, ¿sabes?
+
+**Daniel Escribano:** Mhm.
+
+**Artur Morais:** Pero creo que es así. Y además vi que el movimiento de clicar tuve un incidente, ¿no? el coche.
+
+**Daniel Escribano:** Sí, sí, sí. y me me resulta raro y voy a llamar al conductor porque ha dado el partel, pero claro, sabes lo que ha dicho cuando le porque me llama, me escribe y dice eso que ha tenido un accidente.
+
+**Artur Morais:** Sí, yo yo he leído la conversación que estaba como aparcado y cuando volvió el coche estaba con
+
+**Daniel Escribano:** Perfecto, pero no me lo digas cuando te has ido. Dilo, estate allí, quédate allí y si no ha sido culpa tuya, le pides la cámara, le pides la grabación a la gasolinera para dar el parte del coche que te haya dado el golpe.
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Y claro, cuando le he dicho eso, cuando le he pillado, que se ha dado él claramente, porque me coge y dice que no, pues doy un parte con mi seguro, ¿sabes?
+
+### **00:03:56**
+
+**Daniel Escribano:** como su seguro privado. Y digo, ya, bueno, eh tienes que tener en cuenta que tu seguro eh como esté el mismo nombre que te vas a dar un parte del mismo del mismo conductor al mismo conductor.
+
+**Artur Morais:** Sí,
+
+**Daniel Escribano:** Digo, como hay algún problema, no te damos parte, pero vas a pagar la franquicia y y en vez de mandar el
+
+**Artur Morais:** sí.
+
+**Daniel Escribano:** parte, ha mandado el pantalazo como que ha dado el parte. No, tienes que mandarnos el parte porque yo tengo que gestionarlo con la aseguradora, si no vas a pagar.
+
+**Artur Morais:** Sí. y has reportado a Jesús, el equipo de
+
+**Daniel Escribano:** Sí, sí, sí. A Jesús le llamé en el momento. Estuve anoche con él y al momento llamé y a Gabi también, eh, se lo he dicho. Y bueno, no hay, o sea, no se han enfadado, no hay problema. Y además han agradecido que les avisásemos en el momento y sobre todo que como organicé el viaje con tiempo han podido llegar y van a intentar pulir el golpe o arreglar el golpe justo antes de que llegue su cliente.
+
+### **00:04:51**
+
+**Artur Morais:** Vale,
+
+**Daniel Escribano:** Entonces, bueno,
+
+**Artur Morais:** porque no fue no fue mucho grave,
+
+**Daniel Escribano:** dentro de lo malo, sinceramente, no he visto no he visto las fotos todavía,
+
+**Artur Morais:** ¿no?
+
+**Daniel Escribano:** pero por lo que me dicen las
+
+**Artur Morais:** Yo he visto yo he visto la foto de como de entrega, ¿sabes? De dentro de la aplicación. Eh, bien, está como sucio, pero no es posible ver si está como amasado o algo así, ¿sabes?
+
+**Daniel Escribano:** un raspón. Entonces, si con pintura o pulimiento se puede hacer sin hacer chapa, lo iban a hacer ahora antes de enseñárselo a su cliente. Si no, pues ya está. Y a ver cómo cómo se gestiona. Pero vamos, qué mala suerte la primera de Clicars.
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Pero bueno, por suerte lo hemos gestionado bien.
+
+**Armando Flores:** ¿Qué sucedió? Un accidente ya tuvimos
+
+**Daniel Escribano:** Golpe el conductor y y no ha intentado
+
+**Artur Morais:** Ok.
+
+**Daniel Escribano:** evadir el conductor para no pagar la franquicia diciendo que la habían dado a él. Y yo le digo, "Vale, si te han dado, pues dame los datos de la del coche que te ha dado y y tramito y tramitamos el parte." Ay,
+
+### **00:05:48**
+
+**Armando Flores:** y ya. Mm.
+
+**Daniel Escribano:** es que ya me fui y es que ha sido la gasolinera que he bajado a tomar un café y a ir al baño y al salir tenía el golpe. Pues no te vayas. pide la cámara a la si se ha ido el el coche contrario,
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** le pides la cámara a la gasolinera, le pides la para ver la matrícula del coche que te ha dado y damos el parte con esa matrícula. Me dice, porque claro, cuando le nombrar la franquicia me dice, "No, si no yo me doy un parte con mi propio seguro y lo solucionamos." No, ahí claramente te estás te estás declarando que has sido tú el que has tenido el ha tardado el golpes y por evitarte pagar la
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** franquicia.
+
+**Armando Flores:** Sí,
+
+**Daniel Escribano:** Pero bueno,
+
+**Armando Flores:** sí. Ahí es.
+
+**Daniel Escribano:** eh,
+
+**Armando Flores:** Ese punto es cómo lo resolvemos y y listo, ¿no?
+
+**Daniel Escribano:** nada, para eso están los seguros, para eso los pagamos tanto nosotros como los restos, el resto de los coches.
+
+### **00:06:42**
+
+**Daniel Escribano:** Ya está.
+
+**Armando Flores:** Mm.
+
+**Daniel Escribano:** Lo único malo pues que hay que dar la cara con el cliente, explicárselo y como vayan justos de tiempo, pues bueno, es una pena, pero ya se lo explicaba Clicars. Por suerte tramitamos el transporte con tiempo. El conductor llegó antes de tiempo a destino y iban a intentar hacer eh pulir o arreglar un poquito la pieza rápido antes de que llegase su cliente. Así que tampoco tiene mucha más complicación. Lo único que nos tiene que mandar el porque el conductor como yo creo que por miedo a declararse él como conductor ha dado el partel por su cuenta y nos manda el pantallazo del parte. Le digo, "No quiero el pantallazo del parte, quiero el parte, ¿sabes?
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** para tramitarlo también nosotros con nuestro seguro. Así que bueno, esperamos que sin más que darle mucha más historia y vamos a cambiar un poco el protocolo con los conductores nuevos porque todos los que los conductores que dan problemas son los conductores que hacen el primer transporte.
+
+**Armando Flores:** es eso,
+
+**Daniel Escribano:** Entonces,
+
+### **00:07:45**
+
+**Armando Flores:** o sea, normalmente es eso. Mhm.
+
+**Daniel Escribano:** entonces en el momento exacto de la reserva vamos a preparar Artur ya ha preparado el ya tiene el vídeo preparado que les manda. Yo he preparado también una especie de manual de que manda a todos los conductores, pero aparte en cuanto reserven ese primer transporte, que yo me he puesto la alarma en el este de tráfico, según reservan el primer transporte se les manda. ¿Por qué? Porque si cancelan mejor que cancelen nada más reservar que como en este caso Cancelar dos eh, bueno, uno porque el otro no era nuevo, pero nada más salir el viaje con con 40,000 excusas,
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** que si la aplicación no funciona, que si ella la había cancelado, primero me dice que si la había reservado, la había cancelado el sábado, después me dice que la había cancelado el viernes y digo, "A mí no me engañéis." digo, la aplicación no va a mentir, ¿sabes? No pasa nada. A lo que les digo, además, yo me pongo muy serio con eso porque sé que como les des cancha se se lía y te están cancelando viajes todo el rato.
+
+### **00:08:50**
+
+**Daniel Escribano:** Entonces, le he dicho, les he dicho claramente, vale, no voy a entrar en discusiones con vosotros. Solución, ¿cuál es la solución? No se pueden cancelar viajes. Yo te cambio el viaje de horas y se puede y ya está para que lo hagas.
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Pero en cuanto ya tengo yo la alarma puesta, en cuanto un primer conductor reserve, le mandamos el protocolo al momento.
+
+**Armando Flores:** Justo, o sea, lo que y eso pasa, bueno, no sé si en otros países, pero aquí en México pasa lo mismo, que siempre cuando es nuevo es el problema, ¿eh? Y entre mejor trates al nuevo, el primer viaje se va a adaptar mucho más rápido y les mandamos un manual. Digo que ya le ya les estabas mandando, ¿no, Artur? este lo del video y demás,
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Si es un manual
+
+**Armando Flores:** pero con ciertos clientes luego es un problema, ¿no? Que hay que llevar cierto protocolo, cierto servicio, todo nos ha funcionado bien. Eh, el tema es operar ese ese tipo de cosas, ¿no?, que es muy manual, pero
+
+### **00:09:51**
+
+**Daniel Escribano:** No, no te preocupes. Yo yo voy a coger voy a coger el vídeo de Arthur, que creo Arthur, yo me lo guardo y el manual de protocolo y de
+
+**Artur Morais:** Está hay un template Dani que sabes cuando busca cuando para enviar como cuando está cerrada la conversación hay uno que se llama Primer
+
+**Daniel Escribano:** Sí.
+
+**Artur Morais:** viaje. Entonces puede siempre, si caso yo no fuera enviar, busque por ahí de ponga el nombre del conductor, vas a vas a encontrar una conversación ya existente con él, solo selecciona el template y lo envía.
+
+**Daniel Escribano:** En cuanto me salga la alerta, le mando ese template y más el lo que yo creé de procedimiento y protocolo, que creé dos dos PDF, uno de procedimiento y otro de protocolo. Le mandamos todo. Yo sé que es mucha información, pero lo siento mucho. Te lo tienen que leer, tío, porque es que yo se lo he mandado a todos por email, a todos lo del protocolo y los procedimientos y todavía siguen preguntando que, "Ah, que no, yo sabía, es que yo no lo sabía, ah, que no sé qué, como lo del ticket y la matrícula." Yo no sé veces que habré dicho que pongan la matrícula en el ticket o que tienen que firmar en
+
+### **00:10:58**
+
+**Daniel Escribano:** la aplicación y cada vez que me meto a ver un viaje me toca discutir porque con un cliente porque no está bien hecho el procedimiento, como el de la multa. ¿Sabes lo que ha pasado con el de la multa? Pues Artur, estás muteado.
+
+**Artur Morais:** Ah, sí, estaba preguntando lo que quedó definido con el cliente.
+
+**Daniel Escribano:** Bueno,
+
+**Artur Morais:** No.
+
+**Daniel Escribano:** pues el de la multa resulta que en vez de recogerlo por la mañana, lo recogió la tarde anterior de hacer el viaje. Como no lo puso en la aplicación, nosotros no lo sabemos. ¿Y qué hizo el conductor? se fue de viaje, eh, o utilizó el coche del cliente para hacer sus cosas personales. Por eso, por eso lo recogió la tarde anterior. Entonces, y le pusieron la multa la tarde anterior o la mañana antes de por la mañana,
+
+**Artur Morais:** la mañana. Sí.
+
+**Daniel Escribano:** sí, perdona, por la mañana antes de hacer el viaje, ¿sabes? Porque resulta que miramos todo hablando con el comercial y nos manda el comercial le manda al cliente la foto de la cámara y todo en el que y de que el conductor fue a recoger el coche la tarde anterior, no lo hizo por la mañana y y a nosotros no nos avisó nadie de que ese conductor fue a hacer el viaje de la tarde anterior porque como no lo puso en la aplicación y el comercial le dio el
+
+### **00:12:11**
+
+**Daniel Escribano:** coche. Claro, nosotros pensando que porque yo lo miraba yo con el cliente, le dije, "No, por las horas nuestro nuestro conductor no ha podido ser porque nuestro viaje empezó a las 9 y pico de la mañana y terminó a las 11 de la mañana. Por lo tanto, si si la multa es a las 7 de la mañana, primero que el concesionario está cerrado, no ha podido recoger el coche esa hora y segundo que no era la hora en la que estaba, pero claro, es que hizo el conductor hizo el flujo del servicio mal. Pero es que no solo eso, con ese conductor tuve problemas porque me llamaron los clientes porque había pedido dinero al comercial y al cliente final para gasolina, que si no no podía entregarle el vehículo.
+
+**Armando Flores:** y dio dinero para los dos.
+
+**Daniel Escribano:** Sí. Sí.
+
+**Artur Morais:** para buscarlo.
+
+**Daniel Escribano:** Así que según claramente le vamos a dar de baja. Claramente. Yo le llamé por teléfono y me dijo, "No, yo lo único que he hecho es preguntar que quién me paga los tickets." Y digo,
+
+### **00:13:08**
+
+**Daniel Escribano:** "Bueno, pero es que eso nos tienes que preguntar a nosotros primero y segundo que tenéis un email el que se os informa de todo eso." Pero bueno, ya está. Incidencias aparte estos son gajes del oficio y esto va a pasar todos los días. O sea, que y cuanto más pase, fíjate, duro lo que voy a decir, pero cuanto más pase quiere decir que tenemos volumen, o sea, que hay que corregirlas, evitarlas y ya está.
+
+**Artur Morais:** Bien. Ah, no sé si se han visto, pero Kevin aparentemente ya solucionó la cuestión de de las deducciones. Yo necesito solo hacer los procesos de cada uno, principalmente de los dos, que ya lo sabemos. Y no sé si hay si has anotado, Dani, o si tienes el conductor que eras de primero año, que querías solo deducir 7%.
+
+**Daniel Escribano:** Había uno. Había que revisar el historial. Había que hay que revisar todo el historial.
+
+**Artur Morais:** porque ahí podemos cambiarlo también,
+
+**Daniel Escribano:** Sí,
+
+**Artur Morais:** pero me parece bien.
+
+**Daniel Escribano:** que había uno que que era el siete.
+
+### **00:14:17**
+
+**Daniel Escribano:** Sí. E ayer conocía, en el fútbol conocí a Yaku de Kas que va está de vacaciones
+
+**Artur Morais:** Vale,
+
+**Daniel Escribano:** ahora hasta fin de año, pero a partir de enero es el que va a llevar la logística ahora en vez de Jesús,
+
+**Artur Morais:** así.
+
+**Daniel Escribano:** porque Jesús va a pasar a liderar lo de la IA y y bueno, pues estuve ahí con ellos en el fútbol y muy
+
+**Armando Flores:** Oye, ¿y Pablo, o sea, cómo cuál es la diferencia entre ellos dos?
+
+**Daniel Escribano:** Pablo y Jesús. Yo a Pablo le veo un poco más operativo y a Jesús un poco más organizativo por decirlo de alguna manera.
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** Yo creo que Artur no lo va a saber decir mejor porque trata directamente con ellos todos los días.
+
+**Artur Morais:** No, pero yo creo que la hierarquia Pablo está como el líder de todo el equipo y Jesús o quien pasa ser Jacob ahora como quien coordena el día a día, pero Pablo creo que es como el líder de de logística,
+
+**Daniel Escribano:** Hm hm hm.
+
+**Artur Morais:** ¿sabes? y como y abajo hay los demás del equipo y creo que Jesús es como lo que tiene más tiempo de casa, que se está más situado y hay un poco de más conocimiento ahí y en fin, pero creo que que es eso.
+
+### **00:15:44**
+
+**Daniel Escribano:** Ah, ahora a partir de enero, por lo que yo entendí, es Jesús se queda con la IA, Pablo al mando de logística, pero la logística del día a Es decir, lo que es la organización la va a llevar Jacob a partir de ahora.
+
+**Artur Morais:** Bien, bien. Jacob ya fue más rápido y más fácil de de enseñar y aprender a usar las herramientas. Creo que está más como, ¿cómo se dice? más comprometido y comprometido con con los procesos,
+
+**Daniel Escribano:** Familiarizado.
+
+**Artur Morais:** ¿sabes? Entonces, me parece
+
+**Daniel Escribano:** Sí, además está muy mentalizado por lo que hablé ayer con él. está eh mentalizado y además está contento de arrancar el proyecto y arrancar con esa parte. Además tuvimos buen feeling, el jovencito y tuvo buen feeling. Además hablamos porque él es él es polaco y y yo
+
+**Armando Flores:** Hm.
+
+**Daniel Escribano:** tuve mi mi expareja tuve una vamos estuve 6 s años con una chica que es medio británica, medio polaca. Entonces, he viajado mucho allí a Polonia y y bueno, pues hablamos mucho y hicimos buenas amigas, buen feeling y bien, o sea, que creo que va a ser un chico fácil de trabajar con él.
+
+### **00:17:00**
+
+**Daniel Escribano:** parece buen chico y agradable, o sea, que así que bien. Y y con y con Jesús igual,
+
+**Armando Flores:** Muy
+
+**Daniel Escribano:** o sea, con Jesús y con Pablo hay buen feeling desde el principio, o sea, que también me hablaron genial de Artur. O sea, que eh muy bien. Por eso, de hecho, mira, lo hablaba esta mañana e aquí en casa y esto que ha pasado del coche golpeado, en vez de pasar con Cliccas, que hay buen feeling, pasa con otro cliente y y a lo mejor se lo toman de otra manera, ¿sabes?
+
+**Artur Morais:** Sí, sí,
+
+**Daniel Escribano:** Entonces eso esa relación hace mucho y te das cuenta en estas cosas porque por ejemplo
+
+**Artur Morais:** total.
+
+**Daniel Escribano:** con con los de Yomobo me llevo bien con la mujer de Yomobo porque ya eran trataba mucho con ellos en en Dimy, pero me ha montado un buen pollo por lo del tema del conductor, ¿sabes? Pero bueno, así que bien,
+
+**Artur Morais:** Y
+
+**Daniel Escribano:** tiene buena pinta el proyecto y y además los movimientos que nos van a dar son los movimientos simples, que de primera son los más sencillos, así que guay.
+
+### **00:18:05**
+
+**Artur Morais:** sí, sí. Y cambiando al tema que hoy ahora poco en 30 40 minutos tenemos a reunión con Juliana y el equipo de Yaque. ¿Cómo cómo le ves? ¿Cómo te ves hasta ahora la y cómo está solucionando? Ah, creo que para el medio de la semana debo hacer algún análisis o algo así para ver lo que podemos hacer para cambiar y mejorar, porque creo que por lo que he visto hay respondido bien como con la las respuestas correctas y las informaciones correctas, pero está muy como si estuviera siempre queriendo escalar la conversación, ¿sabes?
+
+**Armando Flores:** H
+
+**Artur Morais:** sujeres a todo tiempo como quieres que yo pase la conversación para una otra persona del equipo o cosas así y como que influencia al propio conductor a decir sí está escalando muchos tickets.
+
+**Armando Flores:** Claro,
+
+**Artur Morais:** Entonces,
+
+**Armando Flores:** quien le dé esa oportunidad a escalar lo va a escalar.
+
+**Artur Morais:** e sí,
+
+**Daniel Escribano:** obvio siempre,
+
+**Artur Morais:** Entonces,
+
+**Daniel Escribano:** pero pero también me he dado cuenta que se enroca mucho en el mismo tema, eh, la IA, es decir, en la respuesta, ¿no?
+
+### **00:19:24**
+
+**Daniel Escribano:** Es como que es una respuesta más cordial que resolutiva. Ahora lo analizamos bien, si quieres hablamos con Juliana y y lo analizamos bien, pero mira, voy a abrirla aquí.
+
+**Artur Morais:** si no, yo lo entiendo. como es eso muy porque lo que pasa es que hay limitaciones naturales de que la ya no se puede consultar o que no se puede cambiar las cosas, pero yo estoy de acuerdo siempre fue una una visión que es muy ah, hola, ¿qué tal? Todo bien, pero al final no es tan directiva,
+
+**Daniel Escribano:** Eso.
+
+**Artur Morais:** ¿no?
+
+**Daniel Escribano:** Eso es, no es no es directa, no es resolutiva directamente y como que lo hace bien porque es cordial y tal, pero como que vuelve todo el rato sobre el mismo tema, ¿no? O sobre la misma o lo que lo que estás diciendo tú, lo de eh asignarlo a un a un a un agente. Eh, sí, hay que verlo. Un un fallo que, por ejemplo, a mí no me gusta es que cuando escribimos nosotros y el y el conductor vuelve a escribir, vuelve a saltar otra vez el flujo de la de la IA.
+
+### **00:20:43**
+
+**Artur Morais:** Sí, es eso ya ya he hablado con Isaí y si se usa el template de contacto aquel de hola, tienes un minuto, ya no vas a entrar, ¿vale? M. Pero los demás que son más informativos, al principio alineé que seguiría con la sabes entonces después que envía el template de primer viaje por ejemplo y el conductor tienes dudas, la ya debería seguir la conversación hasta que no no pueda, ¿sabes?
+
+**Daniel Escribano:** Mhm.
+
+**Artur Morais:** Y lo que pasa es siempre que cierra la conversación, vas a cerrar el ticket y la próxima interacción allá de nuevo vas a entrar.
+
+**Daniel Escribano:** Mira,
+
+**Artur Morais:** Entonces,
+
+**Daniel Escribano:** por por ejemplo, aquí hay un eh un conductor que es muy pesado, que llama 18 veces al día,
+
+**Artur Morais:** Eric.
+
+**Daniel Escribano:** que ya le eh no eh mío Felipe,
+
+**Artur Morais:** Ah, sí, vale. Ah.
+
+**Daniel Escribano:** que no debe tener muchos amigos ni novia que le escuche por la noche porque desde las 8 de la mañana me llama cada 5 minutos para preguntarme gilipolleces. Ya le le he dicho ahora que se meta en que lo haga en el chat.
+
+### **00:21:57**
+
+**Daniel Escribano:** Digo, míralo en el chat por lo menos y que quede constancia de ello porque yo no me lo esté inventando, ¿sabes? Bueno, pone lo del viaje y la IA le contesta, "Yo no puedo cambiar la hora del viaje, lo puede gestionar una persona del equipo. En la captura veo que el viaje tal, tal empieza a las 9 y quieres pasarlo a las 11:30. O sea, realmente no le está dando una solución. lo que está recapitulando es lo que está le ha dicho el el cliente, entonces, o sea, el conductor. Entonces, no es una solución. Entonces, ¿cuál sería la solución? Hola, Felipe. Eh, necesitas cambiar el viaje a las 11:30. Le pasamos la notificación al equipo para que pueda modificarla si es posible. Si no, se comunicarán contigo. Creo que esa solución sería mucho más resolutiva, ¿vale? O sea, esa contestación sería mucha más resolutiva.
+
+**Artur Morais:** y que no necesita necesariamente esperar otra persona seguir la conversación, ¿no? como si su solicitación ya fue recibida y vas a ser cambiado.
+
+### **00:22:54**
+
+**Daniel Escribano:** Eso es.
+
+**Artur Morais:** Eh,
+
+**Daniel Escribano:** Y si no se puede,
+
+**Artur Morais:** ya está.
+
+**Daniel Escribano:** se van a poner en contacto contigo o si hay algún problema se ponen en contacto contigo. Y ahí lo entamos nosotros.
+
+**Artur Morais:** Vale,
+
+**Daniel Escribano:** Pues cuando vamos a cambiarlo. Ah, pues este viaje no se puede. Oye, Felipe, este viaje no se puede cambiar. Os ha cambiado, Felipe. Cambiado.
+
+**Artur Morais:** sí, vale. ¿Por qué creo que es eso? En el flujo de cuando escala la conversación siempre vas a recapitular para quien toma la conversación después tenga un resumen de lo que el conductor había dicho anteriormente. ¿Sabes? Como el truco para que cuando no lo sé si es una conversación longo toma el conversación tienes el resumen sencillo de que cuáles son las dudas para no tener que como correr toda la conversación anteriormente, ¿sabes? Pero sí no necesariamente necesita como y creo que es un poco de eso que vamos a hablar con Juliana y como feedbacks y también cuáles son los mejores procesos para que nosotros reportamos cosas así, ¿sabes?
+
+### **00:23:58**
+
+**Armando Flores:** Yeah.
+
+**Artur Morais:** si Yo lo he visto una cosa que quiero mejorar.
+
+**Armando Flores:** Eu
+
+**Artur Morais:** ¿Cuál cuál es el flujo? Yo envío un mensaje a ti, te te marco en el ticket o te enví el ticket.
+
+**Daniel Escribano:** No, es eso, eso es lo que te iba a decir. Lo ideal sería que cuando el conductor escriba, si escribe con una ID de un transporte o si escribe sobre una solicitud eh operativa, me asigne automáticamente a mí el caso. Y si es y si es una pregunta de producto sobre la aplicación o sobre algún tipo de fallo que te asigne a ti automáticamente el caso.
+
+**Artur Morais:** Sí, eso ya debería estar mapeado. Entonces, esa era es la idea y podemos revisar cómo está el flujo, porque yo no sé también a yo lo sé que que escala y dentro de HSpot no me parece que está como yo a veces recibo una notificación de como una conversación ha sido escalada para ti o cosas así, pero no lo sé si está funcionando superb.
+
+**Daniel Escribano:** y luego para entender la lógica de aquí a un
+
+### **00:25:04**
+
+**Artur Morais:** A ver.
+
+**Daniel Escribano:** futuro, que con ese ID se le puede asignar al gestor logístico o al
+
+**Artur Morais:** Sí, claro.
+
+**Daniel Escribano:** área manager que lleve ese transporte. Entonces, sería ideal porque ahí es cuando la IA realmente nos va a ser útil para distribuir todos los casos y que cada uno trate su caso en tiempo y hora,
+
+**Artur Morais:** Sí,
+
+**Daniel Escribano:** ¿sabes?
+
+**Artur Morais:** sí, sí, claro.
+
+**Daniel Escribano:** y que nosotros mismos eh el día de mañana yo mismo pueda ver y sacar y hacer analizar y que sea parte de un KPI el tiempo que hemos tardado en resolver cada gestor cada gestor logístico que haya tardado en
+
+**Artur Morais:** Sí, ese sí,
+
+**Daniel Escribano:** resolver eh cada situación.
+
+**Artur Morais:** eso Hubspot lo guarda todo. Entonces ya ya vamos a tener eses eses eses números, esos indicadores. Pero otra cosa que quiero mirar con Liana es porque ya lo veo que está replicando lo que nosotros respondemos en Mati dentro del ticket Hubspots, está leendo lo que responde ahí, pero si si es necesario que manejemos el ticket por Hubspot y no por what, ¿sabes?
+
+### **00:26:18**
+
+**Artur Morais:** Entonces, porque por dentro de HSP se puede contestar también el conductor vas a recibir en la misma conversación, pero no lo sé. La diferencia se hace para futuro análisis es todo. Si es necesario manejar por dentro de Hubspot, si podemos seguir por WATI, cuál es la mejor manera de para que tengamos los dados más completos, ¿sabes?
+
+**Daniel Escribano:** Ajá.
+
+**Artur Morais:** Pero
+
+**Daniel Escribano:** Vale, pues eso hay que verlo desde ya porque lo antes posible porque es lo que te digo, si desde desde la raíz que es ahora conseguimos organizarlo bien, cuando entre la gente va a ser mucho más fácil directamente. Yeah. en que que los nuevos compañeros entren y ya lo tengamos todo organizado para que cuando ellos entren esté todo y así tú te puedas liberar de WATI dentro de un futuro. ¿Por qué? Porque los problemas de la aplicación son ahora al principio dentro de de a a corto y medio plazo tú te tienes que liberar de esos de del soporte, ¿vale?
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Y yo lo único que voy a tener que hacer es eh supervisar que cada gestor logístico o cada persona X en tiempo y hora solucione todos los problemas que entran por la aplicación, o sea, que entran por Whats.
+
+### **00:27:38**
+
+**Artur Morais:** No, pero eso también es super posible porque yo lo sé que en otros países hay como una un árbol de no lo sé como cuenta clicars quién es el account manager y el ticket Siempre que es sobre un viaje de este cliente, vas a escalar directamente para ese, ¿sabes?
+
+**Daniel Escribano:** Eso es.
+
+**Artur Morais:** Entonces, eso ya existe. Estoy seguro que vamos poder hacerlo. Yo que necesito entender es eso, que el canal de soporte está ahí como notificando cuando escala algo. Y yo también tengo recibido como directes de Slack, un mensaje de HSpot cuando hay un ticket para mí. No lo sé si tú también.
+
+**Daniel Escribano:** Sí, yo también lo tengo.
+
+**Artur Morais:** Vale, entonces creo que es eso. En teoría dentro de la división que hicieran, el ticket que es identificado para ti, vas a recibir ahí en Hubot. Entonces, entr que recibes ese mensaje ahí como hay un ticket para ti, es porque alguna conversación fue escalada de un tema que es de tu escopo, ¿sabes? Y tal cual para mí. Entonces creo que es ese la idea.
+
+### **00:29:00**
+
+**Daniel Escribano:** Ok.
+
+**Artur Morais:** Ahora en WATI no me parece que cuando escala se vas en asignados a mí, no no vas a tenerlo. Entonces por eso que hay de entender cuál es la mejor manera de manejar los tickets para que tengamos el mejor control.
+
+**Daniel Escribano:** Vale.
+
+**Armando Flores:** Pero digo, de lo que viste que ya resolvió, logró resolver algo durante estos días o o fue muy bajo el volumen. Artur.
+
+**Artur Morais:** No, más dudas en general, algunas sí, pero la gran mayoría como da da informaciones como responde preguntas de los conductores, pero al final creo que ha escalado prácticamente todos los tickets, ¿sabes? Ah,
+
+**Daniel Escribano:** Si me si me permitís mis sensaciones de que ha ganado tiempo, o sea,
+
+**Artur Morais:** de Ok.
+
+**Daniel Escribano:** de que ha ganado tiempo, o sea, la IA lo que No. ha hecho estos días es ganar tiempo. Por ejemplo,
+
+**Artur Morais:** Sí,
+
+**Daniel Escribano:** los fines de semana,
+
+**Artur Morais:** ya es una buena
+
+**Daniel Escribano:** eh, los fines de semana esto pues está muy bien porque a lo mejor no siempre está delante del ordenador y no le no le hemos podido responder a Artur y yo en el en el minuto y nos ha nos ha venido bien porque nos hace ganar tiempo, pero no es resolutivo, o sea, no todavía no está en el punto de de dar la solución.
+
+### **00:30:22**
+
+**Artur Morais:** Sí, sí. Y eso es por un lado es bien también que el conductor siempre va a tener alguien ahí como ya responden pronto, pero si ah estoy de acuerdo. Creo que hay que mejorar y entender dónde que de hecho por ahora está limitado por por ejemplo no se puede cambiar directamente el viaje pero en algún momento es posible que si marcamos el viaje como flexible y el conductor solicita cambiar la
+
+**Daniel Escribano:** se pueda cambiar solo.
+
+**Artur Morais:** hora y puede cambiar solo, ¿sabes?
+
+**Daniel Escribano:** eso sea perfecto.
+
+**Artur Morais:** y cosas así, pero bien.
+
+**Daniel Escribano:** Por eso, por eso también para mí, acuérdate que al principio para mí era muy importante el poner la fecha de inicio y fecha de fin del transporte, o sea, es decir, poner el rango, porque cuando el cliente sube ese rango, nosotros ya sabemos que en ese rango se puede modificar la hora, ¿sabes? Entonces, para a la hora de automatizarlo es muy bueno. Yo ahora porque de cabez de memoria me sé qué tipo de servicios se pueden son flexibles y cuáles no,
+
+**Artur Morais:** Sí, sí,
+
+### **00:31:20**
+
+**Daniel Escribano:** pero cuando tengamos un volumen
+
+**Artur Morais:** pero cuando cuando creas el movimiento hay dos fechas, ¿no? Cuando es coche está listo y cuando es el la límite.
+
+**Daniel Escribano:** la límite ¿Qué?
+
+**Artur Morais:** Entonces, si enseñamos ya leer es dos esas dos fechas, ya vas a saber si es cuándo puede o no hacerlo lo cambio.
+
+**Daniel Escribano:** Perfecto.
+
+**Artur Morais:** Pero en caso de Sirsa, por ejemplo, sube los dos con la mismo horario, creo, ¿no? O porque viene DTC. Hay de confirmar, pero
+
+**Daniel Escribano:** Sí. Y necesitamos que esté preparado lo antes posible lo de los concesionarios. Y
+
+**Artur Morais:** creo Caro, has dicho que ha dicho que esta semana crees que va a estar, ¿vale?
+
+**Daniel Escribano:** vale. Y y eh si puedes hablar con ellos o cuando tengas momento decirles lo de que no siempre se les vuelcan bien los datos de vuelta.
+
+**Artur Morais:** Sí, sí,
+
+**Daniel Escribano:** Eh,
+
+**Artur Morais:** yo ya lo he reportado en viernes. Ese ese movimiento que has enviado para mí hoy, yo ya había identificado que el viaje había finalizado en nuestro sistema en ETC estaba como pendiente.
+
+### **00:32:33**
+
+**Artur Morais:** Ah, todavía lo he enviado.
+
+**Daniel Escribano:** eso
+
+**Artur Morais:** Yo he visto que los de hoy, los dos estaban cambiando correctamente. Uno cuando miré estaba como ya del otro estaba como
+
+**Daniel Escribano:** H
+
+**Artur Morais:** colectado en progreso. Entonces puede ser que tenga sido un fallo momentáneo. Ah, no lo sé. Ah, todavía no han contestado, pero bien. No es un problema general. también esta ahora parece.
+
+**Daniel Escribano:** Vale, perfecto.
+
+**Artur Morais:** Bien,
+
+**Daniel Escribano:** Vale,
+
+**Armando Flores:** Pero bueno,
+
+**Daniel Escribano:** vale.
+
+**Armando Flores:** sí está todavía no soluciona, digámoslo así,
+
+**Daniel Escribano:** No, pero estamos en camino. No tiene no tiene no tiene mala pinta,
+
+**Armando Flores:** pero ya están,
+
+**Daniel Escribano:** ¿eh?
+
+**Armando Flores:** o sea, ya están dando, pero todavía no no soluciona.
+
+**Daniel Escribano:** A mí no me importa que delegue, es decir, que delegue rápido en un agente, pero me, o sea, prefiero que delegue rápido en un agente a que se enroquen cuatro o cinco preguntas con el conductor y que el conductor le dé pereza ya y y que nos llame por teléfono, ¿sabes?
+
+### **00:33:43**
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Entonces, la la idea es que la IA te haga primer filtro, ¿qué es lo que necesitas? te diga el conductor qué es lo que necesita o que saque un desplegable la IA con los dos o las tres o cuatro cosas que puede necesitar el el el conductor. Es decir, es operativo, es sistema o es otra cosa, un ejemplo, ¿no? Vale, ahora ponme el ID del transporte en otro desplegable. Ponme el ID del transporte de tu consulta, un ejemplo,
+
+**Artur Morais:** No,
+
+**Daniel Escribano:** ¿vale?
+
+**Artur Morais:** pero eso eso la ya está haciendo automático, ¿no? Cuando el conductor llama y hace busca si hay un viaje activo en tu en su nombre, cosas así. tiene la información del transporte, comparte,
+
+**Daniel Escribano:** Pero lo pero lo está haciendo porque el conductor lo está poniendo
+
+**Artur Morais:** no si se se busca por dentro de sales for como yo
+
+**Daniel Escribano:** y si el conductor tiene dos o tres viajes.
+
+**Artur Morais:** yo he visto una situación que ha hablado sobre el conductor de hoy, ¿no?, que tenía dos viajes en su nombre, quería cancelar los dos, que estaba Alejandro ahí.
+
+### **00:34:55**
+
+**Daniel Escribano:** Sí,
+
+**Artur Morais:** Ah, si se mira la conversación la ya ha confirmado los dos viajes directos. Entonces,
+
+**Armando Flores:** Entonces está bien.
+
+**Daniel Escribano:** claro, pero porque pero porque el conductor le ha hablado directamente de los dos viajes que tiene. Es decir, el conductor le ha dicho, "Los dos viajes que tengo." Pues claro, la ya sabe que son los que tiene. Es decir, el problema es quiero cancelar un viaje. Vale.
+
+**Artur Morais:** vale. Vaya.
+
+**Daniel Escribano:** ¿Cuál de los cuál de los cuál de los tres que tienes en la próxima semana?
+
+**Artur Morais:** Sí.
+
+**Armando Flores:** Es que ahí ellos lo pueden cancelar, o sea, ellos más bien ahí lo que le va a decir la IA es eso es cuál. O sea, veo tres viajes, va a decir cuál.
+
+**Daniel Escribano:** Claro, pero yo por eso, por simplificar y intentar englobar todos los mayores casos posibles, creo que la IA debería de responder con primero primer desplegable. Tu consulta es sobre un ejemplo, eh luego le pondremos las palabras que sean eh operaciones, eh sistema o o sea aplicación o sistema, otros que te pone operaciones, ¿vale?
+
+### **00:35:57**
+
+**Daniel Escribano:** ¿Cuál es la ID de tu tu transporte o la matrícula de tu del transporte de tu consulta y ahí ya sabes, ¿vale? ¿Y cuál es tu problema? Este lo que sea, la retaila, ¿vale? Si lo puede solucionar la IA, perfecto. Que no lo puede solucionar la IA, como ya tenemos el ID o la matrícula, va automáticamente a la persona encargada de esa cuenta,
+
+**Armando Flores:** Eu
+
+**Daniel Escribano:** de ese cliente.
+
+**Artur Morais:** Y acá, por ejemplo, mirado, tengo dos viaces, no es así. El cliente, el conductor no había hablado sobre ID ni nadie y la ya los ya lo traído acá como lo hora, la ubicación,
+
+**Daniel Escribano:** Sí,
+
+**Artur Morais:** la matrícula y tod.
+
+**Daniel Escribano:** pero es porque ha dicho los pero es porque ha dicho los dos viajes que tiene. Es decir, no ha dicho, "Oye, eh eh tengo un viaje para mañana.
+
+**Artur Morais:** Sí, pero el conductor vas a pasar alguna otra información necesariamente al ID y la ya podrá cruzar como la que sale de Sevilla o la que empieza mañana o pues así,
+
+**Daniel Escribano:** Pero,
+
+### **00:36:59**
+
+**Artur Morais:** ¿sabes?
+
+**Daniel Escribano:** pero no y no y no te parece más sencillo como te lo digo yo, es más genérico.
+
+**Artur Morais:** Creo que podemos discutir con el equipo, pero la idea sería que no lo sé, no fuera como un robot, ¿entiendes? como si fuera una conversación con una una
+
+**Armando Flores:** La mayoría no se da cuenta que está hablando con una, o sea, que está interactuando. Entonces, si tú les pones un menú de opciones,
+
+**Daniel Escribano:** A mí me parece clar a mí me parece clarísimo que es
+
+**Armando Flores:** la tendencia va a ser.
+
+**Artur Morais:** Sí, yo creo que también la idea más más personal, ¿sabes? algo más complicado lo que solo pulsando cuál es las opciones, pero En fin,
+
+**Daniel Escribano:** Bueno, como veáis, yo lo que intento es para que solamente en dos, tres pasos llegue al punto de la solución, porque así por lo que estoy viendo dos, tres, o sea, hablas, pero es hablar sobre lo mismo sin llegar a dar la solución. Entonces, creo que así no tendríamos que hacer a la IA aprenderse todo, sino que solamente sería darle tres indicaciones y de esas tres indicaciones decidimos si puedes después de esas tres indicaciones ya podemos decidir si la IA resuelve o si resuelve el humano.
+
+### **00:38:28**
+
+**Daniel Escribano:** ¿Me explico?
+
+**Artur Morais:** Sí, pero al mismo tiempo eh bien, no lo sé. Es porque eso a veces el conductor puede compartir más exactamente lo que quiere, sino solo una cosa, porque la idea es que la también hace haga eso, ¿no? de de resumen de qué quieres el conductor en cuatro tres cuatro líneas y que cuando tome el ticket ya lo sepas directamente. M.
+
+**Armando Flores:** Ah. Yeah.
+
+**Artur Morais:** ¿Qué qué quieres el el productor para que no tengas que estar ahí mirando? Pero bien, a ver, ¿por qué yo estoy diciendo eso? Porque creo que toda la lógica de la gente es de de conversaciones, por eso que hay todos los bases de conocimiento y todo. No lo sé si podríamos cambiar para desplegar y cosas así, ¿sabes? Pero bien, a consultar, a ver con el equipo.
+
+**Daniel Escribano:** Vale. Y otra pregunta, los audios cuando cuando
+
+**Artur Morais:** No lo sé. Yo yo sé que imágenes
+
+**Armando Flores:** Según yo no acepta. Sí, sí audios.
+
+**Artur Morais:** Yo creo que también imágenes.
+
+### **00:39:40**
+
+**Artur Morais:** Ya lo he visto que sí. Si puedes mirar y y leer la imagen,
+
+**Daniel Escribano:** Sí,
+
+**Artur Morais:** los audios. No he visto una conversación que la ya estaba H
+
+**Armando Flores:** Nunca no he sabido eso, fíjate. Nunca me lo he preguntado.
+
+**Daniel Escribano:** es que es que yo limitaría los audios porque uno de dos o quitamos amos los audios o o que los audios se puedan Pero claro, cómo gestionar ya los audios. Es que los conductores tienen la costumbre algunos de contarte toda su vida con el audio y al final se enredan de tal manera que no me entero lo que han dicho, ¿sabes? Entonces yo una de dos, o prohibiría los audios
+
+**Armando Flores:** Tú ya hiciste pruebas con el bot, Dani, digo con con la Ya.
+
+**Daniel Escribano:** el que yo.
+
+**Armando Flores:** Ajá.
+
+**Daniel Escribano:** Pero pruebas en qué sentido.
+
+**Armando Flores:** De como si fueras conductor.
+
+**Daniel Escribano:** No, no,
+
+**Armando Flores:** O sea, yo creo que vale la pena.
+
+**Daniel Escribano:** todavía no.
+
+**Armando Flores:** Yo creo que vale la pena eso, Artur, ¿no? O sea, que tener como, no sé si podamos hacer eso, que se nos asignen algunos viajes.
+
+### **00:40:41**
+
+**Artur Morais:** Solo enviar un mensaje, cualquier mensaje que sea, la lla recibir como si fuera un conductor.
+
+**Armando Flores:** Sí,
+
+**Artur Morais:** quieras enviar de su teléfono personal si puedes.
+
+**Armando Flores:** sí, pero va a tener eh la mayor parte de la idea es que lo tengamos en eh eh eh o sea, en un viaje, ¿no? Si no tiene un viaje, pues la utilidad de la guía va a ser va a ser muy poca si si hacemos pruebas. O sea, el el tema sería de alguna forma que Dani fingiera un viaje y que probara este tipo de de incidencias. Oye, tuve un accidente y ver cómo reacciona la no. Oye, este no sé cómo poner combustible. ¿Quién me va a pagar el combustible y ver cómo reaccionar allá? Oye, quiero ver esto, ¿no? O sea, como traer esos esos puntos.
+
+**Artur Morais:** Eso quién ha hecho eso fue el equipo que estaba implementándola ya, pero nada nos impide de probar también.
+
+**Armando Flores:** Ajá, exacto. Nada más cómo podríamos hacerlo
+
+**Artur Morais:** Creíamos viajes, no, no hay problema.
+
+**Armando Flores:** o sea, pero no en un ambiente de pruebas,
+
+### **00:41:44**
+
+**Daniel Escribano:** K.
+
+**Armando Flores:** es ya directamente en producción.
+
+**Artur Morais:** Sí, crea un viaje genérico de cualquier cliente y no lo finaliza, después cancela, no pasa nada. Yeah. O hay hay también cuentas ahí que se puede cuentas testes, no hay problema. También podemos criarlo.
+
+**Armando Flores:** Pues estaría
+
+**Artur Morais:** Está todo que está en sales force la podría leer. Entonces no creo que sea un una dificultad.
+
+**Daniel Escribano:** Y rizar el rizo sería hacer lo mismo en un futuro con el teléfono, es decir, con la llamada.
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Pues igual el teléfono de soporte es este, ¿no? Bien, es una incidencia, es un problema operativo, es un problema de aplicación. Entonces, vale, si es una incidencia o un problema de operativo, ¿cuál es la idea de tu viaje o el y que automáticamente le reenvíe la llamada a la persona encargada de al teléfono del área manager encargado o o a nosotros o a quien sea, la persona que le tenga que llegar, ¿sabes?
+
+**Artur Morais:** Sí,
+
+**Daniel Escribano:** Eso sería perfecto.
+
+**Artur Morais:** en Estados Unidos ya tenemos agentes que contestan llamadas, ¿no?
+
+### **00:43:21**
+
+**Artur Morais:** Entonces, ya lo existe la idea sería cómo replicar, solo no sé cuánto cómo sería, pero lo podemos platicar eso con Juliana hoy también.
+
+**Daniel Escribano:** Vale, porque yo creo que va a ser más fácil, ya que hemos arrancado con esto, si lo hacemos, lo dejamos todo bien preparado ahora para que cuando entren la gente nueva y venga el volumen fuerte, lo tengamos todo controlado, creo que va a ser mucho mejor y vamos a necesitar menos
+
+**Artur Morais:** Sí, seguro.
+
+**Daniel Escribano:** gente si lo tenemos bien organizado. Vamos a necesitar menos personal humano si lo tenemos todo bien organizado desde el principio, así no.
+
+**Artur Morais:** Sí, sí, sí, claro. Y es entender lo que como dentro de la planificación del equipo, cuáles son las limitaciones de ya de la ya hoy y cuál es el equipo vas a desarrollar para que no sea en el futuro. ¿Sabes como eso? Cambiar viajes o cosas así. Hay cosas que creo que él ya va a ser capaz de hacerlo en un rato, pero hay cosas que tal vez no. Entonces, eso definitivamente entonces es más fácil de crear un flujo con con
+
+### **00:44:44**
+
+**Daniel Escribano:** Pero eso es,
+
+**Artur Morais:** humano, ¿sabes?
+
+**Daniel Escribano:** pero lo que no pueda hacer la IA que sepa quién derivárselo y ya está.
+
+**Artur Morais:** Sí, sí,
+
+**Daniel Escribano:** Con que sepa quién derivárselo,
+
+**Artur Morais:** sí,
+
+**Daniel Escribano:** trabajamos,
+
+**Artur Morais:** sí. ¿Por qué es eso?
+
+**Daniel Escribano:** trabajamos organizados, mucho mejor y cada uno se enc de sus cosas, es decir, que ponga el foco en lo que tiene que hacer y ya está.
+
+**Artur Morais:** Sí, sí. Bien.
+
+**Daniel Escribano:** Pero vamos que tiene buena pinta, así que bien.
+
+**Armando Flores:** Y el siguiente paso, digo, eh, digo, quería entender con clicars, entonces, ¿iniciamos hoy ya rodados? Eso es lo que yo estaba entendiendo o todavía no.
+
+**Daniel Escribano:** Sí, ya hemos hecho, ya hemos hecho primero esta mañana.
+
+**Armando Flores:** Ya.
+
+**Daniel Escribano:** Sí, lo que pasa.
+
+**Armando Flores:** Y fue ese que y fue el que chocamos.
+
+**Daniel Escribano:** Sí, eso es por esa, por esa esa es la gracia de Claro,
+
+**Armando Flores:** No había entendido yo. Como que a ver, o sea, estamos haciendo rodados, pero pero este que chocamos como que no no había.
+
+### **00:45:44**
+
+**Armando Flores:** Ya, ya.
+
+**Daniel Escribano:** esa es la gracia del sistema. Encima hago al conductor ir a las 4 de la mañana por el coche porque tenía que estar antes de las 10 de la mañana porque a las 12 va un cliente a clicarse a ver el coche. Entonces yo le he dicho, aprovechando que esa campa no porque eh no descansa por, o sea, que está abierto 24 horas, que pueden ir a recoger el coche, digo, oye, vete con mucho tiempo, vete a las 3 4 de la mañana, ¿sabes? Recoges el coche y ya está, lo llevas con calma. Y claro, yo ayer con Jesús en después del fútbol, sí, sí, sí, eso está controlado. Si eso no te preocupes que va pronto, que tal, está controladísimo. Y yo cuando cuando estoy vistiendo a mi hijo y veo el mensaje de he tenido un problema, no, no, no, problema no, problema no, por favor. Ay, pero bueno, ya está. Hay que también hay que tener mano izquierda también a la hora de tratar los problemas y de comunicarlos.
+
+### **00:46:36**
+
+**Armando Flores:** Mira, a ver, te voy a decir, eh, yo creo que todos estos clientes cuando son business to business entienden que estas cosas pasan. Lo que demuestra es cómo reaccionas y cómo lo solucionan.
+
+**Daniel Escribano:** Eso es. Yo siempre digo yo,
+
+**Armando Flores:** Eso es lo único que cambio.
+
+**Artur Morais:** Cuanto menos problema llega a ellos,
+
+**Daniel Escribano:** yo no y yo siempre digo
+
+**Artur Morais:** como solo se comunica,
+
+**Armando Flores:** O sea,
+
+**Artur Morais:** ya estás tú lo solucionado.
+
+**Armando Flores:** todos saben que va a pasar y saben que va a pasar y que puede pasar y que
+
+**Artur Morais:** Eh, como
+
+**Daniel Escribano:** que
+
+**Armando Flores:** puede, o sea, la ventaja es eso. El problema es cuando es usuario final, ahí es donde los usuarios finales nunca entienden eso, ¿no?
+
+**Daniel Escribano:** eso Gracias.
+
+**Armando Flores:** Pero cuando es alguien que tiene este agregado es, o sea, un cliccars, unxic, o sea, todos ellos saben que estas cosas pasan. Eh, pero el problema es a mí me toca un poco más sensible cuando es, por ejemplo, un servicio de ballet para recolectar el coche, para llevarlo a mantenimiento y eso que tocas al usuario final, esos no entienden estas cosas.
+
+### **00:47:31**
+
+**Daniel Escribano:** Ya.
+
+**Armando Flores:** O sea, ellos son esos sí son mucho más difíciles, pero cuando es business to business la verdad es que siempre y cuando reacciones bien, el problema no es tan grave, el problema es en los otros. Aunque reacciones bien, aunque les des compensación, aunque les des lo que sea, no entienden
+
+**Artur Morais:** Y claro, la frecuencia no también vas a hacer
+
+**Armando Flores:** también.
+
+**Daniel Escribano:** Sí, la frecuencia, pero yo siempre digo lo mismo. digo, cuando yo hablo con un cliente, yo siempre le digo que Lo que diferencia una empresa buena de una mala empresa es no que tenga o no tenga problemas, porque problemas tenemos todas las empresas y el que diga que no miente, ¿vale?
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Lo que diferencia una buena de una mala empresa es la capacidad que tengas para resolver ese problema. Ya está. Entonces, una buena empresa te va a resolver el problema en en poco tiempo y no te va a hacer a ti partícipe de su problema.
+
+**Artur Morais:** Tak.
+
+**Daniel Escribano:** Entonces, tú cuando le vendes eso al cliente, ya saben que no le vas a vender la moto.
+
+### **00:48:29**
+
+**Daniel Escribano:** Saben que que sí que puedes tener problemas, pero que estás preparado para resolver sus problemas.
+
+**Armando Flores:** Exact.
+
+**Daniel Escribano:** Ya está. Eso es lo que hay que vender siempre. O sea, el en la logística y en la automoción la perfección no existe. El que diga que sí te está mintiendo. Así que a ver si conseguimos enganchar a Shirsa otra vez, que me costó la semana pasada detrás de ella para que nos volviera a pasar transportes. Ahora nos ha pasado transportes y se han reservado rápidos. Lo malo que hay uno que hemos tenido que aplazar y el de la tía esta nueva que ha cancelado, pero bueno, lo hemos reconducido mañana. He hablado con con Cristina y parece que está que está
+
+**Artur Morais:** que está bien.
+
+**Daniel Escribano:** todo bien.
+
+**Artur Morais:** Vale. Sí. Y es lo mismo, no es como uno otro no vas a reservar a tiempo, pero si el montante general está entregando y en la fecha prometida está bien, ¿sabes?
+
+**Daniel Escribano:** Claro.
+
+**Artur Morais:** Y a cada 10, ¿qué me pasa?
+
+### **00:49:39**
+
+**Artur Morais:** Nueve entrego en la fecha solicitada y uno no.
+
+**Daniel Escribano:** Y el que no te entrego la fecha limitada es un un transporte que va de un pueblo de Almería a un pueblo de Huelva que ni ella misma los ha visitado en su vida.
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** Entonces, a ver, que son cosas que son fáciles de defender, pero bueno. Así que lo que me preocupa es eh el lunes pasado pasó lo mismo, este lunes igual. Los lunes, ahora en diciembre están siendo muy tranquilos y eso me preocupa y la semana que viene me es cuando más me va a preocupar porque a ver, en Dimying a mí no me preocupaba porque cuando es temporada baja de VO suele ser temporada alta de rentac, pero claro,
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** nosotros estamos viviendo ahora mismo nada más que del VO prácticamente no tenemos no tenemos actores del rentacar. Entonces, me da un poco de miedo, eh, estas fiestas, la verdad me da miedo y un poco de respeto, pero bueno, vamos a ver si conseguimos sacarlo y ya está. Y de Harman no he vuelto a saber nada, ¿eh?
+
+### **00:50:59**
+
+**Daniel Escribano:** Sigo detrás de Lucía a ver si me puedo reunir con ella y para que nos vuelva a dar volumen. Sí que porque ahora tenemos lo que hablaba la semana pasada, tenemos el caso contrario, se van los ahora hemos bajado el tiempo medio de reserva a una hora cuando el mes pasado estaba en en 24 horas casi y
+
+**Armando Flores:** También es que había sido temporada de flote, ¿no? Entonces deben de haber tenido más trabajo los conductores, ¿no?
+
+**Daniel Escribano:** No,
+
+**Armando Flores:** O más bien ya se están acostumbrando. ¿A qué se lo atribuyes, Dani?
+
+**Daniel Escribano:** no lo atribuyo a que la aplicación no funcionaba bien y eh aparte de que la aplicación no funcionaba bien, ellos se estaban familiarizando a una nueva aplicación, entonces se juntó un poco todo.
+
+**Artur Morais:** Vemos las juegas también, No.
+
+**Daniel Escribano:** Eso es. tuvimos las huelgas generales y de transportes y pero ahora que ya hay más conductores que se han solucionado los problemas de parte de los problemas de acceso a la aplicación y que ya la han utilizado dos o tres veces, ya se están familiarizando más con la aplicación, por lo tanto tienen los conductores más enganchados.
+
+### **00:52:25**
+
+**Daniel Escribano:** Luego que nosotros eh la idea es que est bueno ahora no sé si os habéis dado cuenta, pero ya estamos mejorando mucho el margen porque estoy poquito a poco ya he creado la norma y ya no me salgo de la norma y se nota que de un 20 y pico por estamos casi en un
+
+**Artur Morais:** Sí.
+
+**Daniel Escribano:** 40% de margen o un 40% de margen, que es buenísimo.
+
+**Artur Morais:** Eh,
+
+**Daniel Escribano:** Entonces,
+
+**Artur Morais:** y es eso también, los movimientos de volumen que teníamos de de Hartman, por ejemplo,
+
+**Daniel Escribano:** claro,
+
+**Artur Morais:** que no tenía margen
+
+**Daniel Escribano:** eso es eso es cuando venga Harman otra vez con el volumen, pues bajará otra vez el margen. Pero pero bueno, lo vi ya lo ya tengo el sistema para equilibrarlo y para no movernos de ahí y estamos viendo que los conductores aún así siguen reservando los viajes, por lo tanto seguimos en esta línea que es perfecto. Y ahora lo que necesitamos pues eso, volumen. Eh, Armando, Pablo, el chico este que teníamos en la recámara, que le llamé el otro día, no me cogió el teléfono, llevo una semana detrás de él y ahora ya me ha mandado un correo y es porque ya está trabajando en otro sitio.
+
+### **00:53:37**
+
+**Armando Flores:** Bueno, ya
+
+**Daniel Escribano:** Así que o abrimos o abrimos posición O.
+
+**Armando Flores:** abrimos, o sea, yo veo que, o sea, es es como, o sea, tú ahora, o sea, lo que mostraste justo en la en la junta de comunicación es que estamos teniendo resultados y se van acumulando poco a poco. O sea, estamos abriendo muchas operan, o sea, creo que ahí a lo mejor es la oportunidad, pero en general está teniendo resultados eso de tener clientes pequeños y ahora con la IA pues se van a servir un poquito más solos, este, los conductores están funcionando un poco mejor, yo creo que pudiera manejarse este tener uno nuevo. Entonces,
+
+**Daniel Escribano:** Sí.
+
+**Armando Flores:** revisamos eso y probablemente e yo después de las discusiones que he tenido de el de para el tema de equipo de soporte y demás es muy curioso porque dijeron, "No, como no nos diste alguien este nos cancelaste la este la posición, entonces ya no te damos soporte humano, ¿no? Yo lo que les dije es, bueno, si no me vas a dar soporte humano, entonces cuando meta alguien de soporte, entonces va a ser 100% mío.
+
+### **00:54:54**
+
+**Armando Flores:** ¿Cómo? O sea, si voy a meter alguien de soporte en el momento, porque si yo hoy pongo alguien de soporte, se va a estar picando los ojos el 80% del día, ¿no?
+
+**Daniel Escribano:** Sí.
+
+**Armando Flores:** Y qué va a estar haciendo va a estar atendiendo tus cosas, va a estar en el otro lado y demás, ¿no? Y para que luego los conductores se quejen o haya un high season en Estados Unidos y nos digan, "Ay, no, es que ahora todos van a atender Estados Unidos y a ti no te voy a atender." Pues digo, mejor si ya lo voy a estar pagando y va a estar eso y tú pues mejor que esté de este lado, ¿no? Este, ahí un poco se espantaron porque lo que yo les dije es, o sea, a mí no me gusta que vean esto como que me están haciendo un favor, ¿no? O sea, como de, oye, te voy a ayudar y te voy a hacer un favor. O sea, yo no yo no entiendo por qué esta actitud de oye, pero te estoy ayudando en esto, pero ya te hice esto, ¿no?
+
+### **00:55:40**
+
+**Armando Flores:** Pues es tu trabajo, ¿no? O sea, es como este es es otra cosa. Es como si Artur este le diga al conductor, "Oye, dame las gracias de que te contesté el teléfono y este no, de que te di esto, te activé, o sea, no no." Entonces yo creo que en cuanto tengas al área manager, Dani, y el volumen de click nos va a dar como para tener ya alguien de soporte este y si metemos lo hard un poco más fuerte va a dar.
+
+**Daniel Escribano:** Bueno, a lo mejor el soporte con la inteligencia artificial, yo creo que a medio plazo, si conseguimos que funcione bien, a lo mejor no necesitamos a la persona de soporte. Yo lo que más hincapié hago es en el Hunter porque quiero competencia para Lucía, porque y porque ahí se saca el margen y creo que ahí es donde más potencial hay para abrir cuentas nuevas, medianas y pequeñas y y el y el área manager porque en cuanto siga si
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** si escala el volumen se desborda, ¿no? Pero si la inteligencia artificial ahora con Juliana Artur lo vemos tranquilamente y conseguimos que sea eficaz y derive a la gente, que cada uno lleve su soporte.
+
+### **00:56:49**
+
+**Daniel Escribano:** Que cada uno lleve su soporte. Es decir, cada área manager lleva el soporte de sus cuentas, ¿eh?
+
+**Artur Morais:** M.
+
+**Daniel Escribano:** Y ya está. el el soporte de de aplicación o de o de problemas que cada vez será menos, que la idea es que en corto y medio plazo no haya mientras tanto que lo lleve Artur
+
+**Armando Flores:** Hhm.
+
+**Daniel Escribano:** y el resto mientras entra el resto personal todo, lo o sea, el resto lo gestiono yo, pero cuando entre el los área manager entre tal, que cada uno gestione lo suyo. Y lo que y lo que y lo que tengo que hacer es controlar que cada área manager en tiempo y hora y se solucione todo en tiempo y hora. Si la la IA tiene buena pinta si conseguimos que la IA funcione así tanto en WATI como por teléfono. Sinceramente si si tenemos un recurso, prefiero ponerlo en comercial que ponerlo en soporte si conseguimos que el soporte vaya de esta manera. No sé si me explico.
+
+**Armando Flores:** Sí, pongámoslo en comercial Ahora este, o sea, a mí lo que me preocupa es que tú sigas dando el el soporte, ¿no?
+
+### **00:57:56**
+
+**Armando Flores:** Eso es lo que no quiero.
+
+**Daniel Escribano:** Sí. Y yo yo tampoco quiero que tampoco Artur esté todo el día bringando con el tema de la aplicación, quiero decir, pero la idea es que en corto medio plazo con la IA eso lo tengamos solucionado. Ahora, si no conseguimos que si no conseguimos que la IA no solucione estos problemas, pues a lo mejor si nos tenemos que sentar dentro unos meses Armando y volver a hablar de esta conversación, ¿sabes? Pero creo que es el momento para que arranque ya lo de la IA ahora que hay poco o o volumen. Es decir, que es lo que está hablando con Artur antes. Ahora mismo la podemos educar bien tanto a la IA como a los compañeros que entren nuevos. Es el momento para para dejar esa base bien cimentada, ¿sabes? Y la y la y la controlamos. Entonces, ahora mismo si hubiera un recurso, yo ese recurso lo prefiero en comercial porque es lo que nos va a dar la facturación y lo que nos va a dar el, ¿sabes?
+
+**Armando Flores:** Mhm.
+
+### **00:58:57**
+
+**Daniel Escribano:** y y todo lo demás que que podamos todos los demás recursos que vayamos metiendo van a ser derivados de la de la parte comercial, de lo que hayamos crecido o no hayamos crecido. No sé si lo veis igual que yo.
+
+**Armando Flores:** Sí, o sea, yo creo que el volumen es lo que nos lo va a dictar al final, ¿no? El volumen de requerimientos. Entonces, si ahora tú ves que con la IA eh vamos a empezar a solucionar y que realmente un área manager pueda tener el volumen, mira, lo hacemos así, ¿no? Este, y si vemos que el volumen por alguna razón eh está rebasando o o ciertas cosas eh o cierto tipo de cuentas nos está tomando más, pues metemos el otro recurso. O sea, estoy estoy de acuerdo.
+
+**Daniel Escribano:** Claro.
+
+**Armando Flores:** Este, o sea, lo que yo quiero es liberarte un poco de ese tiempo de soporte de de conductores, pero si tú ves que con el área manager y con la mamos, que Mejor.
+
+**Daniel Escribano:** Sí, sí, vamos a probarlo porque yo confío en eso. Confío en que la IA pueda derivar, la IA te haga el filtro y diga problema de aplicación. Pues ahora corto plazo Artur, o sea, de la de la aplicación, del funcionamiento, tal. Problema de operativo, pues ahora yo y cuando entre el área manager, entre los área manager o la persona que sea, al a la persona que corresponda que lleve ese esa ese cliente, ¿no?
+
+**Artur Morais:** Sí,
+
+**Daniel Escribano:** Y si conseguimos hacer eso,
+
+**Armando Flores:** Bien.
+
+**Daniel Escribano:** pues nuestro recurso a comercial y a crecer cuentas, hacer crecer cuentas, a dar de alta cuentas y y que vengan
+
+**Artur Morais:** vale.
+
+**Daniel Escribano:** y sí,
+
+**Artur Morais:** Nos vamos entonces. Dani, ¿quiés?
+
+**Daniel Escribano:** ¿no? Vamos a la otra.
+
+**Armando Flores:** Listo,
+
+**Daniel Escribano:** Llegamos tarde.
+
+**Armando Flores:** los dejo.
+
+**Artur Morais:** Sí.
+
+**Armando Flores:** Co?
+
+**Artur Morais:** Chao.
+
+### **La transcripción finalizó después de 01:00:46**
+
+*Esta transcripción editable se generó por computadora y puede contener errores. Los usuarios también pueden cambiar el texto después de que se
