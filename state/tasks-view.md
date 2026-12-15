@@ -38,4 +38,6 @@
 
 ## Operación semanal y márgenes
 - **T-160** Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
+- **T-161** Seguimiento con el equipo: Notes: “Weekly Product & Ops Draiver Spain” Dec 15, 2026
+- **T-162** - [Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves
 

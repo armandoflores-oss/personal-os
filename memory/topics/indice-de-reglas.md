@@ -7,7 +7,7 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**50 cards**
+**52 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
@@ -39,6 +39,8 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[hizo-brief-sirviera-despues|Lo que hizo que el brief sirviera, despues de tres quejas: (1) entregarlo dentro]]
 - [[items-notas-junta|Items de notas de junta llevan los accionables]]
 - [[libro-propuestas|Libro de propuestas]]
+- [[materiales-comerciales-espanol-prometer|En materiales comerciales en español no prometer 'seguro por kilómetro'; decir q]]
+- [[materiales-espanol-draiver-platform|En materiales en español de Draiver Platform: 'aplicación para conductores' (no]]
 - [[mensajes-manda-fede|En mensajes que Armando manda a Fede o a liderazgo, no incluir el detalle de las]]
 - [[minimizar-dialogos-aprobacion-correr|Minimizar diálogos de aprobación: no correr comandos opcionales (p.ej. reply.py]]
 - [[nunca-armes-bash-compuesto|Nunca armes un Bash compuesto (variables, $(...), ;, echo): no se puede analizar]]
