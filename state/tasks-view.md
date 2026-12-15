@@ -18,6 +18,7 @@
 - **T-155** Seguimiento con Jaqueline Sanches: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-156** Revisar a Docs: Draiver Platform ... - @armando.flores@draiver.com Hey Arman...
 - **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
+- **T-163** Responder a Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 
 ## Operación Kavak
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026

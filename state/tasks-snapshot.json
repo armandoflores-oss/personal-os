@@ -3221,6 +3221,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "b0751400e57a": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-163",
+  "counterparty": "camb",
+  "created": "2026-12-15T22:26:08+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Para cada uno de los seis grupos (A a F), ¿qué implica para los conductores que en diciembre se emitan los CFDI de todo 2026 (enero a diciembre)?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27b71a172bfb8e",
+  "status": "open",
+  "task_id": "b0751400e57a",
+  "title": "Responder a Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "b6d59f7cf8a3": {
   "action": "responder",
   "applied": false,
