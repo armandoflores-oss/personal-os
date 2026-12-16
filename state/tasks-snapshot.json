@@ -1488,6 +1488,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "502390e85cde": {
+  "action": "confirmar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-169",
+  "counterparty": "kavak",
+  "created": "2026-12-16T19:46:12+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "KEVIN, PLEASE CONFIRM ON THIS THREAD\na) The subprocessor list in Annex II.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2804bbc7091dc8",
+  "status": "open",
+  "task_id": "502390e85cde",
+  "title": "Seguimiento con Kavak: Clicars addendum v6: why it opens with our best position on data use",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "548dbc8c41cb": {
   "action": "enviar",
   "applied": false,

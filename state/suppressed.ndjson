@@ -3695,3 +3695,8 @@
 {"detail": "", "item_id": "1a27f65de3bbed73", "reason": "sin_compromiso", "source": "gmail", "subject": "New Account Request: DETMOVE CO", "ts": "2026-12-16T16:47:23+00:00"}
 {"detail": "", "item_id": "11RIB5vs57RuWHaW1FuW6BV-daNucFDVszOu0sOcFf6Q", "reason": "sin_compromiso", "source": "drive", "subject": "Daily Huddle - Ops MX - 2026/12/16 09:16 CST - Notes by Gemini", "ts": "2026-12-16T16:47:23+00:00"}
 {"detail": "\\bmaybe\\b", "item_id": "1rdpXMJb5qHRyll6_kPtd5JoknGXFb1rLGf1KQQRLkEE", "reason": "exploratorio", "source": "drive", "subject": "Back office Spain - 2026/12/16 09:59 EST - Notes by Gemini", "ts": "2026-12-16T16:47:23+00:00"}
+{"detail": "", "item_id": "1a27fce1597774b7", "reason": "sin_compromiso", "source": "gmail", "subject": "Reminder: 2026 Culture Survey", "ts": "2026-12-16T19:46:12+00:00"}
+{"detail": "", "item_id": "1a27fe1bc5395fd4", "reason": "sin_compromiso", "source": "gmail", "subject": "Assigned to You: Collect Signatures for \"NDA with NR FINANCE MEXICO S.A. DE C.V.\"", "ts": "2026-12-16T19:46:12+00:00"}
+{"detail": "", "item_id": "1a2801f208a68d63", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Claim 1974 Ford MX, trip 2756486.12, VIN 1FT8W2BT5SED34082", "ts": "2026-12-16T19:46:12+00:00"}
+{"detail": "", "item_id": "1a2802aa734eb4fe", "reason": "sin_compromiso", "source": "gmail", "subject": "OpenText: Changes have been made to your account permissions", "ts": "2026-12-16T19:46:12+00:00"}
+{"action": "enviar", "counterparty": "tesla", "detail": "ya abierto en T-152", "item_id": "1a2805a684dc2ac9", "reason": "duplicado", "source": "gmail", "subject": "RE: TESLA - TC - LARMEX MTY Dispatch - Q4 2026 Dec", "ts": "2026-12-16T19:46:12+00:00"}
