@@ -19,6 +19,7 @@
 - **T-156** Revisar a Docs: Draiver Platform ... - @armando.flores@draiver.com Hey Arman...
 - **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
 - **T-168** Seguimiento con Keynua: ¿Cuántos contratos te quedan por firmar antes del 31? 🎄
+- **T-170** Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios
 
 ## Operación Kavak
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026

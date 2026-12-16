@@ -1162,6 +1162,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "3f7cb7c01eea": {
+  "action": "agendar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-170",
+  "counterparty": "mendel",
+  "created": "2026-12-16T21:48:06+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "¿Te parece si agendamos 15 minutos esta semana?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a280a5a5e0de54c",
+  "status": "open",
+  "task_id": "3f7cb7c01eea",
+  "title": "Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "40c7101f520c": {
   "action": "enviar",
   "applied": false,
