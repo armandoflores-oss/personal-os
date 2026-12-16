@@ -155,6 +155,33 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "07c39586068e": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-166",
+  "counterparty": "finout",
+  "created": "2026-12-16T16:47:23+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "This is regarding the Draiver Spain invoice correct?",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-16T15:07:30Z a finout: «Re: Your invoice from Vouched is due today»",
+    "ts": "2026-12-16T16:47:23+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27f86b46a587f5",
+  "status": "done",
+  "task_id": "07c39586068e",
+  "title": "Responder a Finout: Draiver Invoice - Billing contact",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "086f22882e48": {
   "action": "enviar",
   "applied": false,
@@ -1458,6 +1485,33 @@
   "status": "done",
   "task_id": "4f6c6d956645",
   "title": "Facturación Draiver Agosto 2026 - Zapata Logistics",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "548dbc8c41cb": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-167",
+  "counterparty": "kavak",
+  "created": "2026-12-16T16:47:23+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Para preparar el pago de ese servicio, por gastos de comisiones nos cobran 40€ por tipo de envío y 15€ de gastos swift, ¿procedo con el pago?",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-16T15:07:30Z a kavak: «Re: Your invoice from Vouched is due today»",
+    "ts": "2026-12-16T16:47:23+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27f778c8c56288",
+  "status": "done",
+  "task_id": "548dbc8c41cb",
+  "title": "Enviar a Kavak: Your invoice from Vouched is due today",
   "vetoed": false,
   "waiting_on": null
  },
@@ -4172,6 +4226,27 @@
   "status": "open",
   "task_id": "e791a1cf172f",
   "title": "Cotizar a Fincluyente: Cotización traslado CDMX – Tabasco",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "e7f30a130346": {
+  "action": "otro",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-168",
+  "counterparty": "keynua",
+  "created": "2026-12-16T16:47:23+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "¿Cuántos contratos te quedan por firmar antes del 31?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27f5ecf47fbee9",
+  "status": "open",
+  "task_id": "e7f30a130346",
+  "title": "Seguimiento con Keynua: ¿Cuántos contratos te quedan por firmar antes del 31? 🎄",
   "vetoed": false,
   "waiting_on": null
  },

@@ -7,7 +7,7 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**24 cards**
+**25 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[autosur|Autosur]]
@@ -26,6 +26,7 @@ _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; n
 - [[jornada-laboral-08|Jornada laboral de Armando: 08:30–19:00 CDMX]]
 - [[jose-duran-clientes-resguardo-lleva|Clientes de resguardo los lleva José Durán]]
 - [[kavak-draiverdo-espana-estructura|DRAIVERDO España — estructura y modelo operativo]]
+- [[nico-ariza-canal-contacto|Nico Ariza: canal de contacto]]
 - [[pagos-facturacion-ejecuta|Pagos y facturacion los ejecuta Marcelo: los correos informativos de ese tipo se]]
 - [[penske-fede-nico-piden|Fede y Nico piden 'usar Penske' en la sesión BCA del 17-sep. Significa el caso c]]
 - [[programa-nunca-pidas-editar|Armando no programa. Nunca le pidas editar JSON, YAML ni codigo a mano: dale un]]
