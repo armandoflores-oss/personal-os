@@ -7,7 +7,7 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**52 cards**
+**57 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
@@ -36,8 +36,12 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[facturacion-calcular-driver-pay|Al calcular driver pay como % de facturación, separar los pass-throughs (gasolin]]
 - [[fragmentos-transcripcion-tareas|Fragmentos de transcripción no son tareas]]
 - [[graficos-decks-draiver-estilo|Gráficos para decks de Draiver: estilo Draiver profesional y de vanguardia (pale]]
+- [[guion-video-saas-espanol|En el guion del video SaaS en español (México y España) no va la sección de vehí]]
+- [[guiones-materiales-espanol-llamar|En guiones y materiales en español, llamar al producto solo 'Draiver', no 'Draiv]]
+- [[guiones-video-draiver-cierran|Los guiones de video de Draiver cierran con la frase 'Demand Delivered'.]]
 - [[hizo-brief-sirviera-despues|Lo que hizo que el brief sirviera, despues de tres quejas: (1) entregarlo dentro]]
 - [[items-notas-junta|Items de notas de junta llevan los accionables]]
+- [[jose-duran-mensajes-cortos-instrucciones|Mensajes para José Durán: cortos y con instrucciones claras y accionables; mucha]]
 - [[libro-propuestas|Libro de propuestas]]
 - [[materiales-comerciales-espanol-prometer|En materiales comerciales en español no prometer 'seguro por kilómetro'; decir q]]
 - [[materiales-espanol-draiver-platform|En materiales en español de Draiver Platform: 'aplicación para conductores' (no]]
@@ -51,6 +55,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[prep-juntas-gente-accionable|Prep de juntas: solo gente con algo accionable]]
 - [[priorizar-rankings-operativos|Priorizar rankings operativos por unidades solicitadas/recolectadas, no por entr]]
 - [[quiere-avance-frenarlo-aprobaciones|Armando quiere que avance sin frenarlo con aprobaciones. Los diálogos que ve vie]]
+- [[redaccion-espanol-mexico-parado|Redacción en español para México: no usar 'parado' para un vehículo (suena raro)]]
 - [[repite-sistema-sirve|Armando repite que el sistema no sirve]]
 - [[reportes-directos-nombre|Reportes directos: solo nombre de pila en drafts]]
 - [[segunda-t-n-toca|Segunda vez que 'T-N no me toca' se clasifica mal: el parser lo entendio como RE]]

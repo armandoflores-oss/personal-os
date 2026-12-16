@@ -7,7 +7,7 @@ no_weave: true
 
 _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Generado por `scripts/weave.py`; no editar a mano._
 
-**41 cards**
+**42 cards**
 
 - [[24-sep-2026-quito|24 sep 2026: Armando quito el candado sobre ~/.claude/settings.json, asi que aho]]
 - [[a-1-razon-social-matriz|A-1 (razon social de la matriz UK para COGESA) descartada: solo vuelve a ser acc]]
@@ -17,6 +17,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[carta-responsiva-escribe-9-sep|Armando escribe hoy (9 sep 2026) a Julianna por la carta responsiva.]]
 - [[carta-responsiva-juliana-confirmo-puede|Juliana confirmó que sí se puede usar la carta responsiva: T-9 deja de estar esp]]
 - [[centauro-arranque-piloto-9|El arranque del piloto Centauro (9 sep 2026) no salió bien según Dani; queda dud]]
+- [[clicars-adenda-hermes-alinea|Clicars, adenda Hermes: Armando alinea con Nico la postura de apertura sobre la]]
 - [[ftl-hauler-planner-estructura|FTL hauler planner, estructura comercial acordada con Nico (WhatsApp 1-dic-2026)]]
 - [[mercado-libre-mx-nuevas|Mercado Libre (MX): nuevas pláticas abiertas (dic 2026).]]
 - [[p-3-reunion-ocurrio-demo|P-3 cerrada: la reunion ya ocurrio y el demo se hizo en vivo, no hubo que grabar]]

@@ -7,17 +7,19 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**22 cards**
+**24 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[autosur|Autosur]]
 - [[avasa-traslados-cancun-merida|Los traslados Avasa Cancún–Mérida de noviembre 2026 los creó/lleva José Durán; a]]
+- [[ayvens-mexico-contrato-dic|Ayvens México (contrato, dic 2026): Draiver no dará auto sustituto en caso de pe]]
 - [[bca-grid-ftl-n03|En la grid de BCA FTL, N03 (AI Pricing Engine) no tiene NINGUNA fila HAVE: 2 ADA]]
 - [[bca-nota-pricing|nota-bca-pricing]]
 - [[brief-diario-09|Brief diario a las 09:00, no a las 07:00]]
 - [[brief-entrega-dm|El brief se entrega por DM de Slack]]
 - [[decision-permisos-rutinas|Decisión de permisos para rutinas desatendidas]]
 - [[dominios-correo-buzon|Los dos dominios de correo de Armando son un solo buzón]]
+- [[draiver-ofrece-servicio-portacoches|Draiver no ofrece servicio de portacoches/portavehículos en México ni en España;]]
 - [[element-entregas-responsable-uriel|De las entregas de Element el responsable es Uriel Vargas, no Armando. Element s]]
 - [[fede-ranero-ceo-draiver|Fede Ranero es CEO de Draiver.]]
 - [[fuera-semana-2-6|Armando fuera la semana del 2 al 6 de noviembre de 2026; no agendar juntas esa s]]

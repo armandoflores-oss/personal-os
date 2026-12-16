@@ -2347,11 +2347,17 @@
   "domain": "operacion-semanal",
   "due_date": null,
   "evidence": "- [Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves por la mañana con Hartman.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-16T04:13:09Z a kavak: «Re: Clicars addendum v6: why it opens with our best position on data use»",
+    "ts": "2026-12-16T14:48:02+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "drive:1xzsfkp4Ueo5ym_rifct6EzuJoIoZnmipEhwk54rF-M8",
-  "status": "open",
+  "status": "done",
   "task_id": "7b2c4bb16d4d",
   "title": "- [Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves",
   "vetoed": false,
@@ -2708,6 +2714,33 @@
   "status": "done",
   "task_id": "8b3dbac09b54",
   "title": "Re: Assessment Ciberseguridad - Draiver - status",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "8cfca55895a9": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-165",
+  "counterparty": "kavak",
+  "created": "2026-12-16T14:48:02+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "I'm in class all day today & tomorrow, so Rafa, with 4.2 adjusted, please send the final version directly to Pablo Rabadán and Carlos Vázquez, copying Armando and me, same as with the previous contrac",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-16T04:13:09Z a kavak: «Re: Clicars addendum v6: why it opens with our best position on data use»",
+    "ts": "2026-12-16T14:48:02+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a27dc0e6c976145",
+  "status": "done",
+  "task_id": "8cfca55895a9",
+  "title": "Seguimiento con Kavak: Clicars addendum v6: why it opens with our best position on data use",
   "vetoed": false,
   "waiting_on": null
  },
@@ -3253,11 +3286,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Para cada uno de los seis grupos (A a F), ¿qué implica para los conductores que en diciembre se emitan los CFDI de todo 2026 (enero a diciembre)?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-16T11:38:53Z a camb: «Re: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzam»",
+    "ts": "2026-12-16T14:48:02+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a27b71a172bfb8e",
-  "status": "open",
+  "status": "done",
   "task_id": "b0751400e57a",
   "title": "Responder a Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento",
   "vetoed": false,
