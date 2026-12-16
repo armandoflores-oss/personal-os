@@ -1887,6 +1887,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "6977e3190923": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-164",
+  "counterparty": null,
+  "created": "2026-12-16T04:13:23+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "6977e3190923",
+  "title": "Clicars: alinear con Nico la postura de la cláusula 4.2 y confirmarla en el hilo de Rafa",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "6b1471aae41c": {
   "action": "confirmar",
   "applied": false,
