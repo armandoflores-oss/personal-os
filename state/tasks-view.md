@@ -26,7 +26,6 @@
 
 ## Reuniones España
 - **T-141** Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP
-- **T-169** Seguimiento con Kavak: Clicars addendum v6: why it opens with our best position on data use
 
 ## Grandes deals / RFPs
 - **T-140** Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico
