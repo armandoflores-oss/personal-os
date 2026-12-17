@@ -20,6 +20,7 @@
 - **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
 - **T-168** Seguimiento con Keynua: ¿Cuántos contratos te quedan por firmar antes del 31? 🎄
 - **T-170** Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios
+- **T-172** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
 
 ## Operación Kavak
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026
@@ -41,4 +42,5 @@
 ## Operación semanal y márgenes
 - **T-160** Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 - **T-161** Seguimiento con el equipo: Notes: “Weekly Product & Ops Draiver Spain” Dec 15, 2026
+- **T-171** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 
