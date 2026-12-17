@@ -11,8 +11,10 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-17
 
-  - Tamaño: 42 proyectos · 57 reglas · 25 contexto · 11 gente · 1 fuentes
-  - Sin cards nuevas.
+  - Tamaño: 44 proyectos · 58 reglas · 26 contexto · 11 gente · 1 fuentes
+  - **context**: [[viaje-crea-iniciando-aeropuerto]]
+  - **projects**: [[arranca-17-dic-2026]], [[discutir-julia-cristian-arizmendi]]
+  - **rules**: [[plan-fugas-conductores-avanzar]]
 
 ## 2026-12-16
 

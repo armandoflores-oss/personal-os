@@ -7,7 +7,7 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**25 cards**
+**26 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[autosur|Autosur]]
@@ -33,6 +33,7 @@ _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; n
 - [[temas-fiscales-constitucion|Los temas fiscales y de constitucion en Espana (COGESA, CNAE, razon social) no s]]
 - [[transcripciones-juntas-llegan|Transcripciones de juntas llegan por Drive, no por conector]]
 - [[unidad-util-hilo-respuesta|La unidad util es el hilo sin respuesta de Draiver]]
+- [[viaje-crea-iniciando-aeropuerto|Cuando un viaje se crea iniciando en el aeropuerto u otra ciudad, el sistema pag]]
 - [[zapata-facturacion-maneja-marcelo|Facturación la maneja Marcelo]]
 
 ---

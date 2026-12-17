@@ -27,6 +27,7 @@
 
 ## Reuniones España
 - **T-141** Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP
+- **T-175** Seguimiento con Clicars: Notes: “Diaria Spain Launch” Dec 17, 2026
 
 ## Grandes deals / RFPs
 - **T-140** Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico
@@ -43,5 +44,5 @@
 - **T-173** Discutir con Julia y Cristian Arizmendi el plan de control de fugas con conductores · vence 2026-12-21
 - **T-160** Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 - **T-161** Seguimiento con el equipo: Notes: “Weekly Product & Ops Draiver Spain” Dec 15, 2026
-- **T-171** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
+- **T-174** Responder a Pexcard: How to know a message is really from PEX
 
