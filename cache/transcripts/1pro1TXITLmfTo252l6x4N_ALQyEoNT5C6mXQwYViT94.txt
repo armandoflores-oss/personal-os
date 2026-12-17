@@ -1,22 +1,32 @@
 Daily Huddle - Ops MX - 2026/12/14 09:30 CST - Notes by Gemini
 
-Dec 14, 2026
-Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, Jose Duran, Gerardo Acosta
+# Quick notes
 
-Quick notes
+## Daily Huddle - Ops MX
+
+Dec 14, 2026
+
+Uriel Vargas (uriel.vargas@driverdo.com) Cristian Arizmendi (cristian.arizmendi@driverdo.com) Julia Diaz (julia.diaz@draiver.com) Armando Flores (armando.flores@draiver.com) Diego Diaz (diego.diaz@draiver.com) Jose Duran (jose.duran@driverdo.com) Gerardo Acosta (gerardo.acosta@kavak.com)
+
 Trip planning logistics established accommodation arrangements and driver assignments.
 
-Travel and accommodations
-- The first trip is coming up.
-- Airbnb accommodations are under consideration.
+## Travel and accommodations
 
-Driver coordination
-- Driver arrangements are being coordinated for the trip.
+  - The first trip is coming up.
+  - Airbnb accommodations are under consideration.
 
-Next steps
+## Driver coordination
+
+  - Driver arrangements are being coordinated for the trip.
+
+## Next steps
+
 No suggested next steps were found for this meeting.
 
-Summary
+# Full notes
+
+### Summary
+
 Trip planning logistics established accommodation arrangements and driver assignments.
 
 Initial Trip Planning
@@ -25,7 +35,8 @@ Preparations for an upcoming first trip focused on logistics. Accommodation deta
 Driver Coordination
 Driver logistics and personnel assignments were reviewed for specific locations. Team members organized schedules and routes for all drivers.
 
-Details
+### Details
+
 Initial Trip Planning and Logistics: Julia Diaz and Uriel Vargas discuss preparations for an upcoming first trip, while Jose Duran coordinates accommodation details referencing Airbnb.
 
 Driver Coordination and Personnel Management: Jose Duran, Cristian Arizmendi, and Diego Diaz review driver logistics involving specific personnel including Oscar Moreno, Roberto, Pman, and Driverington. Diego Diaz further coordinates driver assignments concerning India S. and Fashion Drive.

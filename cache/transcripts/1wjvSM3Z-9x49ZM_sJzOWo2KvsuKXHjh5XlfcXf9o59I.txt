@@ -1,0 +1,511 @@
+Diaria Spain Launch - 2026/12/17 08:30 CST - Notes by Gemini
+
+# Notas rápidas
+
+## Diaria Spain Launch
+
+dic 17, 2026
+
+Daniel Escribano (daniel.escribano@draiver.com) Armando Flores (armando.flores@driverdo.com) Artur Morais (artur.morais@draiver.com)
+
+Revisión de transportes y facturación con optimización de procesos y sincronización técnica
+
+## Operativa de transportes y clientes
+
+  - Las recuperaciones de Sirsa mejoran con asignaciones más rápidas, aunque los aumentos de volumen generan pequeños déficits operativos.
+  - Daniel suspendió el cobro de cancelaciones a Sirsa hasta finales de año para contrarrestar problemas previos.
+  - Las entregas previstas para Sirsa se reprogramaron al lunes debido a su comida de Navidad el viernes al mediodía.
+  - Las entregas sin 100% de seguridad se programan para el lunes porque algunas tiendas cierran los sábados.
+  - Daniel restableció el flujo de la aplicación de transporte varias veces y capturó pantallas para orientar a los conductores.
+  - Un transporte en Granada se canceló de forma segura porque el vehículo no estaba en el concesionario.
+
+## Integración tecnológica y flujos con Clicars
+
+  - El equipo de logística requiere un taller con el personal técnico de Clicars para repasar los flujos de trabajo.
+  - Los equipos técnicos de Driver y Clicars se reunirán la próxima semana para avanzar en conectividad e integraciones de API.
+  - El sistema actual carece de registros de uso y conexiones API estandarizadas, requiriendo desarrollo técnico adicional con Clicars.
+
+## Negociaciones y optimizador con BCA FTL
+
+  - Armando evaluará con Nico la continuidad con BCA FTL basándose en su compromiso ante la cotización enviada.
+  - Paloma propuso comercializar el optimizador mediante registros de uso, accesos y cobros mensuales o por optimización.
+  - Armando envió una cotización elevada a BCA FTL para evaluar su interés en el desarrollo de la optimización.
+
+## Revisión de facturación y soporte
+
+  - Artur detectó 4 errores en facturas de subventas que requieren ajustes en las entidades de facturación.
+  - Se adoptará el envío previo de borradores de facturas para su validación antes de la emisión mensual.
+
+## Próximos pasos
+
+## Daniel Escribano
+
+  - Subir el tercer transporte de Hartman a la plataforma tras haberlo recibido de Juan Carlos.
+  - Monitorear a los 4 conductores nuevos durante la nueva oleada de transportes para prevenir incidencias operativas.
+
+## Artur Morais
+
+  - Corregir las 4 facturas equivocadas de Sirsa eliminando las ya emitidas y generando nuevas antes de fin de mes en cuanto Cristina confirme las entidades de facturación.
+  - Enviar el borrador de las facturas a Cristina para que lo valide y apruebe antes de emitirlas el próximo mes, replicando el proceso usado con Hartman.
+  - Coordinar una reunión técnica entre Driver y Clicars para lunes o martes de la próxima semana con el fin de avanzar en integraciones y conectividad, una vez que Pablo y Jesús realicen el workshop interno antes del viernes.
+  - Realizar el análisis del agente de soporte entre hoy y mañana utilizando el proyecto en Claude con la base de datos y análisis de tickets previos para extraer insights.
+  - Compartir el primer análisis del agente de soporte con Daniel Escribano para revisar comentarios, añadir mejoras o ajustar el enfoque antes de presentarlo al resto del equipo.
+
+## Armando Flores
+
+  - Confirmar con Artur Morais el avance con BCA FTL tras acordar con Nico si asisten o no según el compromiso que muestren respecto a la cotización enviada.
+
+# Notas completas
+
+dic 17, 2026
+
+## Diaria Spain Launch
+
+Invitado Daniel Escribano (daniel.escribano@draiver.com) Armando Flores (armando.flores@driverdo.com) Artur Morais (artur.morais@draiver.com)
+
+### Resumen
+
+Revisión de transportes y facturación con optimización de procesos y sincronización técnica
+
+Gestión y recuperación transportes
+Acordaron no cobrar cancelaciones a Sirsa hasta fin de año para contrarrestar problemas previos. Reprogramaron itinerarios por limitaciones horarias navideñas.
+
+Errores de facturación y conductores
+Artur Morais propuso implementar un sistema de borradores previos para la validación de facturas. Mantienen seguimiento cercano a 4 conductores nuevos para prevenir errores.
+
+Sincronización técnica y soporte
+Artur Morais planteó realizar un taller con el equipo técnico para mejorar el flujo de trabajo. Analizarán bases de datos para extraer conclusiones sobre soporte.
+
+### Decisiones
+
+## Acordada
+
+  - Validación previa de facturas con Cristina: Se acordó enviar un borrador de las facturas a Cristina para su validación antes de la emisión a partir del próximo mes.
+  - Workshop entre operaciones y equipo técnico: Se acordó realizar un taller entre el equipo de logística y el equipo técnico para explicar el flujo de trabajo en la aplicación.
+  - Condición para asistir a reunión con BCA: Se acordó no asistir a la reunión con BCA a menos que se comprometan previamente a algo concreto.
+  - Revisión previa del análisis de soporte: Se acordó compartir el análisis de los agentes de soporte con Daniel para su revisión antes de presentarlo al resto del equipo.
+
+### Próximos pasos
+
+## Daniel Escribano
+
+  - Subir el tercer transporte de Hartman a la plataforma tras haberlo recibido de Juan Carlos.
+  - Monitorear a los 4 conductores nuevos durante la nueva oleada de transportes para prevenir incidencias operativas.
+
+## Artur Morais
+
+  - Corregir las 4 facturas equivocadas de Sirsa eliminando las ya emitidas y generando nuevas antes de fin de mes en cuanto Cristina confirme las entidades de facturación.
+  - Enviar el borrador de las facturas a Cristina para que lo valide y apruebe antes de emitirlas el próximo mes, replicando el proceso usado con Hartman.
+  - Coordinar una reunión técnica entre Driver y Clicars para lunes o martes de la próxima semana con el fin de avanzar en integraciones y conectividad, una vez que Pablo y Jesús realicen el workshop interno antes del viernes.
+  - Realizar el análisis del agente de soporte entre hoy y mañana utilizando el proyecto en Claude con la base de datos y análisis de tickets previos para extraer insights.
+  - Compartir el primer análisis del agente de soporte con Daniel Escribano para revisar comentarios, añadir mejoras o ajustar el enfoque antes de presentarlo al resto del equipo.
+
+## Armando Flores
+
+  - Confirmar con Artur Morais el avance con BCA FTL tras acordar con Nico si asisten o no según el compromiso que muestren respecto a la cotización enviada.
+
+### Detalles
+
+Gestión y recuperación de transportes con Sirsa: Daniel Escribano comentó sobre la recuperación de volúmenes de Sirsa a pesar de las dificultades previas con la plataforma y los tiempos de asignación (00:01:04). Daniel Escribano detalló que se acordó no cobrar las cancelaciones a Sirsa hasta fin de año para contrarrestar los problemas experimentados (00:02:40). Daniel Escribano explicó que, tras asignar los transportes con retraso, surgió un contratiempo porque Sirsa comunicó que el viernes tendrán una comida de Navidad y solo recibirán vehículos hasta las doce del mediodía, lo que obligó a reprogramar algunos itinerarios para el lunes con el consentimiento de Cristina (00:03:51).
+
+Horarios de entrega, flujos de Hartman y gestión de Tarsis Automoción: Daniel Escribano indicó que algunos transportes se programaron para el sábado, aunque se prefirió evitar los destinos cuyas tiendas no abren ese día y recurrir a la autorización para realizarlos el lunes. Artur Morais y Daniel Escribano revisaron los transportes de Hartman, mencionando la incorporación de nuevos encargados y la recepción de tres transportes programados (00:04:57). Armando Flores expuso un problema con un conductor de Tarsis Automoción donde el vehículo no se encontraba en la calle adecuada, el cual se resolvió tras reiniciar el viaje (00:05:55).
+
+Restablecimiento de viajes, incidencias de entrega y validación de facturas: Daniel Escribano detalló que se debió reiniciar varias veces un viaje en la aplicación porque el conductor no sabía completarlo, aprovechando para hacer capturas de pantalla y documentar el flujo correcto (00:06:53). Respecto a una incidencia en Granada donde el vehículo no estaba en el concesionario, Daniel Escribano confirmó que la cancelación es segura ya que el conductor abandonó el lugar, y añadió que Cristina prometió revisar las facturas antes del día siguiente (00:07:49).
+
+Gestión de conductores nuevos y propuesta de borradores de facturación: Artur Morais identificó cuatro errores en las entidades de facturación y explicó que puede corregirlos eliminando las facturas emitidas previamente. Daniel Escribano advirtió que cuatro conductores nuevos están realizando transportes, por lo que mantiene un seguimiento cercano para prevenir errores. Para evitar confusiones futuras, Artur Morais propuso implementar un sistema similar al de Hartman, enviando un borrador a Cristina para su validación y aprobación previa a la emisión de facturas, una medida que Daniel Escribano calificó de perfecta (00:08:59).
+
+Sincronización técnica entre Clicars y Driver y talleres operativos: Artur Morais planteó la necesidad de que el equipo de operaciones y logística realice un taller con el equipo técnico de Clicars para explicarles el flujo de trabajo, la creación de demandas y el uso de la aplicación. Artur Morais señaló que el sistema actual carece de documentación y conexiones estandarizadas mediante API, por lo que pidió a Pablo y Jesús organizar este taller antes del viernes (00:10:28). El objetivo es que ambos equipos técnicos se reúnan el lunes o martes siguientes para avanzar en la conectividad y evaluar posibles desarrollos técnicos necesarios por parte de Clicars (00:11:58).
+
+Seguimiento con BCA y FTL y comercialización del optimizador: Armando Flores informó que no se ha obtenido respuesta de BCA y FTL, por lo que acordará con Nico descartar reuniones si no existen compromisos concretos (00:13:51). Paralelamente, Artur Morais comentó que Paloma sugirió transformar el optimizador en un producto comercializable mediante el uso de registros de acceso y control de sesiones. Armando Flores mencionó que se estableció una cotización elevada para evaluar si la contraparte accede a financiar el desarrollo de la optimización (00:15:08).
+
+Análisis de tickets de soporte y próximos pasos: Artur Morais anunció que entre el día actual y el siguiente realizará un análisis de los agentes de soporte consolidando bases de datos y registros previos en un proyecto en la nube para extraer conclusiones sin necesidad de revisar cada ticket individualmente. Daniel Escribano aceptó reunirse previamente con Artur Morais para revisar los hallazgos específicos y refinar el enfoque antes de compartirlos con el resto del equipo (00:16:31).
+
+# Transcripción
+
+dic 17, 2026
+
+## Diaria Spain Launch - Transcripción
+
+### 00:01:04
+
+Armando Flores: Hola, Daniel.
+
+Daniel Escribano: Hola, Armando, buenos días.
+
+Armando Flores: ¿Qué tal?
+
+Daniel Escribano: ¿Qué tal? Bien, con bastante jaleo, pero bien.
+
+Armando Flores: ¿De qué salieron ahora los de Hman o cuáles?
+
+Daniel Escribano: ¿El qué?
+
+Armando Flores: No he visto de qué clientes fueron los que están saliendo ahora en los transportes.
+
+Daniel Escribano: muchos eh Sirsa, sobre todo que parece que lo estamos recuperando. Eh, los clientes estos de Yo Mobovo que me funcionan muy bien. Eh, la verdad es que está habiendo movimiento, como tuvimos la semana pasada y el lunes, eh, que me preocupó un poquito el volumen, ¿sabes? me que fuera así tan bajo.
+
+Armando Flores: Mhm.
+
+Daniel Escribano: La verdad es que me me puse un poquito a contactar y parece que estamos sacando más cosas, así que bien por esa parte.
+
+Armando Flores: ¿Qué on?
+
+Daniel Escribano: Sí, con Sisa fueron duros recuperarles porque bueno, a ella no le gusta la plataforma, no decía que nunca le sacábamos los transportes en tiempo y tal y cual, pero bueno, parece que la estamos volviendo a reconducir porque ahora tardamos menos en asignar los transportes, pero claro, en cuanto sube el volumen es cierto que se vuelve a notar un poco ahí el el déficit, pero bueno, vamos enganchando conductores, así que Y y luego también que yo no le doy siempre la razón, que ella también tiene muchos problemas con fallidos, con coches que vamos a recoger y no están y cosas así.
+
+### 00:02:40
+
+Daniel Escribano: Entonces yo le digo, yo te respondo, respóndeme tú a mí, ¿sabes?
+
+Artur Morais: Sí.
+
+Daniel Escribano: Porque siempre la intentamos dar una solución para que ella no y no le estamos cobrando las cancelaciones hasta fin de año porque es el acuerdo que tengo con ella para contrarrestar los problemas que hemos tenido.
+
+Armando Flores: Mhm.
+
+Daniel Escribano: Pero bueno, bien, bien. Eh, ayer tuvimos el día movido, justo el día que me cojo un rato que que tengo que ir al médico por la tarde, fue el día de más agobio por la tarde. A que sí, Artur.
+
+Artur Morais: Sí, pero es eso, ¿no? muchos transportes que sur sugieron durante el día
+
+Daniel Escribano: Sí.
+
+Artur Morais: y pero al final Dani logrado de
+
+Daniel Escribano: Eh,
+
+Artur Morais: de asignar todos.
+
+Daniel Escribano: estuve asignándolos hasta las 12:30,
+
+Artur Morais: Entonces se llueve esto.
+
+Daniel Escribano: 1 de la madrugada, pero bueno, al final lo conseguimos. Pero sabes luego la gracia de todo, Artur, resulta que consigo asignar todos los transportes y va un conductor a entregar un coche a Sirsa y le dicen en Sirsa que el viernes tienen la comida de Navidad.
+
+### 00:03:51
+
+Daniel Escribano: y que solo están hasta las 12 del mediodía, que solo les podemos entregar hasta las 12 del mediodía. Entonces he tenido que cambiar otra vez todos los itinerarios, volver a llamar a Cristina y decirle, "Oye, mira, eh, ayer hasta las tantas sacándote esto para que lo tengas todo en lo más tardar el viernes antes del mediodía y y nada, lo hemos tenido que pasar algunos para el lunes.
+
+Artur Morais: Pero con con consentimientos no
+
+Daniel Escribano: Sí, con con consentimiento. Sí,
+
+Artur Morais: vale.
+
+Daniel Escribano: sí, sí.
+
+Artur Morais: Bien, bien.
+
+Daniel Escribano: Pero bueno, en parte en parte también fue culpa en algunas cosas nuestras porque ella pidió los transportes para para hoy día 17 y yo como pidió tantos y algunos se recogían por la tarde, yo la escribí, la llamé, bueno, la mandé un audio y la escribí y la dije, "Oye, Cristina, algunos te los voy a entregar el viernes por la mañana porque los recogen por la tarde y no da tiempo a entregarlos." Y claro, cuando eso, claro, por la mañana, pero tenía que ser antes de las 12 y había alguno que no llegaba a tiempo por las horas, entonces lo hemos tenido que cambiar para el para el lunes.
+
+### 00:04:57
+
+Artur Morais: Y sábado tampoco lo abre, ¿no?
+
+Daniel Escribano: Si algunos eh hemos le puesto, creo que un par de ellos se pueden entregar el sábado, pero hay otros que no, porque nos va a pasar como la otra vez que algunas tiendas de no abr no abren los sábados.
+
+Artur Morais: Es eso.
+
+Daniel Escribano: Algunas pocas, pero las que no son de grandes ciudades o tal no abren el sábado. Entonces, no prefiero no arriesgarme. ¿Sabes? las que no estamos 100% seguros,
+
+Artur Morais: Sí, sí.
+
+Daniel Escribano: como tenemos autorización ya de la desa, que puede ser el lunes, pues un problema menos,
+
+Artur Morais: Sí, ya está mejor. Bien.
+
+Daniel Escribano: pero bueno,
+
+Artur Morais: Y yo he visto Hartman también con dos transportes,
+
+Armando Flores: Vi, vier
+
+Artur Morais: ¿no? Hartman.
+
+Daniel Escribano: el qué sí y le estaba subiendo otro ahora que me acaban de mandar el Voy a subir el tercero. Si no he podido reunirme con Lucía porque no me ha contestado todavía la hora y le he preguntado y no me ha contestado, pero en vez de contestarme me ha llamado el otro chico que han puesto nuevo, Juan Carlos, y para cargarse de esto y me ha pasado ya tres transportes.
+
+### 00:05:55
+
+Daniel Escribano: Ahora me acaba de pasar el tercero. Le he subido dos y ahora acaba de pasar el tercero. Y ya son transportes un poquito mejores. Son recogidas ya programadas y tal. Vamos a ver.
+
+Artur Morais: Bien.
+
+Daniel Escribano: Lo único que son transportes muy cortos.
+
+Armando Flores: Lo que sí tuvimos ayer fue un drun de estos de Tarsis Automoción.
+
+Daniel Escribano: Sí. Sa,
+
+Armando Flores: Es es Sirsa.
+
+Daniel Escribano: sí.
+
+Armando Flores: Okay.
+
+Daniel Escribano: Sol.
+
+Armando Flores: Que porque pero fue porque el concesionario no estaba en la calle que no estaba en la calle adecuada. Eso era lo que pusieron aquí.
+
+Artur Morais: No, pero eso eso al final fue lo que reinició el viaje y el conductor al final de cogió el vehículo, creo.
+
+Daniel Escribano: Sí, es la de Yayida, ¿no? La de la conductora
+
+Artur Morais: o de no fue Alejandro que tuve también un un Run.
+
+Daniel Escribano: o Alejandro. Sí, puede ser.
+
+Artur Morais: Sí,
+
+Daniel Escribano: Sí,
+
+Armando Flores: Es Alejandro Marín.
+
+Artur Morais: pero después ha reiniciado el viaje y al final
+
+### 00:06:53
+
+Daniel Escribano: sí,
+
+Armando Flores: Es Alejandro Marín.
+
+Daniel Escribano: Alejandro. Hm.
+
+Armando Flores: Y luego hoy llevamos un dos 3 cu drivers runs
+
+Artur Morais: ha recogido.
+
+Armando Flores: también dos de tres de sirsa y uno de Liviria
+
+Daniel Escribano: Sí,
+
+Armando Flores: Motor.
+
+Daniel Escribano: no, el de los tres de sis están repetidos porque el conductor no sabe hacerlo y lo he hecho yo con
+
+Artur Morais: Pero sí,
+
+Daniel Escribano: él y el dato está erróneo. Es solo uno.
+
+Armando Flores: Ah, ya vi. Sí. No, ¿por qué aparece tres?
+
+Artur Morais: porque Dani probablemente ha reiniciado el viaje,
+
+Armando Flores: Está raro
+
+Artur Morais: intentado de nuevo
+
+Daniel Escribano: Eso es.
+
+Armando Flores: ya.
+
+Daniel Escribano: Yo lo he reseteado varias veces porque el conductor no sabía. Entonces, al final lo he la última vez lo volví a resetear, me metí yo como si fuera el cliente en la el conductor en la aplicación, le hice el flujo correcto para resetearlo y así he aprovechado y le he hecho pantallazos
+
+Artur Morais: Yes.
+
+Daniel Escribano: para cuando pueda pase otra vez poder explicárselo al resto de conductores.
+
+### 00:07:49
+
+Armando Flores: Y luego está este que es de, no sé si es libra ora.
+
+Daniel Escribano: Y lira, Lira,
+
+Artur Morais: y vira el sirsa también.
+
+Daniel Escribano: también eres Isa.
+
+Armando Flores: Es sirsa. Okay. El vehículo no está en el concesionario.
+
+Daniel Escribano: El de Granada ya está hablado y se ha ido el conductor de allí, que es el que te he mandado antes por WhatsApp que hemos estado hablando de de ese Artur.
+
+Artur Morais: Sí, sí.
+
+Daniel Escribano: Todavía no tengo respuesta de Cristina de Pero el conductor ya se ha ido, o sea, que va a ser una cancelación segura, o sea, que
+
+Artur Morais: Sí.
+
+Armando Flores: Listo.
+
+Artur Morais: Y sobre las facturas tampoco ha contestado ella.
+
+Daniel Escribano: sí, me ha contestado y me ha dicho que a ver si lo puede mirar antes de mañana, que tiene mucho lío y que a ver si lo puede mirar antes de mañana.
+
+Artur Morais: Vale, vale, porque ahí al menos antes de los el final de mes arreglamos eso, ¿no? Que bien, los demás todos correctos de las subentas,
+
+Daniel Escribano: Muy
+
+Artur Morais: pero estos de hecho encontré cuatro que por alguna razón yo me equivoqué, pero todos los demás están como en la conta madre, No hay como Ah,
+
+### 00:08:59
+
+Armando Flores: Ok.
+
+Artur Morais: pero si si me pasa cuáles son las las entidades de facturación,
+
+Daniel Escribano: Vale.
+
+Artur Morais: puedo cambiar la la parte muy buena es que tengo que como eliminar las facturas ya emitidas para hacer nuevas, pero bien, lo hacemos así.
+
+Daniel Escribano: Preveo también que con esta oleada de transportes puede haber algún algún problema. Estaréis pendientes porque hay cinco conductores, bueno, cuatro conductores nuevos de hacer transporte.
+
+Artur Morais: Sí.
+
+Daniel Escribano: Entonces, estoy teniendo cuidado con ellos y les he mandado las cosas y estoy bastante pendiente de ellos, pero cuando hay conductores nuevos siempre hay algún problema.
+
+Artur Morais: Y yo quiero decir que estaba pensando para próximo mes hacer algo similar a lo que hacemos con Hartman. Antes de emitir las facturas, enviar a Cristina para validar y aprobar,
+
+Daniel Escribano: El borrador.
+
+Artur Morais: ¿sabes? Como bien para que no haga esta confusión y todo el que es más
+
+Daniel Escribano: Sí, mejor,
+
+Artur Morais: fácil.
+
+Daniel Escribano: mejor. Sería perfecto. Sería perfecto. Vale, chicos, ¿algo más que tratar?
+
+Armando Flores: Hm.
+
+Artur Morais: No vo voy a hacer hoy entre hoy y mañana
+
+### 00:10:28
+
+Armando Flores: Sí, nada más saber clicas, o sea, en qué estás ahora.
+
+Artur Morais: ahora que necesitamos es que el equipo de logística y operaciones haga como un workshop o algo así con el equipo tech para que el
+
+Daniel Escribano: H
+
+Artur Morais: equipo tec entenda workflow de trabajo como lo que hacen dentro de la aplicación, dónde sacan los transportes, cómo crían las demandas y cosas así para que
+
+Armando Flores: con el equipo técnico de de Clickers o nuestro.
+
+Artur Morais: decas decas porque la reunión con solo equipo técnico
+
+Armando Flores: Ok.
+
+Artur Morais: técnico. Ah, básicamente ellos no tenían en cuenta cómo es el flujo de trabajo, ¿sabes? Entonces es un sistema grande que hecho en casa como no muy preparado para integraciones de todo, no hay tantas APIs, no hay documentación de todo. Entonces y tampoco saben exactamente los procesos que el equipo de operaciones y logística lo hace dentro del sistema, como cuáles cuáles botóns, presen y cosas así, ¿sabes? Entonces,
+
+Armando Flores: Okay.
+
+Artur Morais: ¿cómo cómo gestiono? Entonces, necesitamos que ellos como enseñan al equipo técnico lo que hacen para que puedan dar ahí acceso a identificarlos cómo conectar con esos procesos.
+
+### 00:11:58
+
+Artur Morais: Básicamente eso que está pendiente ahora. Y lo he pedido a Pablo y Jesús que intenten hacerlo hasta viernes para que entre lunes y martes de la próxima semana intentemos hacer un una reunión más con los dos equipos técnicos de Driver y Clicars para que tenga más cambios ahí de hecho como exchanges eh en de de la parte de tecnología y conectividad y todo,
+
+Armando Flores: Okay, va un poco más para largo.
+
+Artur Morais: pero es eso.
+
+Armando Flores: ¿Estamos de acuerdo?
+
+Artur Morais: Sí, sí, pero es eso, intentar hacer el máximo para que durante los festivos ahí el equipo tenga algo para empezar a trabajar. a veces nos no estamos todos parados esperando ah información, no que tengamos mínimamente acceso a la plataforma para que el equipo ya empiece a a buscar ahí las APIs o cómo vas a hacer la las integraciones. Y si el caso que creo que tal vez sea necesario sea algún desarrollo técnico del lado de clicars para con factory para que nosotros podamos tomar las cosas. Entonces, a ver,
+
+Daniel Escribano: Sí.
+
+Armando Flores: Bueno, de te iba a decir de de BCA FTL no han respondido nada.
+
+### 00:13:51
+
+Armando Flores: Artur. Entonces, yo creo que lo que voy a acordar con Nico es que si no se comprometen a algo, no vamos, ¿no? O sea, porque ir a perder el tiempo ahí este al frío no no creo que funcione.
+
+Artur Morais: Sí,
+
+Armando Flores: Pues te confirmo en cuanto sepa, pero pues ya pasó tiempo, ¿no?
+
+Artur Morais: vale. Sí, yo lo lo que creo que semana pasada he hablado con Paloma e estaban creo que ella estaba en la última reunión con no.
+
+Armando Flores: No, eso esto fue otro. Entonces está BCA y está FTL. Okay.
+
+Artur Morais: Ah, ok.
+
+Armando Flores: PSA es British Car Actions, que son eh los que son las las de
+
+Daniel Escribano: Los de subasta Tá.
+
+Armando Flores: subasta y FTL es como la división de transporte de BCA. Okay. Es de la parte matriz.
+
+Artur Morais: Okay.
+
+Armando Flores: Ahí si ellos tienen poder de decisión y ellos son los que mueven los coches y todo, ¿no? Entonces, Nico caminó como por ese lado de BA, eh, y al mismo tiempo caminamos un poco del lado de FTL, pero con BSA la verdad es que no no creo que vayamos a avanzar mucho, o sea, se ven muy limitados, este, no tienen una idea clara, o sea,
+
+### 00:15:08
+
+Artur Morais: Entiendo. Sí,
+
+Armando Flores: no se ve
+
+Artur Morais: no estaba diciendo porque Paloma ha comentado sobre la parte del optimizador y que estaban empezando a a ver entender cómo podríamos tornar eso un producto de de venda. Tal vez mismo porque si me acuerdo bien el caso de BCA como ahora no lo sabemos lo que cómo va a avanzar pero el optimizador lo gustaríamos de tener, ¿no? Entonces es algo que quería.
+
+Armando Flores: Mhm.
+
+Artur Morais: Entonces, Paloma había comentado algo de cómo entender y pensar cómo desarrollar para que el el optimizador se cambie en un producto y de
+
+Armando Flores: Mhm.
+
+Artur Morais: hecho podramos ser como dados de uso y login y cosas así como cobrar por o por acceso mensual o por optimización, por juta que sea,
+
+Armando Flores: Mhm.
+
+Artur Morais: eh tener una manera de contar eso Porque hoy no hay no hay, ¿sabes? Entonces hoy básicamente una herramienta que se usa, pero no hay logs de uso, no hay login, no hay nada. Entonces, ahó.
+
+Armando Flores: Sí, vamos a ver. O sea, les puse una cotización ahí de de bastante dinero para ver si se animan y que con eso salga toda la optimización.
+
+### 00:16:31
+
+Armando Flores: Hm. Este,
+
+Artur Morais: Vale,
+
+Armando Flores: te aviso qué onda entonces, Artur.
+
+Artur Morais: perfecto.
+
+Armando Flores: Vale.
+
+Artur Morais: Y tenía otra cosa en mente acá para hablar, pero ahora me olvidaron. Ah,
+
+Daniel Escribano: Ahí Si
+
+Artur Morais: sí, que yo entre hoy y mañana voy a hacer un análisis de del agente de suorte. Vale, Dani, lo que hablamos para tomar ahí algunos insightes y pasar el equipo para que hagamos ahí el primero improvement,
+
+Daniel Escribano: si quieres si quieres nos reunimos tú y yo antes para decirle algo
+
+Artur Morais: ¿sabes?
+
+Daniel Escribano: concreto o fijo o bueno,
+
+Artur Morais: Sí,
+
+Daniel Escribano: más o menos a ver.
+
+Artur Morais: yo estoy yo estoy creando como un proyecto dentro de cloud y poniendo todo la base de datos, todos los las análisis de tickets que ya tenía anteriormente. Entonces estoy construyendo algo para que tengamos todo el contexto y que yo necesite estar ahí leyendo ticket por ticket, ¿no? Entonces, ah, cuando tenga el primero, vamos a decir, análisis con los comentarios, insightes y cosas así, te comparto y si quieres añadir algo o hacer un otro approach de de cómo estoy viendo.
+
+Daniel Escribano: Perfecto.
+
+Artur Morais: Lo lo incluimos así antes de compartir con el equipo. Vale.
+
+Daniel Escribano: Vale,
+
+Armando Flores: Va,
+
+Daniel Escribano: muy bien, chicos.
+
+Armando Flores: pues listos. Entonces,
+
+Daniel Escribano: Cualquier cosa que necesitéis me vais diciendo.
+
+Armando Flores: que tengan buen fin de semana.
+
+Artur Morais: Ual.
+
+Daniel Escribano: igualmente que te buen
+
+Armando Flores: Aquí voy iniciando el día. Entonces,
+
+Artur Morais: No, no, no.
+
+Daniel Escribano: día.
+
+Armando Flores: nos vemos.
+
+### La transcripción finalizó después de 00:18:32

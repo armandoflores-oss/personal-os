@@ -1,18 +1,27 @@
 Daily Huddle - Ops MX - 2026/12/15 09:29 CST - Notes by Gemini
 
-Dec 15, 2026
-Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
+# Quick notes
 
-Quick notes
+## Daily Huddle - Ops MX
+
+Dec 15, 2026
+
+Uriel Vargas (uriel.vargas@driverdo.com) Cristian Arizmendi (cristian.arizmendi@driverdo.com) Julia Diaz (julia.diaz@draiver.com) Armando Flores (armando.flores@draiver.com) Diego Diaz (diego.diaz@draiver.com) camila.flores@draiver.com Jose Duran (jose.duran@driverdo.com) Gerardo Acosta (gerardo.acosta@kavak.com)
+
 CC enrollment setup initiated meeting with discussion on Tesla operations and driver background checks.
 
-Driver background checks
-- Cristian referenced driver background checks.
+## Driver background checks
 
-Next steps
+  - Cristian referenced driver background checks.
+
+## Next steps
+
 No suggested next steps were found for this meeting.
 
-Summary
+# Full notes
+
+### Summary
+
 CC enrollment setup initiated meeting with discussion on Tesla operations and driver background checks.
 
 CC Enrollment Setup
@@ -24,7 +33,8 @@ Julia Diaz and Uriel Vargas discussed operations involving Tesla vehicles in Mex
 Driver Services and Background Checks
 Diego Diaz and Cristian Arizmendi discussed driver services, referenced an accident, and noted that drivers must complete background checks. Safety protocols were prioritized.
 
-Details
+### Details
+
 CC Enrollment Setup: Uriel Vargas initiated the meeting recording, while Jose Duran briefly discussed CC enrollment during the opening phase.
 
 Tesla Vehicles and Airport Conductors in Mexico: Julia Diaz and Uriel Vargas discussed operations involving Tesla vehicles in Mexico and airport conductors.
