@@ -11,9 +11,9 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-17
 
-  - Tamaño: 44 proyectos · 58 reglas · 29 contexto · 11 gente · 1 fuentes
-  - **context**: [[anticipos-cuadrados-auditoria-fuel]], [[muestreo-auditoria-gastos-mx]], [[riesgo-colusion-am-conductores]], [[viaje-crea-iniciando-aeropuerto]]
-  - **projects**: [[arranca-17-dic-2026]], [[discutir-julia-cristian-arizmendi]]
+  - Tamaño: 47 proyectos · 58 reglas · 30 contexto · 11 gente · 1 fuentes
+  - **context**: [[anticipos-cuadrados-auditoria-fuel]], [[muestreo-auditoria-gastos-mx]], [[retenciones-conductores-mxn-1]], [[riesgo-colusion-am-conductores]], [[viaje-crea-iniciando-aeropuerto]]
+  - **projects**: [[arranca-17-dic-2026]], [[discutir-julia-cristian-arizmendi]], [[junta-tax-mexico-17]], [[propuso-17-dic-2026]], [[rafa-17-dic-2026]]
   - **rules**: [[plan-fugas-conductores-avanzar]]
 
 ## 2026-12-16

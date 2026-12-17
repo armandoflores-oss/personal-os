@@ -3747,3 +3747,5 @@
 {"detail": "", "item_id": "1a285c2ecd64a44d", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “Weekly Kavak / Draiver Leaders” Dec 17, 2026", "ts": "2026-12-17T21:46:28+00:00"}
 {"detail": "", "item_id": "1a285b9ae265b415", "reason": "sin_compromiso", "source": "gmail", "subject": "5TDYZRFH8KS303988 _ ORDENES INTERNAS _ SOLICITUD DE PIEZAS", "ts": "2026-12-17T21:46:28+00:00"}
 {"detail": "", "item_id": "1pP-XYvMzNTOqYPMSzMW7cMmUGz_iSis9dQOTAdwk9Qg", "reason": "sin_compromiso", "source": "drive", "subject": "Weekly Kavak / Draiver Leaders - 2026/12/17 13:58 CST - Notes by Gemini", "ts": "2026-12-17T21:46:28+00:00"}
+{"detail": "", "item_id": "1a28618c645054fd", "reason": "sin_compromiso", "source": "gmail", "subject": "Mexico Driver Invoicing Legal Open Points", "ts": "2026-12-17T23:45:54+00:00"}
+{"action": "enviar", "counterparty": "tesla", "detail": "ya abierto en T-152", "item_id": "1a285fbffd9f52f7", "reason": "duplicado", "source": "gmail", "subject": "Re: Tesla - Dravier - Mexico City Region Q4 2026 Dic", "ts": "2026-12-17T23:45:54+00:00"}
