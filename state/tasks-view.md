@@ -21,6 +21,7 @@
 - **T-168** Seguimiento con Keynua: ¿Cuántos contratos te quedan por firmar antes del 31? 🎄
 - **T-170** Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios
 - **T-172** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
+- **T-176** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 
 ## Operación Kavak
 - **T-142** Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026

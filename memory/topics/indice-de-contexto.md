@@ -7,9 +7,10 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**26 cards**
+**29 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
+- [[anticipos-cuadrados-auditoria-fuel|Anticipos cuadrados y auditoría de fuel para la junta del 21-dic]]
 - [[autosur|Autosur]]
 - [[avasa-traslados-cancun-merida|Los traslados Avasa Cancún–Mérida de noviembre 2026 los creó/lleva José Durán; a]]
 - [[ayvens-mexico-contrato-dic|Ayvens México (contrato, dic 2026): Draiver no dará auto sustituto en caso de pe]]
@@ -26,10 +27,12 @@ _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; n
 - [[jornada-laboral-08|Jornada laboral de Armando: 08:30–19:00 CDMX]]
 - [[jose-duran-clientes-resguardo-lleva|Clientes de resguardo los lleva José Durán]]
 - [[kavak-draiverdo-espana-estructura|DRAIVERDO España — estructura y modelo operativo]]
+- [[muestreo-auditoria-gastos-mx|Muestreo de auditoría de gastos MX con tablas militares]]
 - [[nico-ariza-canal-contacto|Nico Ariza: canal de contacto]]
 - [[pagos-facturacion-ejecuta|Pagos y facturacion los ejecuta Marcelo: los correos informativos de ese tipo se]]
 - [[penske-fede-nico-piden|Fede y Nico piden 'usar Penske' en la sesión BCA del 17-sep. Significa el caso c]]
 - [[programa-nunca-pidas-editar|Armando no programa. Nunca le pidas editar JSON, YAML ni codigo a mano: dale un]]
+- [[riesgo-colusion-am-conductores|Riesgo de colusión AM-conductores MX]]
 - [[temas-fiscales-constitucion|Los temas fiscales y de constitucion en Espana (COGESA, CNAE, razon social) no s]]
 - [[transcripciones-juntas-llegan|Transcripciones de juntas llegan por Drive, no por conector]]
 - [[unidad-util-hilo-respuesta|La unidad util es el hilo sin respuesta de Draiver]]

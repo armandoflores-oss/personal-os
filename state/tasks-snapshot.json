@@ -3282,6 +3282,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "a6a51b6c1777": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-176",
+  "counterparty": "camb",
+  "created": "2026-12-17T20:02:12+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Te comparto las respuestas en cuanto me las haga llegar.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a28564e06294294",
+  "status": "open",
+  "task_id": "a6a51b6c1777",
+  "title": "Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "a73407884bc6": {
   "action": "enviar",
   "applied": false,
