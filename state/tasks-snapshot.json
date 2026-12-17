@@ -3207,6 +3207,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "a3d8b13dc592": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-173",
+  "counterparty": null,
+  "created": "2026-12-17T16:03:25+00:00",
+  "domain": "operacion-semanal",
+  "due_date": "2026-12-21",
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "a3d8b13dc592",
+  "title": "Discutir con Julia y Cristian Arizmendi el plan de control de fugas con conductores",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "a43271f72465": {
   "action": "otro",
   "applied": false,

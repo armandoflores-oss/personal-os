@@ -40,6 +40,7 @@
 - **T-153** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438
 
 ## Operación semanal y márgenes
+- **T-173** Discutir con Julia y Cristian Arizmendi el plan de control de fugas con conductores · vence 2026-12-21
 - **T-160** Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 - **T-161** Seguimiento con el equipo: Notes: “Weekly Product & Ops Draiver Spain” Dec 15, 2026
 - **T-171** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
