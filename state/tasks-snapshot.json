@@ -1337,6 +1337,33 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "483e52ae3e48": {
+  "action": "revisar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-179",
+  "counterparty": "element",
+  "created": "2026-12-18T19:46:48+00:00",
+  "domain": "pipeline-estrategico",
+  "due_date": null,
+  "evidence": "Te agradezco la propuesta, sin embargo, requiero por proceso también la documentación de su razón social actualizada, me ayudas con ello, y el convenio modificatorio, este aunque no tengamos la propue",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T19:08:41Z a element: «RE: [EXT]Reunión Element <> Draiver»",
+    "ts": "2026-12-18T19:46:49+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a28a9ce8efaf386",
+  "status": "done",
+  "task_id": "483e52ae3e48",
+  "title": "Revisar a Element: [EXT]Reunión Element <> Draiver",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "4a32890ac91e": {
   "action": "enviar",
   "applied": false,
@@ -2054,11 +2081,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Te confirmo la carga de la plantilla con folio 4319 por el monto de $202,279.49 + IVA, quedo en espera de la carga de la factura, por fa ayúdame que sea hoy ya que hoy es el último día para la carga.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T19:08:41Z a element: «RE: [EXT]Reunión Element <> Draiver»",
+    "ts": "2026-12-18T19:46:49+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2656f13d12f151",
-  "status": "open",
+  "status": "done",
   "task_id": "6b1471aae41c",
   "title": "Seguimiento con Element: [EXT]Detalle traslado Noviembre 2026 - Element Armada",
   "vetoed": false,
@@ -3804,6 +3837,27 @@
   "status": "done",
   "task_id": "c378e90e5a38",
   "title": "Re: Facturas pendientes de pago",
+  "vetoed": false,
+  "waiting_on": null
+ },
+ "c5b411b326bb": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-178",
+  "counterparty": "finout",
+  "created": "2026-12-18T19:46:48+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "Please let me know if you need the invoice or if you have any questions I can help with.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a28aa939493ca84",
+  "status": "open",
+  "task_id": "c5b411b326bb",
+  "title": "Responder a Finout: Vouched - Invoice Overdue - VOUCHED-20775",
   "vetoed": false,
   "waiting_on": null
  },

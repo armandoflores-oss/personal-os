@@ -26,6 +26,7 @@
 ## Reuniones España
 - **T-141** Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP
 - **T-175** Seguimiento con Clicars: Notes: “Diaria Spain Launch” Dec 17, 2026
+- **T-178** Responder a Finout: Vouched - Invoice Overdue - VOUCHED-20775
 
 ## Grandes deals / RFPs
 - **T-140** Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico
@@ -34,7 +35,6 @@
 - **T-131** Seguimiento con Ford: DRDQ 22 November to 28 November 2026
 - **T-138** Seguimiento con Element: DRIVERDO – Diagnóstico de la operación
 - **T-143** Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún
-- **T-146** Seguimiento con Element: [EXT]Detalle traslado Noviembre 2026 - Element Armada
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
 - **T-153** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438
 
