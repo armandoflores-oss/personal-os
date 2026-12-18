@@ -7,8 +7,9 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**31 cards**
+**32 cards**
 
+- [[acceso-command-center-otp|Acceso a Command Center por OTP desde Salesforce Classic]]
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[anticipos-cuadrados-auditoria-fuel|Anticipos cuadrados y auditoría de fuel para la junta del 21-dic]]
 - [[autosur|Autosur]]

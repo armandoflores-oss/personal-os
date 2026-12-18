@@ -7,8 +7,13 @@ no_weave: true
 
 _Hub. Concentra la densidad de enlaces para que las cards sueltas se mantengan ligeras. Generado por `scripts/weave.py`._
 
+## Qué está pasando
+
+- [[suspension-angel-niquete-velocidad|Suspensión de Angel Niquete por velocidad]]
+
 ## Contexto
 
+- [[acceso-command-center-otp|Acceso a Command Center por OTP desde Salesforce Classic]]
 - [[avasa-traslados-cancun-merida|Los traslados Avasa Cancún–Mérida de noviembre 2026 los creó/lleva José Durán; a]]
 
 ## Reglas que aplican

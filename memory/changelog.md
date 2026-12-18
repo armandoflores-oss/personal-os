@@ -11,8 +11,9 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-18
 
-  - Tamaño: 47 proyectos · 60 reglas · 31 contexto · 11 gente · 1 fuentes
-  - Sin cards nuevas.
+  - Tamaño: 48 proyectos · 60 reglas · 32 contexto · 11 gente · 1 fuentes
+  - **context**: [[acceso-command-center-otp]]
+  - **projects**: [[suspension-angel-niquete-velocidad]]
 
 ## 2026-12-17
 
