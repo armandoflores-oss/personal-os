@@ -1,52 +1,40 @@
 Daily Huddle - Ops MX - 2026/12/16 09:16 CST - Notes by Gemini
 
-# Quick notes
-
-## Daily Huddle - Ops MX
-
 Dec 16, 2026
 
-Uriel Vargas (uriel.vargas@driverdo.com) Cristian Arizmendi (cristian.arizmendi@driverdo.com) Julia Diaz (julia.diaz@draiver.com) Armando Flores (armando.flores@draiver.com) Diego Diaz (diego.diaz@draiver.com) camila.flores@draiver.com Jose Duran (jose.duran@driverdo.com) Gerardo Acosta (gerardo.acosta@kavak.com)
+Invited Uriel Vargas <uriel.vargas@driverdo.com>, Cristian Arizmendi <cristian.arizmendi@driverdo.com>, Julia Diaz <julia.diaz@draiver.com>, Armando Flores <armando.flores@draiver.com>, Diego Diaz <diego.diaz@draiver.com>, <camila.flores@draiver.com>, Jose Duran <jose.duran@driverdo.com>, Gerardo Acosta <gerardo.acosta@kavak.com>
+
+# Quick notes
 
 Language preferences established and retail operations reviewed, with electric vehicle discussions concluding session outcomes
 
-## Retail Santa Fe marketplace exchange
-
   - Discussed the marketplace exchange regarding retail Santa Fe.
-
-## Tesla operations and drivers
-
   - Discussed Tesla operations and driver increases.
-
-## Commission and CLC
-
   - Reviewed commission details and CLC.
 
 ## Next steps
 
-No suggested next steps were found for this meeting.
+*No suggested next steps were found for this meeting.*
 
 # Full notes
 
 ### Summary
 
-Language preferences established and retail operations reviewed, with electric vehicle discussions concluding session outcomes
-
-Initial Language Setup
+**Initial Language Setup**
 Participants arranged seating and established English as the primary communication language for the session. This preliminary setup ensured clear understanding among all attendees.
 
-Retail Operations Review
+**Retail Operations Review**
 Operational elements regarding channel marketplaces and retail locations were thoroughly examined. Discussions included exchange processes and heat control mechanisms.
 
-Electric Vehicle Systems
+**Electric Vehicle Systems**
 Electric system topics focused specifically on Tesla models and conductor performance limits. Team members analyzed these metrics to understand current operational thresholds.
 
 ### Details
 
-Initial Meeting Setup and Language Preferences: Diego Diaz, Julia Diaz, Jose Duran, and Uriel Vargas opened the session by arranging seating and discussing language preferences, ultimately agreeing to conduct the communication in English.
+**Initial Meeting Setup and Language Preferences**: Diego Diaz, Julia Diaz, Jose Duran, and Uriel Vargas opened the session by arranging seating and discussing language preferences, ultimately agreeing to conduct the communication in English.
 
-Channel Marketplace and Retail Operations: Jose Duran and Julia Diaz reviewed operational elements regarding a channel marketplace involving Eric Lortober, retail Santa Fe locations, exchange processes, and heat control mechanisms.
+**Channel Marketplace and Retail Operations**: Jose Duran and Julia Diaz reviewed operational elements regarding a channel marketplace involving Eric Lortober, retail Santa Fe locations, exchange processes, and heat control mechanisms.
 
-Electric Vehicle and Conductor Discussions: Uriel Vargas, Julia Diaz, and Cristian Arizmendi addressed electric system topics, specifically focusing on Tesla and conductor performance limits.
+**Electric Vehicle and Conductor Discussions**: Uriel Vargas, Julia Diaz, and Cristian Arizmendi addressed electric system topics, specifically focusing on Tesla and conductor performance limits.
 
-Operational Reviews and Communications: Uriel Vargas, Cristian Arizmendi, Julia Diaz, and Jose Duran touched upon operations, driver information, and communication updates via WhatsApp, alongside commission and organizational references involving Stephanie, Roberto, and CLC.
+**Operational Reviews and Communications**: Uriel Vargas, Cristian Arizmendi, Julia Diaz, and Jose Duran touched upon operations, driver information, and communication updates via WhatsApp, alongside commission and organizational references involving Stephanie, Roberto, and CLC.

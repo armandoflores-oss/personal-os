@@ -1,0 +1,45 @@
+Daily Huddle - Ops MX - 2026/12/17 09:29 CST - Notes by Gemini
+
+# Quick notes
+
+## **Daily Huddle - Ops MX**
+
+Dec 17, 2026
+
+[Uriel Vargas](mailto:uriel.vargas@driverdo.com) [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <camila.flores@draiver.com> [Jose Duran](mailto:jose.duran@driverdo.com) [Gerardo Acosta](mailto:gerardo.acosta@kavak.com)
+
+Technical setup coordination and driver management with space constraint discussions and operational planning
+
+## **Logistics and operational schedules**
+
+  - Reviewed Home Depot logistics operations involving a 20-hour bike schedule.
+  - Operational planning for driver route coordination included regional Tijuana locations.
+
+## **Next steps**
+
+*No suggested next steps were found for this meeting.*
+
+# Full notes
+
+Dec 17, 2026
+
+### **Summary**
+
+Technical setup coordination and driver management with space constraint discussions and operational planning
+
+**Computer and Fashion Drive**
+Participants coordinated their connection and navigated initial setup steps while mentioning Fashion Drive. Computer related tasks formed the core of the opening exchange.
+
+**Driver Management and Space**
+Driver configurations were addressed along with a reference to Tijuana. A constraint regarding a lack of available space was pointed out during the discussion.
+
+**Home Depot and Bike**
+Operational details included a mention of Home Depot. A 20-hour duration associated with a bike was brought up near the end.
+
+### **Details**
+
+**Computer Setup and Fashion Drive References**: Uriel Vargas and Julia Diaz discuss computer-related tasks and mention Fashion Drive during the opening exchanges. The participants coordinate their connection, with Uriel Vargas and Diego Diaz navigating the initial setup steps.
+
+**Driver Management and Space Limitations**: Diego Diaz, Julia Diaz, and Jose Duran address driver configurations, including a reference to Tijuana by Jose Duran. During this exchange, Uriel Vargas points out a constraint regarding a lack of available space.
+
+**Home Depot Reference and Bike Timeframe**: Julia Diaz and Cristian Arizmendi converse regarding operational details that include a mention of Home Depot. Additionally, Jose Duran brings up a twenty-hour duration associated with a bike.

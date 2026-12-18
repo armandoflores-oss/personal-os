@@ -1,276 +1,32 @@
 Back office Spain - 2026/12/16 09:59 EST - Notes by Gemini
-
-# Quick notes
-
-## Back office Spain
+[Copia de las notas de Gemini; se omitió la transcripción cruda palabra por palabra.]
 
 Dec 16, 2026
 
-Daniel Escribano (daniel.escribano@draiver.com) Jaqueline Sanches (jaqueline.sanches@draiver.com) Armando Flores (armando.flores@driverdo.com) Dan Rizzo (dan.rizzo@draiver.com) pablo.fernandez@finout.es rocio.saez@finout.es Gilberto Beledeli (gilberto.beledeli@draiver.com) Michael Teixeira (michael.teixeira@draiver.com) ~~Rafael Pagliuso De Andrade~~ (rafael.andrade@driverdo.com) ~~Cristhian Herrera~~ (cristhian.herrera@draiver.com) ~~josemaria@finout.es~~
+Invited Daniel Escribano <daniel.escribano@draiver.com>, Jaqueline Sanches <jaqueline.sanches@draiver.com>, Armando Flores <armando.flores@driverdo.com>, Dan Rizzo <dan.rizzo@draiver.com>, <pablo.fernandez@finout.es>, <rocio.saez@finout.es>, Gilberto Beledeli <gilberto.beledeli@draiver.com>, Michael Teixeira <michael.teixeira@draiver.com>, Rafael Pagliuso De Andrade (declined) <rafael.andrade@driverdo.com>, Cristhian Herrera (declined) <cristhian.herrera@draiver.com>, (declined) <josemaria@finout.es>
 
-Hiring cost validation confirmed data sources and established bi-weekly meeting recurrence.
-
-## Hiring processes and loaded costs
+### Quick notes
 
   - Jaqueline noted that 3 hiring processes are currently underway.
   - Armando sought to confirm position loaded costs based on the last FD hiring for future extrapolation.
-
-## Meeting cadence and recurrence
-
   - Armando questioned the current meeting frequency and proposed a bi-weekly cadence.
 
-## Next steps
+### Next steps
 
-No suggested next steps were found for this meeting.
-
-# Full notes
+*No suggested next steps were found for this meeting.*
 
 ### Summary
 
 Hiring cost validation confirmed data sources and established bi-weekly meeting recurrence.
 
-Hiring Cost Validation
+**Hiring Cost Validation**
 Loaded costs for specific positions require data from the last FD hiring to allow extrapolation. Current hiring processes total 3 underway.
 
-Meeting Recurrence Frequency
+**Meeting Recurrence Frequency**
 Meeting recurrence needed evaluation regarding future necessity. Participants agreed to set the schedule to recur bi-weekly.
 
 ### Details
 
-Hiring Process and Loaded Cost Validation: Armando Flores raised a question regarding the confirmation of loaded costs for specific positions, noting that the data should be based on the last FD hiring to allow for extrapolation and validation. Jaqueline Sanches confirmed that there are three hiring processes currently underway (00:02:58). Jaqueline Sanches also stated that they had previously discussed the loaded cost matter with Pablo Fernandez-Quejo. Following this discussion, Armando Flores determined that Jaqueline Sanches was no longer needed in the meeting and excused them (00:05:11).
+**Hiring Process and Loaded Cost Validation**: Armando Flores raised a question regarding the confirmation of loaded costs for specific positions, noting that the data should be based on the last FD hiring to allow for extrapolation and validation. Jaqueline Sanches confirmed that there are three hiring processes currently underway. Jaqueline Sanches also stated that they had previously discussed the loaded cost matter with Pablo Fernandez-Quejo. Following this discussion, Armando Flores determined that Jaqueline Sanches was no longer needed in the meeting and excused them.
 
-Meeting Recurrence Frequency: Armando Flores questioned whether the meeting needed to continue occurring on a recurrent basis. In response, Jaqueline Sanches suggested that the group set the meeting to recur bi-weekly (00:05:11).
-
-# Transcript
-
-Dec 16, 2026
-
-## Back office Spain - Transcript
-
-### 00:00:01
-
-Pablo Fernandez-Quejo: Hi Yaki. How are you?
-
-Jaqueline Sanches: Good. And you getting ready for the
-
-Pablo Fernandez-Quejo: I'm good too.
-
-Jaqueline Sanches: holidays?
-
-Pablo Fernandez-Quejo: Yes, I'm ready. I see I see that you are ready too.
-
-Jaqueline Sanches: I am. I'm super ready.
-
-Pablo Fernandez-Quejo: Fine. Okay.
-
-Jaqueline Sanches: Is that No,
-
-Pablo Fernandez-Quejo: You are are you living in Brazil or United States?
-
-Jaqueline Sanches: I live in Texas. United States. in Texas.
-
-Pablo Fernandez-Quejo: I don't know how to explain. Okay. And there you have the night of the 24 and or you celebrate both days 24 and 25.
-
-Jaqueline Sanches: Yeah. 24 and 25.
-
-Pablo Fernandez-Quejo: Yeah.
-
-Jaqueline Sanches: What about you?
-
-Pablo Fernandez-Quejo: The same with us.
-
-Jaqueline Sanches: The same.
-
-Pablo Fernandez-Quejo: Yeah. Exactly. Yeah.
-
-Jaqueline Sanches: What about New Year's? For New Year's we have only the first
-
-Pablo Fernandez-Quejo: We used to go to dinner with the family or friends on
-
-Jaqueline Sanches: Oh.
-
-Pablo Fernandez-Quejo: 312 and then on first
-
-Jaqueline Sanches: Oh, okay.
-
-### 00:01:07
-
-Jaqueline Sanches: Oh,
-
-Pablo Fernandez-Quejo: two we have we have a lot of I don't know other things but the
-
-Jaqueline Sanches: yeah. Same here.
-
-Pablo Fernandez-Quejo: parties here in Spain we have also we have the because our Christmas don't end until the
-
-Jaqueline Sanches: Mhm.
-
-Pablo Fernandez-Quejo: 6th of January,
-
-Jaqueline Sanches: Oh, yeah. Because it's sens.
-
-Pablo Fernandez-Quejo: we have the the party of the three-way kings.
-
-Jaqueline Sanches: Yeah.
-
-Pablo Fernandez-Quejo: So yeah,
-
-Jaqueline Sanches: Wow.
-
-Pablo Fernandez-Quejo: our Christmas parties are so long.
-
-Jaqueline Sanches: That's Hi, Gilberto. the lastas.
-
-Gilberto Beledeli: Gracias. Bueno. The most wonderful time of the year.
-
-Jaqueline Sanches: Yes, it is. Um, I don't have anything on my end. Pablo, do you need something from me?
-
-Pablo Fernandez-Quejo: It's Okay. I have nothing for you.
-
-Jaqueline Sanches: No. Okay. So, I think I'll just get my time back since.
-
-Pablo Fernandez-Quejo: Okay.
-
-Jaqueline Sanches: Is that okay? Do you have anything for me?
-
-Gilberto Beledeli: Uh, this
-
-Jaqueline Sanches: No.
-
-Pablo Fernandez-Quejo: Michael. Mhm.
-
-Gilberto Beledeli: I see.
-
-### 00:02:58
-
-Gilberto Beledeli: Mhm. valid. See
-
-Pablo Fernandez-Quejo: What's your name?
-
-Armando Flores: Pablo check.
-
-Pablo Fernandez-Quejo: Yes.
-
-Armando Flores: Yes.
-
-Pablo Fernandez-Quejo: Okay. for seeing
-
-Armando Flores: Okay. So
-
-Pablo Fernandez-Quejo: their bank.
-
-Armando Flores: is S is is
-
-Pablo Fernandez-Quejo: That's enough.
-
-Gilberto Beledeli: Around. No.
-
-Armando Flores: M
-
-Jaqueline Sanches: Armando necessita.
-
-Pablo Fernandez-Quejo: There's a lot more.
-
-Armando Flores: man.
-
-Jaqueline Sanches: Um, do you need me here?
-
-Armando Flores: Um I don't think so because I don't think we have any hiring like in process right now there. Um yeah yeah yeah but I
-
-Jaqueline Sanches: We we have three hiring process,
-
-Pablo Fernandez-Quejo: Sorry. Sure.
-
-Jaqueline Sanches: right?
-
-Armando Flores: I think the only thing was to confirm was um what is the loaded cost on some positions based on the last FD hiring right um I think that
-
-Jaqueline Sanches: Yeah.
-
-Armando Flores: was that was a little bit I don't know if you confirmed like how much was loaded cost so so that we can just extrapolate for further um or validate that part I think that's the only part
-
-### 00:05:11
-
-Pablo Fernandez-Quejo: All right.
-
-Jaqueline Sanches: Yeah. Uh, I've been talking to Pablo via about it.
-
-Armando Flores: Okay. So, no, then then we don't need you here.
-
-Jaqueline Sanches: Yeah. Okay.
-
-Armando Flores: Um,
-
-Jaqueline Sanches: Um, so I'm going to get going
-
-Armando Flores: yeah, I'm I'm honestly not sure if this meeting needs to occur on a recurrent basis.
-
-Pablo Fernandez-Quejo: You know,
-
-Armando Flores: Um,
-
-Pablo Fernandez-Quejo: in
-
-Jaqueline Sanches: maybe bi-weekly, right?
-
-Armando Flores: yeah.
-
-Jaqueline Sanches: Okay.
-
-Armando Flores: See,
-
-Pablo Fernandez-Quejo: You say bye-bye.
-
-Jaqueline Sanches: Gracias.
-
-Armando Flores: gracias.
-
-Gilberto Beledeli: That was
-
-Pablo Fernandez-Quejo: Mhm. See
-
-Armando Flores: Mhm.
-
-Pablo Fernandez-Quejo: Fore
-
-Armando Flores: Okay.
-
-Gilberto Beledeli: Okay. Nothing.
-
-Armando Flores: See, see, see.
-
-Pablo Fernandez-Quejo: speech.
-
-Gilberto Beledeli: All right.
-
-Armando Flores: Okay. What's going on?
-
-Pablo Fernandez-Quejo: Perfect.
-
-Gilberto Beledeli: Armando. Armando. from the Mexico.
-
-Armando Flores: the Mexico.
-
-Gilberto Beledeli: See, driver
-
-Armando Flores: Okay. Okay. Okay. Okay. See, see, see. No, no. No.
-
-Gilberto Beledeli: Jello go. See
-
-Armando Flores: So
-
-Pablo Fernandez-Quejo: Madam. Mhm. See them.
-
-Armando Flores: mechan for Mexico. foreign.
-
-Pablo Fernandez-Quejo: Perfect. Perfecto. Perfecto. Perfecto.
-
-Gilberto Beledeli: Well,
-
-Pablo Fernandez-Quejo: is when the app
-
-Armando Flores: That's
-
-Gilberto Beledeli: in a moment.
-
-### Transcription ended after 00:09:50
+**Meeting Recurrence Frequency**: Armando Flores questioned whether the meeting needed to continue occurring on a recurrent basis. In response, Jaqueline Sanches suggested that the group set the meeting to recur bi-weekly.

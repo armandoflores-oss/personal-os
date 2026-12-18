@@ -1,0 +1,68 @@
+Weekly Kavak / Draiver Leaders - 2026/12/17 13:58 CST - Notes by Gemini
+[Copia de las notas de Gemini; se omitieron encuestas y secciones duplicadas.]
+
+dic 17, 2026
+
+Invitado Fede Ranero <fede.ranero@driverdo.com>, Julia Diaz <julia.diaz@draiver.com>, Armando Flores <armando.flores@driverdo.com>, <josue.luevano@kavak.com>, Gerardo Acosta <gerardo.acosta@kavak.com>, Diego Diaz <diego.diaz@draiver.com>, <aristides.calvani@kavak.com>, <jose.reyes.r@kavak.com>, Cristian Arizmendi <cristian.arizmendi@driverdo.com>
+
+### Resumen
+
+Crecimiento anual de Kavak con desafíos operativos regionales y estrategias de automatización
+
+**Volumen y métricas semanales**
+El volumen anual de Kavak muestra un incremento del 19 por ciento con proyección de superar 95,000 movimientos. La semana anterior cerró con 1,836 movimientos y una reducción notable en la tasa general de Dry Run.
+
+**Problemas operativos en Mérida**
+El cambio de gestión en Mérida provocó retrasos logísticos y un aumento severo en los casos de Dry Run. Se requiere establecer mayor disciplina operativa y asegurar el uso correcto de códigos QR.
+
+**Costos y automatización**
+Los costos por entrega se mantienen estables mientras se discuten ajustes en peajes y combustible. Se propuso automatizar los procesos de facturación mediante integración de producto y APIs para evitar conciliaciones manuales.
+
+### Decisiones
+
+## Acordada
+
+  - **Definición de políticas para disputas de facturación y automatización** Se acordó establecer conjuntamente políticas detalladas para resolver disputas operativas y avanzar hacia la automatización mediante integración de producto.
+
+### Próximos pasos
+
+## Arístides Calvani
+
+  - **Revisar las disputas de facturación** con Jose Luis Reyes Reyes a corto plazo para entenderlas y cerrar el monto adeudado.
+  - **Consultar el alcance de automatización en el producto** con Paloma y Sergio para determinar qué reglas y casos de disputa se pueden integrar en el sistema.
+  - **Revisar la provisión financiera de las placas** con su equipo de finanzas para definir cómo gestionar el cobro de las 36 pares de placas asignadas a Kavak.
+  - **Dar seguimiento a la firma del contrato** con Cristian Arizmendi y el equipo legal para concretar el documento.
+  - **Enviar un enlace de reunión** a Josue Vader Luevano Medina después de finalizar la llamada actual para conversar brevemente.
+
+## Armando Flores
+
+  - **Definir soluciones para los casos de disputa** junto con el equipo de Arístides Calvani revisando punto por punto qué se resuelve manualmente y qué se solicita como requerimiento a producto.
+  - **Revisar y calcular el cobro de las placas de traslado** junto con Fede Ranero y Julia Diaz en la junta con finanzas antes del cierre anual para determinar fechas de entrada, asignaciones y si se facturan este año o el siguiente.
+  - **Revisar oportunidades de ahorro y utilidad compartida** junto con Julia Diaz analizando costos por ruta en gasolina, casetas, vuelos y tarifas de conductores para identificar eficiencias.
+  - **Validar el impacto financiero y las prestaciones del adéndum** con su equipo de finanzas y Recursos Humanos verificando el costo real estimado y haciendo una revisión final entre Jackie y Rocío para evitar impactos negativos al equipo o a Draiver.
+
+## Sin asignar
+
+  - **Definir la renovación y condiciones del contrato** para los aproximadamente 20 conductores de L, estableciendo las exigencias operativas y de asistencia durante los fines de semana.
+  - **Establecer controles de costos en casetas y combustible** así como gestionar los reembolsos pendientes a conductores para reducir desviaciones en los viajes.
+  - **Incluir el tema de las placas y las reglas de disputas** definidas sobre los cobros por cancelación del conductor para hacer el proceso transparente y evitar futuros problemas.
+
+### Detalles
+
+**Volumen Anual y Crecimiento de Kavak**: Julia Diaz compartió que el volumen de Kavak comparado con el año previo muestra un incremento del 19 por ciento, registrando cerca de 90,000 movimientos de enero a noviembre, y proyectando cerrar diciembre con más de 95,000 movimientos anuales. Este crecimiento refleja una mayor estructura obtenida tras los cambios implementados en julio, así como la demanda general del mercado de Kavak.
+
+**Métricas Semanales y Productividad de Conductores**: Julia Diaz indicó que la semana anterior cerró con 1,836 movimientos, lo que representa un aumento del 8 por ciento respecto al periodo previo, alcanzando un cumplimiento del 67 por ciento impulsado por la reducción del Dry Run. En cuanto a la productividad, el promedio total se mantuvo en 3.5 automóviles por conductor, superando los cuatro movimientos por conductor fijo en la Ciudad de México, mientras que el pool y el esquema operaron por encima de tres y 3.9 movimientos respectivamente.
+
+**Incidencias de Dry Run por Región**: Julia Diaz explicó que la tasa general de Dry Run descendió a 1.3 por ciento, siendo la causa principal la ausencia de automóviles al momento de la recolección. Sin embargo, se detectaron afectaciones severas en el sureste con Mérida alcanzando un 23 por ciento de Dry Run, Monterrey con 8 por ciento y León con 7 por ciento.
+
+**Problemas Operativos y de Visibilidad en Mérida**: Julia Diaz y Arístides Calvani señalaron que el cambio de gestión en Mérida provocó discrepancias en la visibilidad y retrasos de cinco a seis días en la creación de servicios logísticos. Josue Vader Luevano Medina añadió que los traslados se realizaban sin códigos QR, elevando las métricas de Dry Run, un problema que fue revisado con Juan Álvarez para establecer disciplina operativa y asegurar que las unidades listas sean manejadas correctamente por el equipo de Duran. Armando Flores expresó preocupación debido a que el personal de los centros de operaciones desconoce la vinculación de Draiver y solicita números de placa de forma innecesaria.
+
+**Análisis de Costos por Entrega y Rutas**: Julia Diaz detalló que el costo por entrega se mantiene en aproximadamente 390 pesos en las semanas cerradas y en 357 pesos para la primera semana de diciembre, mientras que los viajes locales se estabilizaron en 239 pesos. Armando Flores destacó que se han reducido drásticamente los pagos a conductores en las rutas principales, quedando pendientes ajustes adicionales en el control de peajes, combustible y reembolsos.
+
+**Proceso de Facturación y Disputas de Octubre**: Julia Diaz y José Luis Reyes Reyes explicaron que el proceso mensual de facturación y revisión de disputas genera demoras significativas debido a la validación manual de cada viaje. Durante la revisión de octubre, se disputaron más de 84,000 pesos en trayectos debido a discrepancias sobre la presencia del conductor, cancelaciones tardías y gastos no autorizados, de los cuales 40,000 pesos corresponden a cobros justificados por pruebas de entrega o aprobaciones parciales.
+
+**Propuestas de Automatización y Políticas de Cancelación**: Arístides Calvani propuso automatizar los procesos mediante integración de producto y APIs con el apoyo de Paloma y Sergio para evitar conciliaciones manuales. Armando Flores y Arístides Calvani acordaron documentar políticas claras sobre cobros por cancelaciones y cambios de unidades, mientras que José Luis Reyes Reyes y Arístides Calvani revisarán los montos totales de las disputas pendientes.
+
+**Gestión de Placas y Rentabilidad de la Cuenta**: Armando Flores informó que existen 36 pares de placas destinadas exclusivamente a Kavak en Mérida, Monterrey y Lerma, con un costo mensual aproximado de 4,000 pesos por cada par. Armando Flores y Fede Ranero discutieron las presiones de rentabilidad sobre la cuenta de Kavak y la necesidad de equilibrar los costos operativos sin afectar el nivel de servicio ni la aceptación de los conductores.
+
+**Estatus de Contratos y Acuerdos Pendientes**: Fede Ranero confirmó la firma del MS tras corregir un error en el monto. Armando Flores indicó que los puntos pendientes entre finanzas y recursos humanos requieren validar el impacto real de los costos y realizar un control de calidad con Rocío y Jackie antes de los cierres correspondientes.

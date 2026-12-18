@@ -1,59 +1,52 @@
 Diaria Spain Launch - 2026/12/15 08:30 CST - Notes by Gemini
-[NOTA DE LA RUTINA: este archivo trae las notas de Gemini (decisiones, próximos pasos y detalles). La transcripción palabra por palabra NO está incluida; vive en el Doc de Drive con este mismo id.]
+[Copia de las notas de Gemini (notas rápidas, resumen y próximos pasos); se omitieron la sección Detalles y la transcripción cruda.]
 
 dic 15, 2026
-Invitado: Daniel Escribano, Armando Flores, Artur Morais
 
-Notas rápidas
+Invitado Daniel Escribano <daniel.escribano@draiver.com>, Armando Flores <armando.flores@driverdo.com>, Artur Morais <artur.morais@draiver.com>
+
 Integración con CRM y gestión vacacional y control de vehículos eléctricos y notificaciones
 
-Planificación operativa y festivos de fin de año
-- Alejandro confirmó que las fechas límite durante los festivos pueden posponerse una semana si es necesario.
-- Artur gestiona 6 días de vacaciones obligatorias del contrato de Brasil en diciembre.
-- Los contratos de Brasil exigen 30 días de vacaciones con una prima vacacional específica.
+## Planificación operativa y festivos de fin de año
 
-Integración operativa y visibilidad de Clicars
-- La integración del CRM presenta desafíos de visibilidad con los volúmenes de transporte externos.
-- Artur cierra manualmente los movimientos pendientes en el portal de transporte para mantener la trazabilidad.
+  - Alejandro confirmó que las fechas límite durante los festivos pueden posponerse una semana si es necesario.
+  - Artur gestiona 6 días de vacaciones obligatorias del contrato de Brasil en diciembre.
+  - Los contratos de Brasil exigen 30 días de vacaciones con una prima vacacional específica.
 
-Gestión de notificaciones de pago y financieras
-- Finout y Sourcing Hub envían notificaciones automatizadas sobre pagos de clientes y proveedores.
-- Societe Generale opera legalmente como ALD en México bajo la denominación comercial de Avens.
+## Integración operativa y visibilidad de Clicars
 
-Disponibilidad y agenda del equipo
-- Daniel asiste a una prueba médica y a un evento escolar navideño en Madrid.
-- Las reuniones diarias se reducen a 30 minutos debido a la menor urgencia operativa.
+  - La integración del CRM presenta desafíos de visibilidad con los volúmenes de transporte externos.
+  - Artur cierra manualmente los movimientos pendientes en el portal de transporte para mantener la trazabilidad.
 
-Resumen
-Integración CRM y vacaciones
+## Gestión de notificaciones de pago y financieras
+
+  - Finout y Sourcing Hub envían notificaciones automatizadas sobre pagos de clientes y proveedores.
+  - Societe Generale opera legalmente como ALD en México bajo la denominación comercial de Avens.
+
+## Disponibilidad y agenda del equipo
+
+  - Daniel asiste a una prueba médica y a un evento escolar navideño en Madrid.
+  - Las reuniones diarias se reducen a 30 minutos debido a la menor urgencia operativa.
+
+### Resumen
+
+**Integración CRM y vacaciones**
 La integración con el CRM de Clicars sigue en fase teórica por falta de visibilidad de datos. Acordaron que Artur Morais tome 3 días de vacaciones a finales de diciembre tras revisar regulaciones.
 
-Vehículos eléctricos y facturación
+**Vehículos eléctricos y facturación**
 Propusieron priorizar la gestión de vehículos eléctricos mediante alertas automáticas y datos de combustible. Revisarán las plataformas para completar datos de facturación faltantes.
 
-Automatización y agenda
+**Automatización y agenda**
 Evaluaron implementar correos automatizados para conductores en fases de reserva y cancelación. Acordaron reducir la duración de futuras reuniones a 30 minutos.
 
-Próximos pasos
-- [Artur Morais] Enviar las fechas de vacaciones: por escrito a Daniel Escribano detallando los 3 días seleccionados a finales de diciembre para dejarlo registrado.
-- [Artur Morais] Completar los contactos de facturación: en Salesforce identificando el campo correspondiente y rellenando la persona responsable de cada cuenta a partir del archivo de facturación.
-- [Artur Morais] Desarrollar la detección de coches eléctricos: con el equipo de producto a medio y largo plazo aprovechando los datos de combustible del decode para alertar automáticamente en la plataforma.
-- [Artur Morais] Presentar la planificación de Clicars: en la llamada de producto ofreciendo una visión general de lo acordado y coordinando con Kevin y los desarrolladores disponibles.
-- [Artur Morais] Revisitar las notificaciones por correo de reserva: en el backlog de producto para habilitar el envío automático cuando se reserva un transporte en clientes como SIPSA.
-- [Artur Morais] Explorar la automatización de correos a conductores: con el equipo de Tiago para enviar notificaciones con el itinerario al reservar, recordatorios previos al viaje y avisos de cancelación.
-- [Daniel Escribano] Solicitar inclusión en copias de pagos: a Pablo para recibir las notificaciones automáticas cuando los clientes realicen sus pagos y evitar recordatorios innecesarios.
-- [Daniel Escribano] Notificar los horarios de indisponibilidad: a Artur Morais durante la tarde de mañana y la mañana del jueves o viernes para que cubra el soporte operativo.
-- [Unassigned] Acortar la duración de la reunión diaria: a 30 minutos dado que los temas urgentes actuales requieren menos tiempo de revisión.
+### Próximos pasos
 
-Detalles
-Reunión con el equipo de Clicars y análisis de integración con CRM: Artur Morais se reunió con Nico y el equipo de Clicars para examinar la dificultad de definir el volumen no contratado mediante proveedores externos con el fin de obtener los KPI correspondientes. La integración con el CRM de Clicars permanece en un plano teórico debido a la falta de visibilidad sobre la extracción de información y la estructura de los datos. Alejandro señaló que no existe una gran prisa por cumplir plazos estrictos durante los días festivos, por lo que se contempla postergar fechas una semana si fuera necesario.
-
-Gestión de vacaciones y operativa durante el periodo festivo: Artur Morais informó que solicitó seis días de vacaciones pendientes por su contrato en Brasil a partir del próximo lunes, aunque mantendrá disponibilidad mediante su ordenador personal para gestionar la operativa de viajes de Clicars. Daniel Escribano y Armando Flores contrastaron las regulaciones laborales y de compensación vacacional entre España, México y Brasil, donde en Brasil se retribuye un tercio adicional como prima vacacional y se permite la venta de hasta diez de los treinta días de derecho. Tras evaluar las opciones, Daniel Escribano sugirió que Artur Morais tome tres días específicos de vacaciones del 28 al 30 de diciembre y acumule el resto, con el visto bueno de Armando Flores.
-
-Centralización de datos de facturación y seguimiento en SalesForce: Armando Flores mencionó la recepción de correos automatizados de pago de Finout y notificaciones de activación de cuenta de proveedor procedentes de Jagger, Societé Generale y ALD. Daniel Escribano indicó que actualizó las hojas de cálculo compartidas con Pablo y otorgó acceso a la herramienta diseñada para centralizar la información comercial y de facturación. Artur Morais señaló que varias facturas carecen de persona de contacto debido a omisiones iniciales en SalesForce, por lo que revisará la plataforma para completar los datos faltantes, mientras se avanza en la gestión con Autocaravanas Norte, Sirsa y el cierre manual de movimientos en Transportar.
-
-Automatización y control de vehículos eléctricos: Daniel Escribano propuso priorizar la gestión de los vehículos eléctricos. Artur Morais sugirió utilizar un artefacto de tráfico creado por Cloud para identificar dichos vehículos o bien revisarlos semanalmente al procesar los pagos a conductores. Daniel Escribano destacó la importancia de desarrollar una solución a medio y largo plazo que aproveche los datos de combustible obtenidos del proveedor en el proceso de decodificación para emitir alertas automáticas y registrar si un automóvil es de combustión o eléctrico en la plataforma. Adicionalmente, Artur Morais indicó que se requiere un flujo específico para incorporar bonos por parada aplicables a estos vehículos.
-
-Planificación de producto y notificaciones automatizadas por correo electrónico: Artur Morais adelantó que en la próxima reunión de producto con Kevin y el equipo se tratarán el agente de Clicars, la disponibilidad de desarrolladores y la integración con Factory, además de corregir incidencias menores como la falta de replicación del IBAN en SalesForce cuando un conductor lo actualiza en la aplicación. Daniel Escribano y Artur Morais revisaron el estado de las notificaciones por correo electrónico para clientes en tres momentos específicos, observando que no se emiten avisos al formalizar la reserva. Daniel Escribano propuso replicar un sistema similar para los conductores mediante correos automatizados en las fases de reserva, cancelación o antes de iniciar el viaje, evaluando si el equipo de IA o Tiago puede ejecutar esta implementación.
-
-Ajustes de agenda y conclusión de la sesión: Armando Flores indicó que debía abandonar la llamada para atender un compromiso en Cabac. Daniel Escribano anunció que al día siguiente finalizará la jornada laboral más temprano para acompañar a su hijo Oliver a una prueba médica en Madrid y asistir a un evento escolar, delegando el soporte temporal en Artur Morais. Tras acordar reducir la duración de futuras llamadas a treinta minutos ante la menor densidad de urgencias diarias, los participantes concluyeron la reunión.
+  - [Artur Morais] Enviar las fechas de vacaciones: por escrito a Daniel Escribano detallando los 3 días seleccionados a finales de diciembre para dejarlo registrado.
+  - [Artur Morais] Completar los contactos de facturación: en Salesforce identificando el campo correspondiente y rellenando la persona responsable de cada cuenta a partir del archivo de facturación.
+  - [Artur Morais] Desarrollar la detección de coches eléctricos: con el equipo de producto a medio y largo plazo aprovechando los datos de combustible del decode para alertar automáticamente en la plataforma.
+  - [Artur Morais] Presentar la planificación de Clicars: en la llamada de producto ofreciendo una visión general de lo acordado y coordinando con Kevin y los desarrolladores disponibles.
+  - [Artur Morais] Revisitar las notificaciones por correo de reserva: en el backlog de producto para habilitar el envío automático cuando se reserva un transporte en clientes como SIPSA.
+  - [Artur Morais] Explorar la automatización de correos a conductores: con el equipo de Tiago para enviar notificaciones con el itinerario al reservar, recordatorios previos al viaje y avisos de cancelación.
+  - [Daniel Escribano] Solicitar inclusión en copias de pagos: a Pablo para recibir las notificaciones automáticas cuando los clientes realicen sus pagos y evitar recordatorios innecesarios.
+  - [Daniel Escribano] Notificar los horarios de indisponibilidad: a Artur Morais durante la tarde de mañana y la mañana del jueves o viernes para que cubra el soporte operativo.
+  - [Unassigned] Acortar la duración de la reunión diaria: a 30 minutos dado que los temas urgentes actuales requieren menos tiempo de revisión.

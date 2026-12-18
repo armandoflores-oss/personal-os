@@ -1,0 +1,47 @@
+Zapata end-to-end: trip intake to invoice (fixed-price accounts) - 2026/12/17 11:00 CST - Notes by Gemini
+[Copia de las notas de Gemini; se omitió la transcripción cruda palabra por palabra.]
+
+Dec 17, 2026
+
+Invited Paloma Calderon <paloma.calderon@draiver.com>, Dan Rizzo <dan.rizzo@driverdo.com>, Kevin Burke <kevin.burke@driverdo.com>, Cristian Arizmendi <cristian.arizmendi@driverdo.com>, Julia Diaz <julia.diaz@draiver.com>, Marcelo Trevino <marcelo.trevino@driverdo.com>, Armando Flores <armando.flores@driverdo.com>, Cristhian Herrera <cristhian.herrera@draiver.com>, Bruno Moraes <bruno.moraes@draiver.com>, Gilberto Beledeli <gilberto.beledeli@draiver.com>, Paulo Ferrato (declined) <paulo.ferrato@driverdo.com>
+
+### Summary
+
+Invoicing discrepancies resolved via fixed pricing migration and workflow reviews.
+
+**Invoicing Value Discrepancies Resolution**
+Completed trips show incorrect values until scripts run. Fixed pricing setup ensures accurate pricing from creation.
+
+**Mexico Accounts Conversion Process**
+Mexico accounts require verification of pricing agreements. Zapata serves as the primary case study for live capabilities.
+
+**Salesforce Logistics and Driver Payments**
+Participants examine Salesforce logistics and charge payments. The team reviews pricing templates and driver rates before concluding.
+
+### Decisions
+
+## Aligned
+
+  - **Application of Fixed Pricing Fix** The team agreed to apply the fixed pricing configuration fix established for Zapata to other accounts like Tesla and Ford.
+
+### Next steps
+
+## Kevin Burke
+
+  - **Follow up with Marcelo Trevino and the team on Mexico accounts** to verify their pricing agreements and ensure their fixed pricing configurations are properly set up in Middleware.
+  - **Assist the team member referenced by Paloma Calderon** with the separate issue or message mentioned during the call.
+
+## Unassigned
+
+  - **Configure fixed pricing setups properly for unmigrated accounts** in Middleware so accurate prices populate from the moment trips or activities are created and quoted, accounting for any adjustments outside the legacy Python scripts.
+  - **Review other current accounts such as Tesla and Ford** after resolving the Zapata case to identify which ones share the same pricing issues and apply the same configuration fix.
+
+### Details
+
+**Invoicing Value Discrepancies and Middleaware Fixed Pricing Configuration**: Kevin Burke highlights that completed trips show incorrect values in Superset and Salesforce until invoicing and old Python scripts run to correct them. To resolve this, Kevin Burke notes that many accounts have migrated to a fixed pricing setup in Middleaware, which ensures accurate pricing from the moment trips or activities are created and quoted. Kevin Burke explains that most configurations are fixed per account, making them straightforward to set up using dry runs, and identifies this as a priority for Paloma Calderon, Bruno, and themselves.
+
+**Conversion of Mexico Accounts and Zapata Process Review**: While most United States companies have been converted with Matt, Kevin Burke states that several Mexico accounts still require collaboration with Marcelo Trevino and the team to verify correct pricing agreements and scenarios. Paloma Calderon proposes that Cristian Arizmendi walk through the process using Zapata as the primary case study to demonstrate existing live capabilities for fixed pricing accounts and close any remaining gaps for accounts like Tesla. Armando Flores adds that resolving Zapata will establish a reusable plan for other accounts like Tesla and Ford, enabling the team to apply identical fixes independently without requiring individual meetings for every account.
+
+**Daily File Intake and End-of-Month Reconciliation Workflow**: Armando Flores reviews monthly customer change requests and tasks Cristian Arizmendi with demonstrating the end-to-end workflow, including daily file intake, trip assignment, system information entry, and end-of-month reconciliation. Cristian Arizmendi shares their screen and demonstrates how the team uses a WhatsApp group with Zapata for daily move communications and problem resolution, displaying incoming files that contain motor, beam, and vehicle destination details. As the team transitions language with the aid of translation tools for Kevin Burke, Cristian Arizmendi, Paloma Calderon, Armando Flores, and Julia Diaz review system parameters, driver groups, rates, and legacy unit cost reporting within Salesforce. Kevin Burke departs to assist Cristian Arizmendi directly while the remaining participants continue technical reviews.
+
+**Salesforce Logistics and Driver Payment Configurations**: Marcelo Trevino, Gilberto Beledeli, and Paloma Calderon examine Salesforce logistics, charge payments, and driver payment items under logistics force logistics. The participants analyze payment factors, fixed pricing percent labor, command center payment items, and drop-off trip structures. Paloma Calderon and Marcelo Trevino review Salesforce pricing templates, fixed pricing plans, expense markups, reimbursable expenses, child accounts, and driver rates for lanes, while reviewing contractor scripts and logistics lookups before concluding the meeting.

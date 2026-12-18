@@ -1,104 +1,84 @@
 Weekly Product & Ops Draiver Spain - 2026/12/15 16:57 CET - Notes by Gemini
-[NOTA DE LA RUTINA: este archivo trae las notas de Gemini (decisiones, próximos pasos y detalles). La transcripción palabra por palabra NO está incluida; vive en el Doc de Drive con este mismo id.]
+[Copia de las notas de Gemini (notas rápidas, decisiones y próximos pasos); se omitieron la sección Detalles y la transcripción cruda.]
 
 dic 15, 2026
-Invitado: Artur Morais, Gerardo Cabanas, Paloma Calderon, Kevin Burke, Daniel Escribano, Fede Ranero, Armando Flores, Nicolas Ariza, Rafael Pagliuso De Andrade
 
-Notas rápidas
+Invitado Artur Morais <artur.morais@draiver.com>, Gerardo Cabanas <gerardo.cabanas@draiver.com>, Paloma Calderon <paloma.calderon@draiver.com>, Kevin Burke <kevin@draiver.com>, Daniel Escribano <daniel.escribano@draiver.com>, Fede Ranero <fede.ranero@draiver.com>, Armando Flores <armando.flores@draiver.com>, Nicolas Ariza <nicolas.ariza@kavak.com>, Rafael Pagliuso De Andrade <rafael.andrade@draiver.com>, Nicolas Ariza <nicolas.ariza@draiver.com>
+
 Revisión contractual con Click Cars y negociación de pólizas de seguro con condiciones específicas
 
-Negociación de la póliza de seguros con Lagunaro
-- Daniel Escribano rechaza la cobertura actual de 20.000 € y 800 € de franquicia.
-- La póliza previa en Drimi contemplaba una cobertura de 80.000 € ampliada a 150.000 € por vehículo.
-- Gerardo Cabañas remitirá las condiciones correctas a Pedro manteniendo al equipo informado.
+## Negociación de la póliza de seguros con Lagunaro
 
-Negociación contractual y aislamiento de datos de Click Cars
-- Rafael Pagliuso De Andrade enviará el documento definitivo del proyecto antes de finalizar el día.
-- Rafael redactará 3 opciones de cláusulas contractuales para el aislamiento y protección de datos.
-- Click Cars solicitó un muro chino estricto para impedir entrenamientos con datos de competidores.
-- El despliegue operativo arrancará el 11 de enero tras validar las capas 1 y 2.
+  - Daniel Escribano rechaza la cobertura actual de 20.000 € y 800 € de franquicia.
+  - La póliza previa en Drimi contemplaba una cobertura de 80.000 € ampliada a 150.000 € por vehículo.
+  - Gerardo Cabañas remitirá las condiciones correctas a Pedro manteniendo al equipo informado.
 
-Optimización e integración técnica de operaciones
-- Artur Morais coordinará la integración y el almacenamiento del 25 % de los movimientos driveaway.
-- El equipo comparará diariamente los planes manuales del cliente con los resultados del optimizador.
-- Click Cars comenzó a utilizar el optimizador hace 1 semana para la creación de viajes.
+## Negociación contractual y aislamiento de datos de Click Cars
 
-Operativa de vacaciones y continuidad de negocio a fin de año
-- Artur Morais tomará 3 días de vacaciones pendientes desde el 28 por requerimiento de Brasil.
-- Daniel Escribano permanecerá operativo para garantizar la continuidad durante las fiestas navideñas.
-- El equipo proporcionará respaldo operativo y cobertura adicional ante cualquier imprevisto.
+  - Rafael Pagliuso De Andrade enviará el documento definitivo del proyecto antes de finalizar el día.
+  - Rafael redactará 3 opciones de cláusulas contractuales para el aislamiento y protección de datos.
+  - Click Cars solicitó un muro chino estricto para impedir entrenamientos con datos de competidores.
+  - El despliegue operativo arrancará el 11 de enero tras validar las capas 1 y 2.
 
-Rendimiento de volumen y estacionalidad del mercado
-- El volumen de operaciones se mantiene plano respecto a noviembre pese a la estacionalidad navideña.
-- Daniel Escribano indicó que los márgenes aumentan gracias a la realización de transportes más largos.
-- El segmento de vehículos de ocasión se desacelera significativamente en esta temporada.
+## Optimización e integración técnica de operaciones
 
-Gestión y negociaciones de volumen con Hartman
-- Hartman experimentó descontrol operativo tras despedir al empleado responsable de los bloqueos anteriores.
-- Daniel Escribano confirmó que Salvador se niega rotundamente a trabajar con la empresa.
-- Los transportes complejos en zonas remotas de Zaragoza fueron completados exitosamente.
-- Nicolas Ariza Bagoud sospecha que el volumen pendiente se está desviando hacia competidores.
+  - Artur Morais coordinará la integración y el almacenamiento del 25 % de los movimientos driveaway.
+  - El equipo comparará diariamente los planes manuales del cliente con los resultados del optimizador.
+  - Click Cars comenzó a utilizar el optimizador hace 1 semana para la creación de viajes.
 
-Seguimiento comercial con Mariano y eventos del sector
-- Las entradas de fútbol del 3 de enero servirán como palanca para presionar comercialmente a Mariano.
-- El evento Faconauto se celebrará el 3 y 4 de febrero con participación confirmada del equipo.
+## Operativa de vacaciones y continuidad de negocio a fin de año
 
-Cálculo de velocidad y métricas en Draiver
-- Paloma Calderon propuso crear un calculador en vivo basado en históricos para Draiver.
-- Armando Flores sugirió automatizar el cálculo de velocidad mediante el sistema informático.
+  - Artur Morais tomará 3 días de vacaciones pendientes desde el 28 por requerimiento de Brasil.
+  - Daniel Escribano permanecerá operativo para garantizar la continuidad durante las fiestas navideñas.
+  - El equipo proporcionará respaldo operativo y cobertura adicional ante cualquier imprevisto.
 
-Resumen
-Condiciones de póliza
-Solicitud de cobertura con 800 de franquicia y 20000 de valor inferior a lo pactado. El equipo recordó antecedentes de cobertura superior por vehículo.
+## Rendimiento de volumen y estacionalidad del mercado
 
-Despliegue Click Cars
-Establecimiento del 11 de enero como fecha de inicio para el despliegue. Condicionamiento de la capa 3 a la correcta implementación previa de fases anteriores.
+  - El volumen de operaciones se mantiene plano respecto a noviembre pese a la estacionalidad navideña.
+  - Daniel Escribano indicó que los márgenes aumentan gracias a la realización de transportes más largos.
+  - El segmento de vehículos de ocasión se desacelera significativamente en esta temporada.
 
-Protección de datos
-Evaluación técnica de murallas chinas para restringir el uso de datos específicos. Redacción de cláusulas contractuales específicas para proteger la información.
+## Gestión y negociaciones de volumen con Hartman
 
-Decisiones
-Requiere más debate
-- Alternativas para cláusula de confidencialidad contractual: Se discutió la redacción de opciones contractuales sobre el uso de datos y segregación técnica para evaluar cuál se presentará.
-Acordada
-- Requisitos de cobertura para póliza de seguro: Se acordó exigir las condiciones de cobertura originales de Drimi en la póliza de Lagunaro en lugar de la propuesta actual.
-- Implementación de calculador de velocidad media: Se acordó desarrollar un calculador en el sistema para determinar la velocidad media histórica de los movimientos.
+  - Hartman experimentó descontrol operativo tras despedir al empleado responsable de los bloqueos anteriores.
+  - Daniel Escribano confirmó que Salvador se niega rotundamente a trabajar con la empresa.
+  - Los transportes complejos en zonas remotas de Zaragoza fueron completados exitosamente.
+  - Nicolas Ariza Bagoud sospecha que el volumen pendiente se está desviando hacia competidores.
 
-Próximos pasos
-- [Daniel Escribano] Preparar la respuesta y los datos adicionales del seguro de Lagunaro: incluyendo la póliza anterior de Drimi con cobertura de 80,000 € ampliada a 150,000 € para enviárselos a Gerardo Cabañas.
-- [Daniel Escribano] Informar al equipo sobre el avance del volumen de operaciones: durante el resto del mes de diciembre considerando la estacionalidad del sector.
-- [Daniel Escribano] Reunirse con Lucía de Hartman para exigir el cumplimiento del volumen prometido: el jueves por la mañana tras haber cumplido con los transportes difíciles asignados previamente.
-- [Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves por la mañana con Hartman.
-- [Gerardo Cabañas] Enviar la respuesta sobre las condiciones del seguro de Lagunaro a Pedro: de Amura Broker una vez recibida la documentación de Daniel Escribano, manteniendo copiados al resto del equipo.
-- [Gerardo Cabañas] Llamar a Mariano para hacer seguimiento sobre las entradas y el volumen: antes de que Nicolás Ariza Bagoud le envíe las entradas del 3 de enero, consultando qué se necesita para desbloquear el envío de viajes de calidad.
-- [Gerardo Cabañas] Consultar opciones de entradas y paquetes de patrocinio para Faconauto: para el evento del 3 y 4 de febrero y comentar mañana al equipo cómo sale la gestión para asistir junto con Armando Flores y Nicolás Ariza Bagoud.
-- [Rafael Pagliuso De Andrade] Enviar el documento final de Click Cars: a Nicolas Ariza Bagoud antes del final del día.
-- [Rafael Pagliuso De Andrade] Redactar 3 opciones de cláusulas contractuales sobre el aislamiento de datos: para el contrato de Click Cars, cubriendo desde la segregación estricta mediante un muro chino hasta posiciones intermedias para que Armando Flores cuente con alternativas durante la negociación.
-- [Artur Morais] Abordar el almacenamiento y gestión del 25 % restante de movimientos en la reunión de seguimiento: con el equipo de Click Cars mañana, consultando posteriormente con el equipo interno si surge alguna duda técnica sobre la integración con eFactory.
-- [Artur Morais] Alinear con el cliente el guardado de los CSV de su plan y del plan del optimizador: para compararlos de forma diaria o semanal, recopilar comentarios e identificar mejoras o ajustes necesarios en el sistema.
-- [Unassigned] Realizar una sesión técnica con el equipo de IT de Click Cars: para comprender los requisitos de conexión e integración con eFactory y definir un calendario de despliegue.
-- [Kevin Burke] Compilar una lista detallada de puntos del documento de la fase 1: para revisarlos primero internamente y definir cuáles escalar al cliente.
-- [Nicolas Ariza Bagoud] Enviar a Mariano las entradas de fútbol para el 3 de enero: el viernes o el lunes una vez que salgan disponibles, aprovechando la ocasión para presionarlo sobre la entrega de volumen de calidad.
+## Seguimiento comercial con Mariano y eventos del sector
 
-Detalles
-Condiciones de la póliza de seguro con Lagunaro: Amura Broker solicitó nuevamente la póliza de Axa y propuso una cobertura con ochocientos de franquicia y veinte mil de valor, valores inferiores a los pactados previamente. Daniel Escribano y Gerardo Cabañas recordaron que en Drimi la cobertura inicial fue de ochenta mil euros y posteriormente se amplió a ciento cincuenta mil euros por vehículo. Nicolas Ariza Bagoud indicó que la póliza de Drive Me ya se encontraba en el historial de correos enviados. Gerardo Cabañas se comprometió a redactar la respuesta para Pedro con las condiciones correctas y a mantener al resto del equipo en copia.
+  - Las entradas de fútbol del 3 de enero servirán como palanca para presionar comercialmente a Mariano.
+  - El evento Faconauto se celebrará el 3 y 4 de febrero con participación confirmada del equipo.
 
-Estado del contrato y cronograma de despliegue con Click Cars: Rafael Pagliuso De Andrade confirmó que entregará al final del día el documento final con la resolución sobre los honorarios. Nicolas Ariza Bagoud informó que, tras la conversación con Alejandro, Jesús y Pablo, se estableció el once de enero como fecha de inicio, condicionando el despliegue de la capa tres (agente) a la correcta implementación previa de la capa uno (sistema de registro) y la capa dos (optimizador). Jesús y Pablo especificaron que únicamente estarán ausentes durante la semana del veintiocho, garantizando disponibilidad el resto del tiempo.
+## Cálculo de velocidad y métricas en Draiver
 
-Confidencialidad y murallas chinas para la protección de datos con Click Cars: Alejandro manifestó su inquietud ante una posible fuga de información o el uso de datos de Click Cars para entrenar modelos que beneficien a competidores como Flexicar. Rafael Pagliuso De Andrade, Kevin Burke y Paloma Calderon evaluaron la viabilidad técnica de establecer una muralla china para restringir que los agentes empleen datos específicos de un cliente en otros entornos, permitiendo únicamente el uso de retroalimentación general anonimizada. Rafael Pagliuso De Andrade se encargará de redactar cláusulas específicas para el contrato. Nicolas Ariza Bagoud recomendó limitar la propuesta inicial a la confidencialidad y segregación mediante murallas chinas sin abordar explícitamente el entrenamiento para agilizar el acuerdo, mientras Fede Ranero señaló que el temor principal del cliente recae en el uso de los datos frente a competidores.
+  - Paloma Calderon propuso crear un calculador en vivo basado en históricos para Draiver.
+  - Armando Flores sugirió automatizar el cálculo de velocidad mediante el sistema informático.
 
-Integración técnica y gestión operativa de traslados con Click Cars: Nicolas Ariza Bagoud y Artur Morais acordaron realizar una sesión con el equipo de TI de Click Cars para revisar la integración con E-factory y el veinticinco por ciento de traslados que se actualizan manualmente. Paloma Calderon y Kevin Burke analizaron la alternativa de procesar dichos movimientos como cargas diarias para mantener la visibilidad en el planificador. Nicolas Ariza Bagoud señaló que Click Cars rechaza firmar un acuerdo de exclusividad en esta etapa debido a la necesidad de evaluar las capacidades operativas reales frente a sus proveedores actuales. Artur Morais detalló que el volumen comprometido incluye dieciocho movimientos diarios y que, tras una prueba superada a pesar de un daño menor en un vehículo, el incremento de volumen se dará de forma progresiva.
+### Decisiones
 
-Evaluación y rendimiento del optimizador: Artur Morais, Kevin Burke y Paloma Calderon revisaron las reuniones de seguimiento con Bruno y Pablo para comparar la planificación manual frente al optimizador y detectar deficiencias. Armando Flores indicó que Click Cars operaba tradicionalmente mediante hojas de cálculo y planificación intuitiva sin contar previamente con un optimizador. Nicolas Ariza Bagoud expuso un caso donde el optimizador detectó acertadamente un retraso en un patio que requirió un camión adicional, evidenciando mejoras operativas frente al método manual. Kevin Burke y Armando Flores sugirieron segmentar las reglas de negocio para que el optimizador procese el ochenta por ciento de los casos estándar y aísle el veinte por ciento correspondiente a excepciones.
+## Requiere más debate
 
-Cálculo de velocidad promedio y métricas de Draiver: Paloma Calderon propuso utilizar el promedio histórico de movimientos como referencia principal para las operaciones. Nicolas Ariza Bagoud expresó total acuerdo con la propuesta. Armando Flores sugirió calcular dicha velocidad promedio mediante el sistema en lugar de un ingreso manual. Paloma Calderon indicó la posibilidad de desarrollar un calculador en directo alojado en el sistema interno para consultar los datos históricos.
+  - **Alternativas para cláusula de confidencialidad contractual** Se discutió la redacción de opciones contractuales sobre el uso de datos y segregación técnica para evaluar cuál se presentará.
 
-Cobertura operativa y vacaciones de fin de año: Nicolas Ariza Bagoud consultó sobre la planificación de vacaciones y la continuidad operativa de cara a la primera semana de diciembre. Daniel Escribano confirmó que Artur Morais utilizará tres días de descanso pendientes por solicitud desde Brasil a partir del 28. Daniel Escribano permanecerá en funciones de supervisión, con el respaldo de Artur Morais y la colaboración diaria de Armando Flores. Gerardo Cabañas ofreció disponibilidad de localización para prestar asistencia como respaldo en caso de requerirse. Fede Ranero se desvinculó de la llamada durante el intercambio.
+## Acordada
 
-Estado de volúmenes y márgenes en diciembre: Daniel Escribano informó que el volumen se mantiene en una línea similar a noviembre, con un freno estacional propio de las fechas. No obstante, los márgenes aumentan debido a transportes más largos. Se registran aproximadamente ochenta solicitudes en lo que va del mes y más de seiscientas en el segmento de VO. Daniel Escribano explicó que el mercado de VO frena notablemente en este periodo estacional, a diferencia del segmento rentacar, el cual no opera actualmente con la empresa.
+  - **Requisitos de cobertura para póliza de seguro** Se acordó exigir las condiciones de cobertura originales de Drimi en la póliza de Lagunaro en lugar de la propuesta actual.
+  - **Implementación de calculador de velocidad media** Se acordó desarrollar un calculador en el sistema para determinar la velocidad media histórica de los movimientos.
 
-Gestión de incidencias y volúmenes con Harman: Nicolas Ariza Bagoud preguntó por el estado de Harman, a lo que Daniel Escribano respondió que experimentaron descontrol interno tras la salida de Marco, un colaborador con bajo desempeño. Daniel Escribano añadió que otro colaborador llamado Salvador rechaza trabajar con la empresa, según confirmación de Lucía. La empresa procesó transportes complejos y sin margen desde un punto de Zaragoza para cumplir con Harman, tras lo cual Daniel Escribano solicitó una reunión con Lucía programada para el jueves por la mañana para exigir el cumplimiento en el volumen acordado. Daniel Escribano detalló que previamente sufrieron cancelaciones debido al rechazo de recepción de vehículos en las campas de devolución.
+### Próximos pasos
 
-Estrategia de presión comercial con Mariano mediante entradas de fútbol: Nicolas Ariza Bagoud propuso utilizar las entradas de un partido de fútbol programado para el 3 de enero como herramienta de presión comercial hacia Mariano. Las entradas se entregarán para el traslado de familiares, sin requerir acompañamiento del equipo interno. Gerardo Cabañas acordó llamar a Mariano bajo el pretexto navideño para exigir mayor volumen y calidad en las operaciones. Nicolas Ariza Bagoud indicó que el volumen ha costado durante tres meses a pesar de la salida de la persona bloqueadora. Nicolas Ariza Bagoud planea contactar a Mariano entre el viernes y el lunes para formalizar la entrega de las entradas una vez publicada la hora oficial.
-
-Participación en el evento Faconuto en febrero: Armando Flores consultó a Gerardo Cabañas sobre la asistencia al evento Faconuto. Gerardo Cabañas indicó que revisará los detalles al día siguiente y mencionó la existencia de paquetes de patrocinio básico que incluyen publicidad y entradas. Nicolas Ariza Bagoud manifestó disposición para asistir junto al equipo en las fechas previstas para los días 3 y 4 de febrero. Daniel Escribano destacó la utilidad del evento para establecer contactos con gestores operativos y comerciales del sector, considerando la incorporación del nuevo gestor en enero. Gerardo Cabañas confirmó que gestionará la revisión de los paquetes comerciales y comunicará los resultados.
+  - [Daniel Escribano] Preparar la respuesta y los datos adicionales del seguro de Lagunaro: incluyendo la póliza anterior de Drimi con cobertura de 80,000 € ampliada a 150,000 € para enviárselos a Gerardo Cabañas.
+  - [Daniel Escribano] Informar al equipo sobre el avance del volumen de operaciones: durante el resto del mes de diciembre considerando la estacionalidad del sector.
+  - [Daniel Escribano] Reunirse con Lucía de Hartman para exigir el cumplimiento del volumen prometido: el jueves por la mañana tras haber cumplido con los transportes difíciles asignados previamente.
+  - [Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves por la mañana con Hartman.
+  - [Gerardo Cabañas] Enviar la respuesta sobre las condiciones del seguro de Lagunaro a Pedro: de Amura Broker una vez recibida la documentación de Daniel Escribano, manteniendo copiados al resto del equipo.
+  - [Gerardo Cabañas] Llamar a Mariano para hacer seguimiento sobre las entradas y el volumen: antes de que Nicolás Ariza Bagoud le envíe las entradas del 3 de enero, consultando qué se necesita para desbloquear el envío de viajes de calidad.
+  - [Gerardo Cabañas] Consultar opciones de entradas y paquetes de patrocinio para Faconauto: para el evento del 3 y 4 de febrero y comentar mañana al equipo cómo sale la gestión para asistir junto con Armando Flores y Nicolás Ariza Bagoud.
+  - [Rafael Pagliuso De Andrade] Enviar el documento final de Click Cars: a Nicolas Ariza Bagoud antes del final del día.
+  - [Rafael Pagliuso De Andrade] Redactar 3 opciones de cláusulas contractuales sobre el aislamiento de datos: para el contrato de Click Cars, cubriendo desde la segregación estricta mediante un muro chino hasta posiciones intermedias para que Armando Flores cuente con alternativas durante la negociación.
+  - [Artur Morais] Abordar el almacenamiento y gestión del 25 % restante de movimientos en la reunión de seguimiento: con el equipo de Click Cars mañana, consultando posteriormente con el equipo interno si surge alguna duda técnica sobre la integración con eFactory.
+  - [Artur Morais] Alinear con el cliente el guardado de los CSV de su plan y del plan del optimizador: para compararlos de forma diaria o semanal, recopilar comentarios e identificar mejoras o ajustes necesarios en el sistema.
+  - [Unassigned] Realizar una sesión técnica con el equipo de IT de Click Cars: para comprender los requisitos de conexión e integración con eFactory y definir un calendario de despliegue.
+  - [Kevin Burke] Compilar una lista detallada de puntos del documento de la fase 1: para revisarlos primero internamente y definir cuáles escalar al cliente.
+  - [Nicolas Ariza Bagoud] Enviar a Mariano las entradas de fútbol para el 3 de enero: el viernes o el lunes una vez que salgan disponibles, aprovechando la ocasión para presionarlo sobre la entrega de volumen de calidad.
