@@ -7,7 +7,7 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**30 cards**
+**31 cards**
 
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[anticipos-cuadrados-auditoria-fuel|Anticipos cuadrados y auditoría de fuel para la junta del 21-dic]]
@@ -34,6 +34,7 @@ _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; n
 - [[programa-nunca-pidas-editar|Armando no programa. Nunca le pidas editar JSON, YAML ni codigo a mano: dale un]]
 - [[retenciones-conductores-mxn-1|Retenciones de más a conductores (~MXN 1.18M, tasas 16%/10%): no hay devolución;]]
 - [[riesgo-colusion-am-conductores|Riesgo de colusión AM-conductores MX]]
+- [[tasas-retencion-conductores-16|Las tasas de retención a conductores (16%/10% vs plataformas) las aplica Finanza]]
 - [[temas-fiscales-constitucion|Los temas fiscales y de constitucion en Espana (COGESA, CNAE, razon social) no s]]
 - [[transcripciones-juntas-llegan|Transcripciones de juntas llegan por Drive, no por conector]]
 - [[unidad-util-hilo-respuesta|La unidad util es el hilo sin respuesta de Draiver]]

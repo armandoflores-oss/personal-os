@@ -13,14 +13,11 @@
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
 - **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 - **T-147** Responder a Edenred: AVANCES DRAIVER - EDENRED
-- **T-151** Responder a Nrfm: Draiver Logística NR Finance
 - **T-154** Seguimiento con Paulo Ferrato: Spain data privacy register: NetSuite and Finout questions by Dec 4
-- **T-155** Seguimiento con Jaqueline Sanches: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-156** Revisar a Docs: Draiver Platform ... - @armando.flores@draiver.com Hey Arman...
 - **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
 - **T-168** Seguimiento con Keynua: ¿Cuántos contratos te quedan por firmar antes del 31? 🎄
 - **T-170** Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios
-- **T-172** Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)
 - **T-176** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 
 ## Operación Kavak

@@ -2498,6 +2498,33 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "7b48df528706": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-177",
+  "counterparty": "kavak",
+  "created": "2026-12-18T14:47:44+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "Will send it in 2 hours unless Inhear anything from any of you.",
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T13:35:46Z a kavak: «Re: Clicars addendum v6: why it opens with our best position on data use»",
+    "ts": "2026-12-18T14:47:44+00:00"
+   }
+  ],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a289484dd304f28",
+  "status": "done",
+  "task_id": "7b48df528706",
+  "title": "Seguimiento con Kavak: Clicars addendum v6: why it opens with our best position on data use",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "7cb735aee3ef": {
   "action": "responder",
   "applied": false,
@@ -3511,11 +3538,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "NDA y alta: ¿hace falta algo más de nuestro lado para el NDA o para el proceso con Compliance y Compras?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T01:58:44Z a nrfm: «Re: Draiver Logística NR Finance»",
+    "ts": "2026-12-18T14:47:44+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2759842980e2f4",
-  "status": "open",
+  "status": "done",
   "task_id": "b6d59f7cf8a3",
   "title": "Responder a Nrfm: Draiver Logística NR Finance",
   "vetoed": false,
@@ -3812,11 +3845,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": ">\n> *Armando, please confirm by Friday, December 18:*\n>\n> - Julia's new title and responsibilities, the raise (a figure between 10% and 15%) and its effective date.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T00:41:37Z a jaqueline.sanches: «Re: Mexico team: Julia's promotion and a new junior hire (confidential)»",
+    "ts": "2026-12-18T14:47:44+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a276e9e65a222a5",
-  "status": "open",
+  "status": "done",
   "task_id": "c63432ef981b",
   "title": "Seguimiento con Jaqueline Sanches: Mexico team: Julia's promotion and a new junior hire (confidential)",
   "vetoed": false,
@@ -4717,11 +4756,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Please confirm the state where Julia is registered for payroll and use that state's current rate.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-18T00:41:37Z a rafael.andrade: «Re: Mexico team: Julia's promotion and a new junior hire (confidential)»",
+    "ts": "2026-12-18T14:47:44+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a284632c3d4bfca",
-  "status": "open",
+  "status": "done",
   "task_id": "f299634b99b8",
   "title": "Seguimiento con Rafael Andrade: Mexico team: Julia's promotion and a new junior hire (confidential)",
   "vetoed": false,

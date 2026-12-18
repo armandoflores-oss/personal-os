@@ -7,7 +7,7 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**58 cards**
+**60 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
@@ -43,6 +43,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[items-notas-junta|Items de notas de junta llevan los accionables]]
 - [[jose-duran-mensajes-cortos-instrucciones|Mensajes para José Durán: cortos y con instrucciones claras y accionables; mucha]]
 - [[libro-propuestas|Libro de propuestas]]
+- [[lista-semanal-bajas-conductores|La lista semanal de bajas de conductores para CAMB debe generarse de los datos d]]
 - [[materiales-comerciales-espanol-prometer|En materiales comerciales en español no prometer 'seguro por kilómetro'; decir q]]
 - [[materiales-espanol-draiver-platform|En materiales en español de Draiver Platform: 'aplicación para conductores' (no]]
 - [[mensajes-manda-fede|En mensajes que Armando manda a Fede o a liderazgo, no incluir el detalle de las]]
@@ -59,6 +60,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[redaccion-espanol-mexico-parado|Redacción en español para México: no usar 'parado' para un vehículo (suena raro)]]
 - [[repite-sistema-sirve|Armando repite que el sistema no sirve]]
 - [[reportes-directos-nombre|Reportes directos: solo nombre de pila en drafts]]
+- [[retenciones-conductores-driverdo-devuelve|Retenciones de más a conductores: DriverDo no las devuelve; el conductor pide el]]
 - [[segunda-t-n-toca|Segunda vez que 'T-N no me toca' se clasifica mal: el parser lo entendio como RE]]
 - [[slide-espana-townhall-dejan|En el slide de España del townhall se dejan las cifras absolutas en euros (reven]]
 - [[slides-townhall-all-hands|En slides de townhall/all hands usar la terminología de México: Revenue = venta]]

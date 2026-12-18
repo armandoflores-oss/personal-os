@@ -9,6 +9,11 @@ _Lo que la memoria fue aprendiendo, día por día. Se escribe solo. No es un
 reporte: nadie tiene que leerlo, y nunca va a aparecer en el brief pidiendo
 atención. Está aquí por si algún día quieres ver cómo creció._
 
+## 2026-12-18
+
+  - Tamaño: 47 proyectos · 60 reglas · 31 contexto · 11 gente · 1 fuentes
+  - Sin cards nuevas.
+
 ## 2026-12-17
 
   - Tamaño: 47 proyectos · 58 reglas · 30 contexto · 11 gente · 1 fuentes
