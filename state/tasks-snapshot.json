@@ -305,6 +305,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "11e2315c8931": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-181",
+  "counterparty": null,
+  "created": "2026-12-19T01:08:29+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "11e2315c8931",
+  "title": "Confirmar a Gruhaber si con sus facturas de diciembre se puede procesar el pago",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "120e83d082c0": {
   "action": "enviar",
   "applied": false,
@@ -613,11 +634,17 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "(Teniendo en cuenta que vamos a enviar la prefactura y podréis verificar cada uno y a qué viaje corresponde, creo que así debería servir.)",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Hartmann confirmó el 10-dic que la factura rectificada por Artur Morais está perfecta",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a260b04b60978dc",
-  "status": "open",
+  "status": "done",
   "task_id": "1a9489fdcfcd",
   "title": "Seguimiento con Hartmann-europe: DRAIVERDO ESPAÑA SL Factura DRV-ES-2026-143610. - HARTMANN AUTOMOTIVE PROFESSIONALS ESP",
   "vetoed": false,
@@ -960,11 +987,17 @@
   "domain": "grandes-deals",
   "due_date": null,
   "evidence": null,
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Armando mandó la propuesta a FTL/BCA el 13-dic y dio seguimiento el 18-dic",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": null,
-  "status": "open",
+  "status": "done",
   "task_id": "3278d58814ef",
   "title": "Mandar a FTL la propuesta del Hauler Planner (fee 25-30k€ + IA), validada por Nico",
   "vetoed": false,
@@ -1246,11 +1279,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Ya podemos utilizar entonces Draiver?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Armando escribió a Turbofin el 18-dic pidiendo fecha de inicio de operaciones",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a25212a17cd0c02",
-  "status": "open",
+  "status": "done",
   "task_id": "42709e1f4cb6",
   "title": "Responder a Turbofin: CONTRATO DRAIVER",
   "vetoed": false,
@@ -2354,11 +2393,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Reunión de Microsoft Teams\nUnirse: https://teams.microsoft.com/meet/3968057448480269?p=88twaSJ7sFLbL6Nj7I\nId.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Invitación de Edenred aceptada; la junta era el 16-dic",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a26767e2f58a610",
-  "status": "open",
+  "status": "done",
   "task_id": "732389ce4a4a",
   "title": "Responder a Edenred: AVANCES DRAIVER - EDENRED",
   "vetoed": false,
@@ -2650,11 +2695,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Lo vamos siguiendo, yo voy a estar en contacto con la persona que les recibe en Mérida.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Salesforce: VIN 7SAYGDEE8VA808406 entregado en Cancún el 14-dic 16:18 CST",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2614d5c8e2d568",
-  "status": "open",
+  "status": "done",
   "task_id": "81274e841723",
   "title": "Seguimiento con Tesla: Tesla - Entrega Mérida a Cancún",
   "vetoed": false,
@@ -2848,11 +2899,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Estimado Armando, quiero solicitar la conciliación de estos pagos ya que no los tengo reflejados, y por lo cual te pido nos ayudes a enviar el comprobante de pago, o en su defecto a realizarlo.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Erin Seebacher mandó la conciliación a Gruhaber el 14-dic en el mismo hilo",
+    "ts": "2026-12-19T01:08:28+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2339a6c5c517e5",
-  "status": "open",
+  "status": "done",
   "task_id": "87c2d4f5e363",
   "title": "Enviar a Gruhaber: CONCILIAR",
   "vetoed": false,
@@ -3297,7 +3354,7 @@
  "a43271f72465": {
   "action": "otro",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-161",
   "counterparty": "interno",
@@ -3305,7 +3362,13 @@
   "domain": "operacion-semanal",
   "due_date": null,
   "evidence": "[Daniel Escribano] Avisar a Nicolás Ariza Bagoud sobre el resultado de la reunión con Lucía: programada para el jueves por la mañana con Hartman.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Acción de Daniel Escribano en notas de junta, no de Armando",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a27abcd2bca415e",
@@ -3460,11 +3523,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Voy a preparar el resumen a nivel VIN con todo lo pendiente de pago y regreso contigo a la brevedad.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Marcelo Treviño mandó a Ford el detalle de VINs pendientes el 7-dic (hilo Estado de cuenta Diciembre 2026 - DRDQ)",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2380604b874415",
-  "status": "open",
+  "status": "done",
   "task_id": "abb6ad7b0a7a",
   "title": "Seguimiento con Ford: DRDQ 22 November to 28 November 2026",
   "vetoed": false,
@@ -3473,7 +3542,7 @@
  "abee294de157": {
   "action": "otro",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-135",
   "counterparty": "mendel",
@@ -3481,7 +3550,13 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "- Congelen sus precios antes del 16 de diciembre.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Oferta de Mendel vencida el 16-dic; el tema sigue en T-170",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a25147da79808a8",
@@ -3529,11 +3604,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Les propondré un horario para el jueves; espero que les funcione.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: La junta con Camb se hizo el 10-dic; hay notas de Gemini",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2521c84cecb606",
-  "status": "open",
+  "status": "done",
   "task_id": "ae735cc04013",
   "title": "Seguimiento con Element: DRIVERDO – Diagnóstico de la operación",
   "vetoed": false,
@@ -3569,7 +3650,7 @@
  "b6722748366b": {
   "action": "responder",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-174",
   "counterparty": "pexcard",
@@ -3577,7 +3658,13 @@
   "domain": "operacion-semanal",
   "due_date": null,
   "evidence": "Got an unexpected email, text or call?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Boletín de PEX",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2848135669cc8b",
@@ -3974,11 +4061,17 @@
   "domain": "operacion-semanal",
   "due_date": null,
   "evidence": "Armando, ask for the answer by Thursday 17 December.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Armando pidió la respuesta a Camb el 15-dic, como pidió Fede; lo que falta sigue en T-176",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a27a7c099f78cc4",
-  "status": "open",
+  "status": "done",
   "task_id": "c9bcc840f992",
   "title": "Seguimiento con Fede: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento",
   "vetoed": false,
@@ -3987,7 +4080,7 @@
  "cc7640c70557": {
   "action": "preparar",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-130",
   "counterparty": "palenca",
@@ -3995,7 +4088,13 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Hola Armando, Una duda que suele salir en las primeras conversaciones: “¿y mi cliente va a querer conectar su cuenta?” El proceso es simple: 1.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Correo de ventas de Palenca; el hilo está en spam",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2380e96883d7c6",
@@ -4064,11 +4163,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Please send me the payment confirmation as soon as it's available so I can follow up with the insurer and coordinate direct payment to the hospital.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Erin Seebacher mandó el comprobante de pago a Pylc el 30-nov en el mismo hilo",
+    "ts": "2026-12-19T01:08:28+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a22d63ad7790483",
-  "status": "open",
+  "status": "done",
   "task_id": "cf7b6989a820",
   "title": "Seguimiento con Pylc: DriverDo December Health Insurance",
   "vetoed": false,
@@ -4319,7 +4424,7 @@
  "ddcc70729f15": {
   "action": "otro",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-175",
   "counterparty": "clicars",
@@ -4327,7 +4432,13 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "Las entregas sin 100% de seguridad se programan para el lunes porque algunas tiendas cierran los sábados.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Frase informativa de notas de junta, sin acción",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a2847f1693ac32f",
@@ -4348,11 +4459,17 @@
   "domain": "pipeline-estrategico",
   "due_date": null,
   "evidence": "Can you please confirm the trip?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Harrison Wendland confirmó el viaje correcto, 3811566.3, el 14-dic; el pago sigue en T-152",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a27643202115510",
-  "status": "open",
+  "status": "done",
   "task_id": "df4ed96cbf4f",
   "title": "Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 3811566.3 VIN LRW3E7ET8SC509438",
   "vetoed": false,
@@ -4523,7 +4640,7 @@
  "e7f30a130346": {
   "action": "otro",
   "applied": false,
-  "archived": false,
+  "archived": true,
   "blocked": null,
   "code": "T-168",
   "counterparty": "keynua",
@@ -4531,7 +4648,13 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "¿Cuántos contratos te quedan por firmar antes del 31?",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "archivado: Promoción de Keynua",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a27f5ecf47fbee9",
@@ -4768,11 +4891,17 @@
   "domain": "operacion-kavak",
   "due_date": null,
   "evidence": "Juliana Turin solicitó analizar detalladamente los riesgos y diferencias de cada modelo fiscal antes de decidir.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:sesion-revision",
+    "note": "evidencia: Camb mandó el diagnóstico con anexo en inglés y español el 10-dic",
+    "ts": "2026-12-19T01:08:29+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a260dd8f4421d19",
-  "status": "open",
+  "status": "done",
   "task_id": "ecd57de118b2",
   "title": "Responder a Kavak: Notes: “DRIVERDO – Diagnóstico de la operación” Dec 10, 2026",
   "vetoed": false,
