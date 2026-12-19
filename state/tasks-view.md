@@ -7,7 +7,6 @@
 - **T-127** Enviar a Gruhaber: CONCILIAR
 - **T-128** Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221
 - **T-130** Preparar a Palenca: Draiver, una idea para aprobar más trabajadores gig
-- **T-133** Cotizar a Fincluyente: Cotización traslado CDMX – Tabasco
 - **T-135** Seguimiento con Mendel: ¿Hablamos hoy? - Congelen sus precios antes del 16 de diciembre.
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
 - **T-137** Responder a Turbofin: CONTRATO DRAIVER
