@@ -1,0 +1,59 @@
+Diaria Spain Launch - 2026/12/18 08:30 CST - Notes by Gemini
+
+## Diaria Spain Launch
+dic 18, 2026
+Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
+
+### Resumen
+Revision de incidentes de transporte con automatizacion de soporte y planificacion tecnica.
+
+**Gestion de incidentes de transporte**
+Se expuso un incidente con daños a una autocaravana y una entrega en concesionario equivocado. Acordaron exigir verificacion estricta de contactos y destinos.
+
+**Propuesta de soporte con inteligencia artificial**
+Analizaron el volumen de soporte y propusieron un embudo en la inteligencia artificial con menús desplegables. La configuracion filtrará consultas para evitar escalamientos innecesarios.
+
+**Integracion de sistemas y procesos**
+Informaron sobre el estado del mapeo con el sistema externo para automatizar solicitudes. Buscan acelerar reuniones técnicas para establecer la viabilidad de la integración.
+
+### Decisiones
+
+## Requiere más debate
+- **Evaluación de integración técnica y plan alternativo** Se acordó evaluar la viabilidad de la integración mediante API con el sistema de Clickars y considerar un plan alternativo con archivos CSV en caso de que la integración directa sea demasiado compleja.
+
+## Acordada
+- **Implementación de embudo en el soporte de inteligencia artificial** Se acordó implementar un sistema de embudo con un menú desplegable y selección de identificador de transporte en el soporte de inteligencia artificial para filtrar las consultas de los conductores.
+- **Política de comunicación de pagos a conductores** Se estableció mantener la comunicación oficial de que los pagos a los conductores se realizan los viernes, procesándolos antes de forma interna si es posible pero sin garantizarlo formalmente.
+
+### Próximos pasos
+
+## Artur Morais (artur.morais@draiver.com)
+- **Enviar el análisis semanal de soporte al equipo** para actualizar la base de conocimiento con las soluciones identificadas, evitar que la IA ofrezca escalar casos prematuramente y plantear la sugerencia de Daniel sobre filtrar tickets.
+- **Crear los viajes de Clicas** por la noche durante los días operativos entre Navidad y el 4 de enero mientras se encuentra fuera de la oficina.
+
+## Armando Flores (armando.flores@driverdo.com)
+- **Tratar el esquema de contratación y visado de Artur con Rafa** durante la reunión programada entre ambos para gestionar el traslado interempresarial (visado ICT) y dar previsibilidad a su estadía en España.
+
+## Sin asignar
+- **Mapear los tipos de movimiento y sus fuentes de información** incluyendo postventas y aprovisionamiento, para entender cómo extraer los datos y convertirlos en un movimiento dentro de tráiler.
+- **Evaluar la viabilidad de integración en Factory y definir un plan B** realizando pruebas iniciales antes del miércoles de la próxima semana para dimensionar la complejidad del sistema y determinar alternativas como la exportación mediante CSV.
+
+### Detalles
+
+**Gestión de incidentes de transporte y errores de entrega**: Daniel Escribano expuso un incidente en el cual un conductor ocasionó daños a una autocaravana, generando una franquicia de 800 euros, monto que Daniel Escribano intenta negociar con Autocaravanas Norte para pagar directamente la pieza de pintura tasada en 100 euros (00:01:59). Asimismo, Daniel Escribano reportó que el mismo conductor entregó un vehículo en un concesionario equivocado dentro del polígono industrial en lugar del destino asignado el día 16 (00:03:30). Artur Morais y Daniel Escribano señalaron que los conductores deben verificar estrictamente los contactos de entrega en lugar de aceptar la recepción sin confirmar la identidad de la persona responsable (00:04:18).
+
+**Incidencias técnicas en la aplicación y soporte a conductores**: Daniel Escribano y Artur Morais comentaron los problemas recurrentes con la aplicación móvil, donde los conductores experimentan bloqueos al intentar cerrar viajes o subir adjuntos como tickets y fotografías, optando por presionar al personal para que resuelva las gestiones (00:06:12). Daniel Escribano enfatizó que los conductores deben seguir los flujos establecidos de manera estricta y no abandonar el lugar de los hechos hasta recibir una solución directa (00:08:04). Adicionalmente, Daniel Escribano mencionó casos en los que los conductores contactan de manera indebida a los clientes finales fuera de horario para solicitar autorizaciones innecesarias (00:08:53).
+
+**Propuesta de embudo de soporte mediante inteligencia artificial**: Armando Flores y Daniel Escribano analizaron el bajo volumen de transportes diarios en España, que genera un número desproporcionado de requerimientos de soporte en comparación con las operaciones en México y Brasil (00:09:41). Para frenar esta saturación y evitar que los conductores exijan hablar constantemente con agentes humanos, Daniel Escribano propuso implementar un embudo en la IA basado en menús desplegables con tres o cuatro opciones específicas y el ID de transporte (00:11:29). Artur Morais respaldó la estructuración de un flujo guiado perfecto a través de la IA para canalizar eficientemente las consultas (00:13:23).
+
+**Análisis inicial de tickets de soporte y proyectos especiales**: Armando Flores señaló que las interacciones más frecuentes provienen de proyectos especiales o de conductores nuevos que realizan consultas masivas (00:14:23). Artur Morais presentó el primer análisis semanal del sistema de IA, registrando un total de 109 tickets en una semana, de los cuales un porcentaje significativo corresponde a consultas básicas, solicitudes de cambio de horario, problemas de recogida o cuestiones de acceso (00:19:06) (00:23:01). Artur Morais indicó que ajustará la base de conocimiento para refinar las respuestas automatizadas y evitar escalamientos innecesarios a personas operativas (00:28:15).
+
+**Estructura del equipo de soporte y asignación de recursos**: Armando Flores criticó la falta de métricas de productividad y los tiempos de respuesta prolongados en el área de soporte técnico general, sugiriendo que cualquier contratación futura en soporte reporte directamente al equipo local (00:21:10). Daniel Escribano argumentó que, si el agente de IA se configura correctamente para filtrar y distribuir el trabajo entre los gestores logísticos, no será necesario contar con personal exclusivo de soporte. Daniel Escribano propuso destinar dichos recursos al departamento comercial para impulsar la adquisición de trabajo, mientras cada gestor logístico atiende sus propios casos filtrados (00:21:59) (00:24:20).
+
+**Evaluación de tipos de solicitudes de conductores y actualización de procesos**: Artur Morais detalló las categorías principales de los tickets analizados, incluyendo un 20 por ciento de solicitudes de cambio de fecha u hora de viajes, problemas de inicio de sesión y dudas sobre los procesos de pago (00:25:26). Artur Morais especificó que los procesos de pago se programan para realizarse un día antes para que los fondos estén listos los viernes, mientras que Daniel Escribano ratificó que la directriz oficial para los pagos a los conductores se mantiene para los viernes. Artur Morais adelantó que los problemas de inicio de sesión se resolverán permitiendo que los usuarios cambien su contraseña directamente desde la aplicación (00:26:50).
+
+**Estatus migratorio y planificación laboral de Artur Morais**: Armando Flores consultó sobre el esquema laboral de Artur Morais, quien informó que planea revisar el tema en enero con Rafa. Artur Morais explicó que investigó la opción de un visado de traslado interempresarial enfocado en transferencias dentro del mismo grupo empresarial para trabajadores especializados, el cual resulta sencillo, tiene un costo de tasa bajo de aproximadamente 100 euros y otorga una vigencia de 3 años (00:32:28). Armando Flores acordó tocar este punto directamente en una reunión programada con Rafa (00:33:31).
+
+**Integración del sistema de gestión con Clicars y próximos pasos técnicos**: Artur Morais informó sobre el estado del mapeo con el CRM de Clicars para automatizar la solicitud de transportes dentro de Driver, señalando que el equipo técnico de Clicars requería alinear los diferentes tipos de movimientos operativos como entregas y postventa. Artur Morais indicó que busca acelerar una reunión técnica con Pablo y el equipo antes del martes de la siguiente semana para obtener un material mínimo de análisis e investigar la viabilidad de la integración o establecer un plan B basado en la exportación de archivos CSV (00:35:59) (00:40:07). Artur Morais confirmó que permanecerá operativo hasta el 23 de diciembre y continuará gestionando los viajes por las noches durante el periodo vacacional (00:43:07).
+
+[Transcripción literal omitida en esta copia; ver https://docs.google.com/document/d/1VdQ_f4-7o9-kiTf_LYeKrzoVROdhllCNB8KGCKn3iLY/edit]
