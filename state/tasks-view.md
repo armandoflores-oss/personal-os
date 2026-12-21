@@ -5,7 +5,6 @@
 ## Cotizaciones y pendientes operativos
 - **T-128** Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
-- **T-145** Enviar a Ayvens: Revisión status contrato DRIVERDO - AYVENS
 - **T-154** Seguimiento con Paulo Ferrato: Spain data privacy register: NetSuite and Finout questions by Dec 4
 - **T-156** Revisar a Docs: Draiver Platform ... - @armando.flores@draiver.com Hey Arman...
 - **T-158** Seguimiento con Pylc: Driverdo | Updated Group Life Proposal for January 1st.
