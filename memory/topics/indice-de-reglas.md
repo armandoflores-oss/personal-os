@@ -7,7 +7,7 @@ no_weave: true
 
 _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discutirlas. Generado por `scripts/weave.py`; no editar a mano._
 
-**60 cards**
+**61 cards**
 
 - [[autorretiro-loop|Autorretiro del loop]]
 - [[avasa-hallazgos-updates-gasolina|Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancú]]
@@ -30,6 +30,7 @@ _Todas las reglas que Armando ha dado. Se aplican solas; están aquí para discu
 - [[correo-pendiente-tuyo-pide|Un correo solo es pendiente tuyo si te pide algo a ti]]
 - [[correos-transaccionales-operacion|Los correos transaccionales de operacion que ejecuta su equipo no se dan de alta]]
 - [[correos-va-copiado|Los correos donde Armando solo va copiado y la ejecucion es de su equipo no son]]
+- [[cotizaciones-atendidas-equipo-pendientes|Cotizaciones atendidas por el equipo no son pendientes de Armando]]
 - [[diga-haga|Cuando le diga a Armando que NO haga algo y a la vez que SÍ haga una variante, s]]
 - [[entrega-brief-diario|Entrega del brief diario: Slack y Claude Code]]
 - [[entrega-brief-va-dentro|La entrega del brief va DENTRO de la conversacion donde Armando ya esta trabajan]]

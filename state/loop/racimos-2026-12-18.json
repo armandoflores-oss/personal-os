@@ -1,0 +1,26 @@
+{
+ "desde": "2026-12-11",
+ "correcciones": 13,
+ "racimos": [
+  {
+   "n": 3,
+   "textos": [
+    "En materiales en español de Draiver Platform: 'aplicación para conductores' (no 'app para conductores'), 'marketplace de Draiver' y 'traslado de vehículos' (no ",
+    "En materiales comerciales en español no prometer 'seguro por kilómetro'; decir que los vehículos que trasladamos están asegurados.",
+    "En guiones y materiales en español, llamar al producto solo 'Draiver', no 'Draiver Platform'."
+   ]
+  }
+ ],
+ "sueltas": [
+  "Los hallazgos y updates de gasolina/costos de la ruta Avasa–Autosur Mérida–Cancún van con copia a Julia Diaz: usar el grupo de Slack Armando + José Durán + Juli",
+  "Propuesta Hauler Planner FTL (13-dic-2026): la mensualidad es 2 € por coche + 400 € al mes (la tarifa de nivel 1 presentada el 30-nov), e incluye uso de SaaS y ",
+  "Al calcular driver pay como % de facturación, separar los pass-throughs (gasolina, casetas, transporte, vuelos, hotel, misc) y reportar sobre facturación neta d",
+  "Redacción en español para México: no usar 'parado' para un vehículo (suena raro); 'incógnita' en vez de 'adivinanza'; no 'en el centro hay…', mejor 'la operació",
+  "Los guiones de video de Draiver cierran con la frase 'Demand Delivered'.",
+  "Mensajes para José Durán: cortos y con instrucciones claras y accionables; mucha información junta no le ayuda a procesar.",
+  "En el guion del video SaaS en español (México y España) no va la sección de vehículos que no ruedan: ni grúa ni portavehículos.",
+  "En el plan de fugas con conductores: avanzar por etapas, confirmar lo entendido y separar explícitamente dato, supuesto y duda antes de proponer.",
+  "Retenciones de más a conductores: DriverDo no las devuelve; el conductor pide el reembolso en su propia declaración (Gilberto, junta Tax Mexico 17 dic 2026, con",
+  "La lista semanal de bajas de conductores para CAMB debe generarse de los datos de pagos, no ser una tarea manual de Operación."
+ ]
+}

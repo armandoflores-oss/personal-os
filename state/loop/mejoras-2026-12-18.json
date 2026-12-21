@@ -1,0 +1,4 @@
+{"mejoras":[
+  {"titulo":"Que el agrupador semanal entregue las correcciones completas, sin cortarlas","toca":"scripts/weekly.py (cluster)","por":"El 18-dic varias de las 13 correcciones llegaron cortadas a media frase (por ejemplo, la de pass-throughs y la de 'traslado de vehículos'). La regla se redacta sin ver el final, donde suele estar la excepción."},
+  {"titulo":"Que el agrupador semanal incluya también lo suprimido, lo cerrado y lo revertido en la semana","toca":"scripts/weekly.py (cluster) y la rutina semanal-personal-os","por":"La rutina pide revisar qué se suprimió mal y qué se cerró de más, pero el único comando de lectura devuelve solo correcciones. Sin ese dato no hay base para ajustar MAX_MUTACIONES ni VENTANA_PROPUESTA_H."}
+]}

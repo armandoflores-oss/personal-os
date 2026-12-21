@@ -10,6 +10,7 @@ _Hub. Concentra la densidad de enlaces para que las cards sueltas se mantengan l
 ## Reglas que aplican
 
 - [[consultar-antes-redactar|Consultar la wiki antes de redactar]]
+- [[cotizaciones-atendidas-equipo-pendientes|Cotizaciones atendidas por el equipo no son pendientes de Armando]]
 
 ---
 [[home|← Mapa]]
