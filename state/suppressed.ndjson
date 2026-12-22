@@ -3883,3 +3883,13 @@
 {"detail": "^\\s*updated invitation:", "item_id": "1a29ded448300e51", "reason": "meta", "source": "gmail", "subject": "Updated invitation: Daily Huddle - Ops MX @ Tue Dec 22, 2026 9:30am - 10am (CST) (Armando Flores)", "ts": "2026-12-22T14:47:18+00:00"}
 {"detail": "", "item_id": "1a29e12052d8e335", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: EDGE | GRIS BRILLANTE | LVSZR0S42VJ085523", "ts": "2026-12-22T14:47:18+00:00"}
 {"detail": "", "item_id": "1a29e2ae0e2f5a05", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Fwd: Congreso Faconauto 2027", "ts": "2026-12-22T14:47:18+00:00"}
+{"detail": "", "item_id": "1a29e45e4cf28f1b", "reason": "sin_compromiso", "source": "gmail", "subject": "Allianz", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e5bafc3fe56f", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: EDGE | GRIS BRILLANTE | LVSZR0S42VJ085523", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e66fa984fe39", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “Diaria Spain Launch” Dec 22, 2026", "ts": "2026-12-22T16:48:01+00:00"}
+{"action": "enviar", "counterparty": "pylc", "detail": "ya abierto en T-158", "item_id": "1a29e6dcc1e55813", "reason": "duplicado", "source": "gmail", "subject": "RE: Driverdo | Updated Group Life Proposal for January 1st.", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e874aa9070ea", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e8a5857399bb", "reason": "sin_compromiso", "source": "gmail", "subject": "Notes: “Daily Huddle - Ops MX” Dec 22, 2026", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e91f2cc457d0", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: Driverdo | Updated Group Life Proposal for January 1st.", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29e96b003663ad", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Fwd: Congreso Faconauto 2027", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "1a29ea4e246f9b9a", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Driverdo | Updated Group Life Proposal for January 1st.", "ts": "2026-12-22T16:48:01+00:00"}
+{"detail": "", "item_id": "14lkNBmM55nkwi_NvxsJWwrLy-0F2kbtiqp-b-pWqKso", "reason": "sin_compromiso", "source": "drive", "subject": "Daily Huddle - Ops MX - 2026/12/22 09:31 CST - Notes by Gemini", "ts": "2026-12-22T16:48:01+00:00"}

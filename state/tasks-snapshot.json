@@ -2738,6 +2738,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "8262f0e49acd": {
+  "action": "otro",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-185",
+  "counterparty": "kavak",
+  "created": "2026-12-22T16:48:01+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "Daniel Escribano\n- Subir el precio del viaje pendiente de Hartman programado para el día 28 si para el jueves de Nochebuena aún no ha sido reservado debido a la distancia y tráfico en Madrid.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "drive:1SkK5c2Q7DCj0D2ofNOO-cAJN_o-Igtu3oDGzAXm5WD8",
+  "status": "open",
+  "task_id": "8262f0e49acd",
+  "title": "Daniel Escribano\n- Subir el precio del viaje pendiente de Hartman programado para el día 28 si para el jueves de Nochebu",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "828da750e63e": {
   "action": "enviar",
   "applied": false,
