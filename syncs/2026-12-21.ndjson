@@ -20,3 +20,4 @@
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-21T23:46:12+00:00"}
 {"creados": [], "leg": "inbound", "source": "gmail", "suprimidos": [{"detail": "^\\s*invitation:", "item_id": "1a29aeeced675b11", "reason": "meta", "source": "gmail", "subject": "Invitation: How to improve closing process for revenue - Mexico @ Tue Dec 22, 2026 1:30pm - 2pm (CST) (Armando Flores)", "ts": "2026-12-21T23:46:35+00:00"}, {"detail": "", "item_id": "1a29ae3a4ef70510", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Tesla - Dravier - Mexico City Region Q4 2026 Dic", "ts": "2026-12-21T23:46:35+00:00"}], "tope_alcanzado": 0, "ts": "2026-12-21T23:46:35+00:00", "vistos": 2, "watermark": "2026-12-21T23:27:51Z", "ya_vistos": 0}
 {"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-21T23:46:36+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-21T23:46:38+00:00"}

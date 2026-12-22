@@ -11,11 +11,7 @@
 - **T-170** Agendar a Mendel: DriverDo | Retomemos nuestra propuesta antes del cambio de precios
 - **T-176** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 - **T-181** Confirmar a Gruhaber si con sus facturas de diciembre se puede procesar el pago
-- **T-182** Revisar a Vouched: Vouched - Invoice Overdue - VOUCHED-20775
 - **T-183** Seguimiento con Gmail: Solid offer
-
-## Reuniones España
-- **T-178** Responder a Finout: Vouched - Invoice Overdue - VOUCHED-20775
 
 ## Pipeline estratégico
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438

@@ -2872,11 +2872,17 @@
   "domain": "cotizaciones-operativo",
   "due_date": null,
   "evidence": "Hi Jeffrey, Please let me check why is overdue.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-22T01:08:02Z a vouched: «Re: Fwd: Your invoice from Vouched is due today»",
+    "ts": "2026-12-22T14:47:18+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a29853d416b6fa0",
-  "status": "open",
+  "status": "done",
   "task_id": "850f25aa880a",
   "title": "Revisar a Vouched: Vouched - Invoice Overdue - VOUCHED-20775",
   "vetoed": false,
@@ -4013,11 +4019,17 @@
   "domain": "reuniones-espana",
   "due_date": null,
   "evidence": "Please let me know if you need the invoice or if you have any questions I can help with.",
-  "notes": [],
+  "notes": [
+   {
+    "actor": "system:ingest:outbound",
+    "note": "evidencia: enviado 2026-12-22T01:08:02Z a finout: «Re: Fwd: Your invoice from Vouched is due today»",
+    "ts": "2026-12-22T14:47:18+00:00"
+   }
+  ],
   "owner": null,
   "snoozed_until": null,
   "source": "gmail:1a28aa939493ca84",
-  "status": "open",
+  "status": "done",
   "task_id": "c5b411b326bb",
   "title": "Responder a Finout: Vouched - Invoice Overdue - VOUCHED-20775",
   "vetoed": false,
