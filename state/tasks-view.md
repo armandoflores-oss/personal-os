@@ -12,10 +12,10 @@
 - **T-176** Seguimiento con Camb: Carga de sellos digitales (CSD) de los drivers – Validación antes del lanzamiento
 - **T-181** Confirmar a Gruhaber si con sus facturas de diciembre se puede procesar el pago
 - **T-183** Seguimiento con Gmail: Solid offer
+- **T-187** Seguimiento con Camb: Draiver SaaS Invoicing US - Mexico
 
-## Reuniones España
-- **T-185** Daniel Escribano
-- Subir el precio del viaje pendiente de Hartman programado para el día 28 si para el jueves de Nochebu
+## Operación Kavak
+- **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
 
 ## Pipeline estratégico
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
