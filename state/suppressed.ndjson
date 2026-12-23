@@ -3914,3 +3914,24 @@
 {"action": "enviar", "counterparty": "tesla", "detail": "ya abierto en T-152", "item_id": "1a2a0152e8b9a0c9", "reason": "duplicado", "source": "gmail", "subject": "Re: Re: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic", "ts": "2026-12-22T23:46:12+00:00"}
 {"detail": "", "item_id": "1a2a015b631f7290", "reason": "sin_compromiso", "source": "gmail", "subject": "Delivery Status Notification (Failure)", "ts": "2026-12-22T23:46:12+00:00"}
 {"detail": "", "item_id": "1a2a01944f8060d7", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Tesla - Dravier - Mexico City Region Q4 2026 Dic", "ts": "2026-12-22T23:46:12+00:00"}
+{"action": "confirmar", "counterparty": "camb", "detail": "ya abierto en T-187", "item_id": "1a2a03e2d18a1640", "reason": "duplicado", "source": "gmail", "subject": "RE: Draiver SaaS Invoicing US - Mexico", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a06b2de0b0748", "reason": "sin_compromiso", "source": "gmail", "subject": "Claim 1997 payment request, Zapata MX trip 4133716.2 VIN LVSZR0S42VJ085523", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a0704cfa8bf44", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: TERRITORY | BLANCO PERLA | LJXBS5A38VYF09467", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a071ba43b35bb", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: BRONCO | ARENA| 1FMDE6BH0TLB46759", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a07a48ed7156a", "reason": "sin_compromiso", "source": "gmail", "subject": "Se asignó un nuevo presupuesto", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a0e3d96dad932", "reason": "sin_compromiso", "source": "gmail", "subject": "79% de consumo del presupuesto 'Televía'", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a0f521f7c3446", "reason": "sin_compromiso", "source": "gmail", "subject": "OFS Mantenimiento - Cita de servicio confirmada", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a0f54de88d8b9", "reason": "sin_compromiso", "source": "gmail", "subject": "OFS Mantenimiento - Cita de Mantenimiento confirmada - Ticket #86544", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a0fc6f37b5d88", "reason": "sin_compromiso", "source": "gmail", "subject": "TIP AUTO AUTORIZACION 182355 TESLA MODEL Y SERIE LRWYGDEF2SC672370", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a102962e8fd11", "reason": "sin_compromiso", "source": "gmail", "subject": "TIP AUTO AUTORIZACION 182355 TESLA MODEL Y SERIE LRWYGDEF2SC672370", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a13becc7486bc", "reason": "sin_compromiso", "source": "gmail", "subject": "De agapitolopzcaste: un mensaje no leído", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a17dea28746ed", "reason": "sin_compromiso", "source": "gmail", "subject": "DRAIVER - Driver Pay 23/12", "ts": "2026-12-23T14:47:58+00:00"}
+{"action": "responder", "counterparty": "kavak", "detail": "ya abierto en T-186", "item_id": "1a2a1c43255d8793", "reason": "duplicado", "source": "gmail", "subject": "Re: Seguimiento Kavak x HappyRobot", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a208dfd7c9e3d", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Congreso Faconauto 2027", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a241ba5c187c8", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: Congreso Faconauto 2027", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a27295d31758d", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Draiver x Bolt – Fleet operations for autonomous mobility in Madrid", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a2b80ed51a2d8", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: Congreso Faconauto 2027", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a2c61b51d0948", "reason": "sin_compromiso", "source": "gmail", "subject": "[Data]  Yesterday Trip Source Creation", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "", "item_id": "1a2a316a84bfac3e", "reason": "sin_compromiso", "source": "gmail", "subject": "INVENTARIO DE UNIDADES FORD EN PATIO BARRAGÁN 23-12-2026", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "^\\s*updated invitation:", "item_id": "1a2a32a8f18f06ae", "reason": "meta", "source": "gmail", "subject": "Updated invitation: Daily Huddle - Ops MX @ Wed Dec 23, 2026 9:30am - 10am (CST) (Armando Flores)", "ts": "2026-12-23T14:47:58+00:00"}
+{"detail": "\\by si\\b", "item_id": "1bWERv9jqL-aQxK-K8DrWV7ynv_xFeOstrAXkmjcQJeQ", "reason": "exploratorio", "source": "drive", "subject": "Weekly Product & Ops Draiver Spain - 2026/12/22 16:58 CET - Notes by Gemini", "ts": "2026-12-23T14:47:58+00:00"}
