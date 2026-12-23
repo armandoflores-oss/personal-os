@@ -1,0 +1,67 @@
+Weekly Kavak / Draiver Leaders - 2026/12/22 11:00 CST - Notes by Gemini
+
+dic 22, 2026
+Invitados: Fede Ranero (fede.ranero@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com), josue.luevano@kavak.com, Gerardo Acosta (gerardo.acosta@kavak.com), Diego Diaz (diego.diaz@draiver.com), jose.reyes.r@kavak.com, Cristian Arizmendi (cristian.arizmendi@driverdo.com)
+Tachado en la lista: aristides.calvani@kavak.com
+
+Resumen
+Operaciones festivas y métricas anuales revisadas con desafíos de drivers y automatización financiera
+
+Operaciones festivas y demanda
+La operación de diciembre contempla jornadas de medio día mientras la demanda crece significativamente. El volumen de reservas superó expectativas previas impulsado por patrocinios comerciales vigentes.
+
+Desafíos logísticos regionales
+Monterrey enfrenta escasez de drivers y problemas operativos que afectaron el cumplimiento. La región sureste registró altas tasas de cancelación por fallas en el registro de traslados.
+
+Costos y automatización financiera
+Las fallas en un sistema incrementaron los gastos de gasolina durante las entregas. Se propuso automatizar la conciliación financiera mediante herramientas tecnológicas para prevenir fraudes operativos.
+
+Decisiones
+Acordada
+- Activación temporal de conductores externos: Se acordó explorar y activar de manera temporal a conductores de Lob para mitigar el déficit de personal en Monterrey y León.
+- Automatización de auditorías de gastos: Se acordó automatizar mediante Cloud la revisión de combustible y casetas para agilizar la conciliación y los pagos a conductores.
+
+Próximos pasos
+Julia Diaz
+- Activar 2 conductores de Love en Monterrey para reacomodar el volumen de autos en el nuevo almacén Toreo y en Fashion Drive mientras se reactiva la flota de Marketplace.
+- Implementar campañas de reclutamiento de conductores en León para asegurar al menos 5 conductores fijos antes de enero que cubran el traslado semanal promedio de 50 unidades con tareas de mantenimiento o HIP hacia Ciudad de México.
+- Continuar las auditorías de consumo de gasolina durante el resto de la semana revisando las transacciones hechas con tarjetas PEX en semanas anteriores para prevenir robos y controlar el desbloqueo y bloqueo de las mismas.
+- Revisar los criterios de auditoría de viajes de noviembre junto con Josue Vader Luevano Medina, Jose Luis Reyes Reyes y Armando Flores durante la tarde de hoy para definir las reglas específicas de revisión de combustible y casetas (como casetas no autorizadas en movimientos locales) y automatizar el filtrado con Claude.
+
+Josue Vader Luevano Medina
+- Corregir el traslado de unidades sin código QR en las operaciones de Mérida y Cancún para garantizar que los movimientos realizados por Juan Álvarez a talleres tercerizados tengan visibilidad completa en el sistema.
+- Revisar los criterios de auditoría de viajes de noviembre junto con Jose Luis Reyes Reyes, Julia Diaz y Armando Flores durante la tarde de hoy para definir las reglas específicas de revisión de combustible y casetas (como casetas no autorizadas en movimientos locales) y automatizar el filtrado con Claude.
+
+Jose Luis Reyes Reyes
+- Compartir la conciliación de noviembre con el equipo de Draiver durante la siguiente semana tras completar el rastreo manual de servicios derivado de la migración entre Olimpo y Databricks.
+- Revisar los criterios de auditoría de viajes de noviembre junto con Josue Vader Luevano Medina, Julia Diaz y Armando Flores durante la tarde de hoy para definir las reglas específicas de revisión de combustible y casetas (como casetas no autorizadas en movimientos locales) y automatizar el filtrado con Claude.
+
+Sin asignar
+- Confirmar la aprobación de octubre y generar el ticket por parte del equipo de Draiver para que Jose Luis Reyes Reyes pueda gestionar la PO correspondiente al mes de octubre.
+- Enviar la información necesaria a Gilberto del área de finanzas para habilitar la conciliación semanal y evitar retrasos de un mes en los pagos.
+- Involucrar a Gilberto y Marcelo en la automatización para evaluar qué procesos adicionales de revisión manual se pueden automatizar para el equipo.
+
+Armando Flores
+- Revisar los criterios de auditoría de viajes de noviembre junto con Josue Vader Luevano Medina, Jose Luis Reyes Reyes y Julia Diaz durante la tarde de hoy para definir las reglas específicas de revisión de combustible y casetas (como casetas no autorizadas en movimientos locales) y automatizar el filtrado con Claude.
+- Enviar un resumen de la reunión de revisión a Fede Ranero detallando los resultados de la sesión de la tarde y qué procesos de auditoría se lograron automatizar.
+
+Detalles
+Operaciones durante las festividades de diciembre: La operación de Kavak para los días 24 y 31 de diciembre contempla jornadas de medio día, con un estimado de dos a tres traslados por conductor. Josue Vader Luevano Medina señaló que el volumen del 31 de diciembre resulta relevante al superar la actividad de un domingo convencional.
+
+Volumen de reservas y patrocinios comerciales: La reducción en el costo de unidades y el patrocinio continuo con la NFL han impulsado la demanda de los clientes. Josue Vader Luevano Medina destacó que en Lerma 2 se reservaron 170 unidades entre sábado y domingo, superando por tres veces al centro inmediato con 50 reservas. Asimismo, las entregas interestatales registran 36 unidades en proceso, con 40 unidades disponibles en León y un volumen considerable en Monterrey.
+
+Métricas de desempeño y volumen anual de entregas: Julia Diaz informó que el volumen acumulado de enero a noviembre se ubica casi 20 puntos porcentuales arriba del año anterior, proyectando cerrar diciembre con más de 7,000 autos entregados. Semanalmente se registran más de 1,900 movimientos, representando un incremento del 10% en demanda frente a la semana previa y un 38% en comparación con 2025. El cumplimiento se mantiene superior al 65%, el dry run se ubica en el 1.2%, los cierres sin entrega por cambios de unidad alcanzan el 19% y los cancelados sin driver permanecen por debajo del 5%.
+
+Desafíos operativos y gestión de drivers en Monterrey: Monterrey enfrenta problemas de cumplimiento y escasez de drivers locales debido a limitaciones de espacio y al traslado de conductores hacia rutas interestatales. Ante la baja productividad, se retiró el modelo de ganancia garantizada, mientras Cristian Arizmendi realiza llamadas de seguimiento para indagar sobre la deserción. Para evitar la acumulación de inventario en los nuevos almacenes Toreo y Fashion Drive, Josue Vader Luevano Medina propuso activar temporalmente a dos drivers de Lob.
+
+Incidencias operativas y tasa de dry run en la región sureste: La región sureste registró el dry run más alto con un 34%, implicando que cuatro de cada diez traslados son cancelados. Josue Vader Luevano Medina explicó que Juan Álvarez traslada unidades a talleres tercerizados sin emitir el código QR correspondiente para Durand, derivando en problemas de disciplina operativa y pérdida de visibilidad de las unidades.
+
+Expansión regional y logística en León y Bajío: La región de León colabora con Grupo Ismo en TAS y proyecta un promedio de 50 unidades semanales para traslado a talleres. Josue Vader Luevano Medina advirtió sobre un retraso de 40 unidades pendientes por trasladar desde San Ángel hacia León, por lo que se implementarán campañas de reclutamiento para enero. Adicionalmente, se programó la apertura de los hubs en San Luis Potosí y Aguascalientes para el mes de enero, evaluando la reubicación de drivers entre estos estados.
+
+Impacto en costos de gasolina por fallas en Efectivale: Julia Diaz reportó un incremento en el costo por entrega de 380-390 pesos a aproximadamente 500 pesos en diciembre, ocasionado por una falla en el sistema de Efectivale que obligó a utilizar la herramienta Apex de Driver, triplicando el gasto en gasolina local y foránea. Debido a esta situación, Armando Flores y Julia Diaz intensificaron las revisiones y suspensiones relacionadas con investigaciones por robo de combustible.
+
+Costos de transporte e incremento estacional: El costo por milla se ha mantenido controlado entre 14.4 y 16, pero los gastos de transporte y Uber aumentaron la semana anterior debido a rutas foráneas hacia Chihuahua y Sinaloa, así como al incremento estacional en los precios de vuelos y autobuses.
+
+Factores de escasez de drivers en el mercado laboral: Josue Vader Luevano Medina y Armando Flores concluyeron que la escasez de drivers no responde a factores económicos dada la competitividad de las pagas, sino a hábitos, costumbres o la competencia generada por empleos temporales de última milla ofrecidos por Amazon y Mercado Libre durante la temporada alta.
+
+Automatización de conciliaciones financieras y auditorías con Cloud: Jose Luis Reyes Reyes expuso retrasos en la conciliación de noviembre derivados de la migración de datos entre Olimpo y Databricks, además del rastreo manual de servicios no vinculados en la plataforma. Para agilizar la revisión manual de combustible y casetas que realiza Jose Luis Reyes Reyes con el fin de prevenir fraudes, Armando Flores propuso automatizar el proceso mediante la herramienta Cloud en un tiempo estimado de cinco minutos. Se acordó una reunión vespertina entre Jose Luis Reyes Reyes, Armando Flores y Josue Vader Luevano Medina para definir los parámetros específicos de auditoría y configurar la automatización, comprometiéndose a enviar un resumen de los resultados a Fede Ranero.

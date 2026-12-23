@@ -1,0 +1,57 @@
+Weekly Product & Ops Draiver Spain - 2026/12/22 16:58 CET - Notes by Gemini
+[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
+
+dic 22, 2026
+Invitados: Artur Morais (artur.morais@draiver.com), Gerardo Cabanas (gerardo.cabanas@draiver.com), Daniel Escribano (daniel.escribano@draiver.com), Fede Ranero (fede.ranero@draiver.com), Armando Flores (armando.flores@draiver.com), Rafael Pagliuso De Andrade (rafael.andrade@draiver.com), Nicolas Ariza (nicolas.ariza@draiver.com)
+Tachados en la lista: Paloma Calderon, Kevin Burke, Nicolas Ariza (nicolas.ariza@kavak.com)
+
+Resumen
+Expansión europea evaluada mediante análisis legal, con estrategia de transporte y patrocinio congresual debatidas.
+
+Movimiento de Vehículos en Europa
+Clientes en España consultan sobre recogida de vehículos en Francia y Alemania. La operativa resulta viable analizando aspectos legales y de seguros.
+
+Estrategia y Patrocinio Faconauto
+Analizan costos para patrocinar el congreso Faconauto en Madrid mediante una charla. Descartan estands pequeños por considerarlos contrarios a la imagen corporativa.
+
+Suspensión de Integración Técnica
+La integración técnica con Clicars queda pausada hasta enero por escasez de recursos. Evaluarán un plan alternativo con cargas manuales al Command Center.
+
+Decisiones
+Acordada
+- Plan de expansión operativa en Francia y Alemania: Se acordó preparar la expansión de operaciones hacia Francia y Alemania contemplando un plazo de implantación de 8 semanas tras las reuniones previstas.
+- Patrocinio y participación en Faconauto: Se aprobó aceptar la opción de patrocinio en Faconauto por 3500 euros con 4 pases y gestionar un espacio para impartir una presentación.
+
+Próximos pasos
+Rafael Pagliuso De Andrade
+- Recuperar el estudio previo de Uber sobre requisitos laborales y operativos en Francia, Alemania, Austria e Inglaterra para evaluar la viabilidad de activar conductores en esos mercados.
+- Cotizar los costos legales y de registro con bufetes locales para establecer entidades legales en Francia y Alemania con miras a la operación potencial con FTL.
+
+Armando Flores
+- Recopilar información operativa con FTL sobre la clase de vehículos y si son unidades nuevas o usadas antes de la reunión presencial del 19 y 20 de enero para definir los requisitos regulatorios en Alemania y Francia.
+- Recopilar presentaciones previas con Aline sobre los pitches realizados anteriormente para preparar una posible propuesta de workshop en el congreso Faconauto.
+- Revisar el deck de presentación de Kavak y Draiver enviado por correo electrónico por Gerardo Cabanas y confirmar al terminar la llamada si es adecuado o requiere más información para compartirlo con Facon Auto.
+
+Fede Ranero
+- Verificar disponibilidad de agenda para los días 3 y 4 de febrero con el fin de asistir y presentar un posible workshop en el congreso Faconauto en Madrid.
+
+Gerardo Cabanas
+- Confirmar interés en el workshop de Faconauto con la organización del congreso en Madrid tras validar la disponibilidad interna del equipo.
+- Confirmar formalmente la participación en el evento de Facon Auto tras recibir la aprobación de Fede Ranero y el presupuesto previamente validado por Nicolas Ariza.
+
+Sin asignar
+- Consultar cobertura de seguro con Sentiel para verificar si la póliza actual cubre traslados de vehículos recogidos fuera de España, como en Francia, con conductores españoles.
+- Retomar la conversación con el equipo técnico de Clicars en enero para obtener más información sobre la integración con su producto in-house Eactory y evaluar un plan B para cargar los movimientos en Command Center si no es posible conectar vía API.
+
+Detalles
+Movimiento de Vehículos y Oportunidad en Europa: Artur Morais plantea que algunos clientes en España preguntan sobre la posibilidad de recoger coches en Francia. Rafael Pagliuso De Andrade indica que los conductores saliendo desde España no presentan problemas iniciales, pero registrar conductores de otros países requiere un análisis de riesgo y estudios legales. Daniel Escribano señala que expandir la operación al resto de Europa es necesario para crecer, aprovechando contactos como los de BCA en Alemania y Francia. Artur Morais y Armando Flores resumen que la operativa regular con clientes de España trayendo coches del extranjero es viable, debiendo revisar los aspectos legales y de seguros.
+
+Expansión de Operaciones y Volumen con FTL en Francia y Alemania: Armando Flores detalla que en enero mantendrá una reunión con FTL para discutir un volumen de entre 4,000 y 5,000 coches al año en Alemania y Francia mediante transporte rodado. Rafael Pagliuso De Andrade explica que establecer una entidad legal y las autorizaciones específicas por país toma 8 semanas, lo cual resulta necesario para el pago local de IVA y de los salarios de los conductores. Daniel Escribano acota que el ticket medio histórico en un periodo previo de Dimi se situaba en 122 euros, mientras que Armando Flores estima un ticket de alrededor de 200 euros para esta oportunidad. Rafael Pagliuso De Andrade calcula que el costo de contratar un bufete de abogados local para la apertura de la entidad estará entre 10,000 y 25,000 euros con tasas incluidas. Daniel Escribano advierte que capturar conductores desde cero en dichos países toma entre uno y tres meses, mencionando a High Flow como una empresa presente en Francia y Alemania. Armando Flores acuerda llevar una perspectiva de factibilidad de 8 semanas para un posible piloto a la reunión de enero con FTL.
+
+Desarrollo de Producto y Modelo de Precios para Transporte Rodado: Artur Morais comparte que ha comunicado al equipo técnico las especificaciones de producto para el transporte rodado y la creación de reglas individualizadas por cliente en una herramienta independiente. Adicionalmente, Artur Morais propone definir el modelo de tarificación, sugiriendo un cobro por consultas generadas o una tarifa fija mensual por el acceso a la herramienta. Armando Flores señala que el punto de partida para fijar el precio debe basarse en el dinero ahorrado a los clientes.
+
+Análisis de Estrategia de IA y Agentes de Voz: Armando Flores y Fede Ranero discuten la conveniencia de cotizar soluciones de robots y agentes de voz para comprender los métodos de venta, cotización y contratos de la competencia. Armando Flores explica que se busca examinar cómo cobran los competidores y cómo agregan valor en este servicio.
+
+Patrocinio y Participación en el Congreso Faconauto: Gerardo Cabanas informa sobre la oferta de patrocinio para el congreso Faconauto en Madrid, la cual tiene un costo de 3,500 euros e incluye cuatro pases individuales y la colocación del logotipo como patrocinador. Gerardo Cabanas y Daniel Escribano debaten sobre la opción de contar con un estand físico, descartando los estands pequeños al fondo por considerarlos poco efectivos y contrarios a la imagen corporativa. Gerardo Cabanas propone enfocar la participación en impartir una charla o taller y enviar un documento de presentación de Draiver y Kabak, contando con la aprobación presupuestaria de Nicolás. Fede Ranero es considerado por el equipo como candidato idóneo para liderar la presentación del taller durante los días 3 y 4 de febrero en Madrid.
+
+Suspensión Temporal de la Integración Técnica con Clicars: Artur Morais comunica que la integración técnica con Clicars queda en pausa hasta el mes de enero debido a la escasez de recursos técnicos de la contraparte para desarrollar conexiones mediante API. Artur Morais añade que, en caso de que la integración directa no prospere, evaluarán un plan alternativo que permita subir los movimientos mediante cargas manuales al Command Center.

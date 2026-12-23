@@ -1,0 +1,76 @@
+Diaria Spain Launch - 2026/12/22 08:29 CST - Notes by Gemini
+[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
+
+dic 22, 2026
+Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
+
+Resumen
+Problemas técnicos y logísticos evaluados con estrategias comerciales reorientadas hacia el transporte rodado y expansión financiera.
+
+Incidencias técnicas y contratación
+Fallos en la API de matrículas motivaron ajustes de precios en viajes pendientes mientras evaluaban candidaturas de personal. La evaluación de tecnología externa sirvió como benchmarking para optimizar procesos internos.
+
+Estrategia comercial y ferias
+La estrategia comercial priorizó el transporte rodado ante la lentitud en acuerdos corporativos y analizaron los costos de patrocinio en ferias sectoriales. Desarrollaron una interfaz simplificada para solucionar problemas en Command Center.
+
+Operaciones internacionales y finanzas
+Crecimiento operativo reportado en México y Brasil mientras preparaban el cierre financiero de diciembre y prefacturas. Discutieron la necesidad de adquirir una nueva tarjeta de gastos operativos para la gestión de ferris.
+
+Decisiones
+Requiere más debate
+- Evaluación del patrocinio y la presencia en Faconauto: Se debatió la contratación del patrocinio plata y la instalación de un estand en la feria Faconauto, quedando pendiente de la reconfiguración y negociación general.
+- Desarrollo de una interfaz simplificada para clientes: Se planteó el diseño de una interfaz y plataforma más práctica para mejorar la experiencia de los gestores logísticos, pendiente de presentación y validación final.
+- Incorporación de un sistema de consolidación de facturación: Se exploró la creación de un sistema de gestión de facturación unificada para los proveedores dentro del modelo SaaS, quedando sujeto a una revisión posterior.
+Acordada
+- Modificación de la estrategia comercial hacia el transporte rodado: Se acordó priorizar el transporte rodado con empresas medianas en paralelo a las negociaciones de grandes acuerdos corporativos.
+
+Próximos pasos
+Artur Morais
+- Incluir las matrículas correctamente para los dos viajes de ida y vuelta en el mismo plan para que el conductor y el artefacto de control puedan visualizarlas adecuadamente.
+- Revisar las opciones de vuelo hacia Bellege a través de Ámsterdam para evaluar si coincide en el mismo itinerario que Armando Flores.
+- Dar seguimiento por correo a Cristina para solicitarle respuesta sobre el pago de las facturas pendientes de noviembre de Silsa antes del cierre de diciembre.
+- Enviar una prefactura a Hartman y a Silsa para obtener su aprobación y tener listos los números de diciembre a más tardar el 4 de enero junto con el equipo de finanzas de Gilberto y Michael.
+
+Daniel Escribano
+- Subir el precio del viaje pendiente de Hartman programado para el día 28 si para el jueves de Nochebuena aún no ha sido reservado debido a la distancia y tráfico en Madrid.
+- Volver a hablar con Lucía para dar seguimiento a su desempeño tras haber tenido dos días muy productivos en el cierre del mes.
+- Contar los detalles de la llamada de Enrique de Flobi a Armando Flores en una conversación posterior.
+- Presentar la nueva interfaz de plataforma a Armando Flores y Artur Morais una vez que esté terminada junto con ideas para hacer más atractivo el modelo SAS y su facturación para empresas medianas.
+- Preparar la propuesta de facturación consolidada junto con otras mejoras prácticas para incluir en el SaaS durante el fin de semana o días festivos y mostrarla a Artur Morais y Armando Flores en unos días.
+
+Armando Flores
+- Enviar el resumen de fechas e información de vuelos para el viaje de ida y vuelta a Bellege a Artur Morais para que pueda evaluar coordinar el trayecto.
+- Buscar hoteles en Bellege para el alojamiento durante los días de las sesiones de trabajo.
+- Coordinar un encuentro en Madrid con Daniel Escribano durante la semana en que su familia visite la ciudad para ver escuelas.
+- Visitar al cliente Kavak en México para atender los pendientes operativos y de cobranza que tienen actualmente.
+
+Sin asignar
+- Negociar la participación y patrocinio en Faconauto evaluando el patrocinio plata de 3500 € con 4 pases o la instalación de un stand pequeño para la feria de febrero.
+- Impulsar la venta de transporte rodado en paralelo con empresas medianas y grandes como BCA y Flexicar mientras maduran los acuerdos tecnológicos a gran escala, incluyendo la apertura operativa en Francia y Alemania.
+- Evaluar la operación y estructura comercial de Happy Robot para realizar un benchmarking de cómo mapean, cotizan y generan propuestas de agentes de IA en comparación con el desarrollo interno.
+- Gestionar una tarjeta operativa de gastos en España a mediano o largo plazo para cubrir la compra de ferris, vuelos y hoteles de los conductores cuando escale el volumen en temporada alta sin exceder el límite de 2,000 euros de la tarjeta actual.
+
+Detalles
+Problemas con la API de matrículas y gestión de viajes pendientes: Daniel Escribano e Artur Morais discuten fallos frecuentes en la decodificación de matrículas mediante la API de un proveedor externo en España. Artur Morais envió un correo al proveedor, el cual respondió que se trata de problemas de confiabilidad en los recursos y que están implementando mejoras, aunque sin una solución inmediata. Adicionalmente, Artur Morais señala que el único viaje pendiente es el de Hartman programado para el 28, el cual no se reserva debido a su corta retribución económica y larga duración por el tráfico de Madrid. Daniel Escribano decide que, si el viaje no se reserva para la noche del jueves, subirá el precio, asumiendo que actualmente se opera con pérdidas frente a Hartman.
+
+Proceso de contratación y rendimiento del personal: Armando Flores comenta las dificultades para compaginar rutinas debido a las vacaciones infantiles y problemas de sueño. Armando Flores contactó a Jackie, quien está de vacaciones pero propuso una candidata adicional para contratación, acordando evaluar a esta nueva persona mientras se prepara el expediente de la candidata previa. Daniel Escribano señala que esta candidata resulta adecuada para agilizar el proceso ante la demora y la falta de más entrevistas a corto plazo. Asimismo, Daniel Escribano informa que Lucía registra dos días muy productivos, superando el rendimiento del resto del mes.
+
+Evaluación del proyecto Happy Robot y benchmarking competitivo: Armando Flores relata una llamada con Enrique de Flobi y explica que Cabac realiza un hackatón con la universidad francesa de procedencia de Nico utilizando Happy Robot para operaciones, ventas, mapeo y contratos. Armando Flores sugiere utilizar esta tecnología como benchmarking y competencia sana para el equipo de Tiago y Kevin, evaluando la rapidez y eficiencia de soluciones externas frente al desarrollo interno. Artur Morais y Armando Flores coinciden en que el intercambio de información y tener alternativas externas permite medir costos, velocidad de implementación y obtener insights para el desarrollo interno.
+
+Logística de viajes a Billund y planificación de eventos: Armando Flores y Artur Morais coordinan los vuelos y la reserva de hoteles para un viaje laboral a Billund, Dinamarca, programado para los días martes y miércoles. Armando Flores detalla que su itinerario incluye un desplazamiento prolongado desde México el domingo y un vuelo de regreso el jueves a las seis de la mañana, sin tiempo libre disponible para actividades turísticas. Asimismo, se mencionan las fechas de la feria Faconauto para la primera semana de febrero, donde Armando Flores asistirá toda la semana.
+
+Costos y estrategia de presencia en Faconauto: Daniel Escribano y Armando Flores analizan los elevados costos de la feria Faconauto, señalando que las entradas individuales ascienden a 950 euros y el patrocinio plata cuesta 3,500 euros incluyendo cuatro pases y una opción de presentación. Armando Flores y Daniel Escribano coinciden en que el patrocinio plata o la instalación de un stand pequeño resultan convenientes para la imagen de marca y la captación de contactos en los primeros años, a pesar de que la asistencia general ha disminuido por los precios. Por otro lado, Armando Flores comenta que la negociación con clientes grandes como Clickars y Flexicar se ralentiza debido a la intervención de comités y procesos internos.
+
+Modificación de la estrategia comercial hacia el transporte rodado: Daniel Escribano y Armando Flores concluyen que, ante la lentitud en cerrar acuerdos corporativos a gran escala con empresas como HR o Clickars, la estrategia óptima consiste en priorizar de forma paralela el transporte rodado. Daniel Escribano expone el caso práctico con HR, donde el transporte rodado estaba avanzado con la gestora logística pero se frenó al intentar ofrecer una solución global. Armando Flores señala que con clientes como FTL y BCA se ha optado por enfocar la relación hacia los transportes rodados en Alemania y Francia mientras se evalúa la eficiencia mediante el planeador de camiones operado por Artur Morais. Además, se proyecta la contratación de personal bilingüe en España para operar estos servicios internacionales de manera económica.
+
+Desarrollo de una interfaz simplificada para solucionar problemas en Command Center: Daniel Escribano manifiesta su preocupación por las quejas recurrentes de varios clientes y conductores, como Lucía, Yomobo y Hartman, respecto a la falta de practicidad y problemas de acceso en Command Center. Daniel Escribano anuncia que está desarrollando de manera independiente una interfaz simplificada basada en API para mejorar la primera toma de contacto y la experiencia del cliente. Una vez terminada, Daniel Escribano planea mostrar la propuesta al equipo para evaluar su implementación con la colaboración técnica de Artur Morais.
+
+Propuesta de optimización del SAS mediante consolidación de facturación: Daniel Escribano propone una estrategia para incrementar el atractivo del modelo SAS para empresas medianas con múltiples proveedores de transporte. La propuesta consiste en implementar un sistema de facturación centralizado donde la compañía paga directamente a los proveedores de los clientes y genera una factura única con todos los movimientos consolidados. Artur Morais y Armando Flores analizan la idea en relación con los servicios de backoffice existentes, acordando evaluar su viabilidad para simplificar la gestión contable y justificar un cobro fijo.
+
+Actualización operativa en México y Brasil y seguimiento de cobros: Armando Flores informa que el negocio en México presenta un alto volumen operativo, destacando incrementos en clientes como Tesla, Ford y Cabac, y proyecta un crecimiento favorable para el cierre de año. Artur Morais añade que en Brasil se prevé superar por primera vez un millón de dólares en facturación. Armando Flores explica que priorizar el volumen con Cabac, a pesar de ser un cliente difícil y con problemas de flujo de caja y cobranza, permite expandir la base de conductores a otras ciudades. Finalmente, Artur Morais y Daniel Escribano revisan las facturas pendientes de noviembre con Cristina Silta y Silsa, acordando dar respuesta y seguimiento inmediato.
+
+Cierre Financiero de Diciembre y Prefacturas: Artur Morais indica que el equipo de finanzas de Gilberto y Michael se alinea para tener los números de diciembre listos a más tardar el 4 de enero. Asimismo, Artur Morais planea enviar prefacturas a Hartman y Sirsa para su aprobación. Daniel Escribano señala que no pudo conectarse a una reunión anterior por tener una entrevista y una reunión, pero ha entregado la información solicitada. Finalmente, Artur Morais menciona la intención de unificar toda el área de finanzas de cara al próximo año.
+
+Límite de la Tarjeta de Gastos y Gestión de Ferris: Daniel Escribano plantea a Armando Flores la necesidad futura de poseer una tarjeta de gastos española para contratar los ferris de los conductores cuando aumente el volumen de operaciones. Armando Flores consulta sobre el funcionamiento de la tarjeta facilitada por Nico, confirmando Daniel Escribano que funciona pero posee un límite de 2,000 euros mensuales. Daniel Escribano advierte el riesgo de superar dicho límite ante un incremento repentino de transportes, considerando que en ese importe se cargan los cobros de WATI y los gastos de ferris, además de posibles vuelos o hoteles solicitados por Artur Morais. Daniel Escribano explica que busca personalmente los billetes más económicos de ferris en temporada baja y alta para mantener el margen de ganancia, pero le preocupa la falta de liquidez operativa rápida en temporada alta.
+
+Estructura Operativa de Tarjetas y Planificación a Largo Plazo: Artur Morais sugiere mantener la tarjeta actual de Daniel Escribano para fines administrativos y adquirir otra tarjeta de carácter operativo para el equipo local, similar a la utilizada con HAMP en Estados Unidos. Daniel Escribano aclara que esta propuesta se plantea a mediano y largo plazo sin urgencia inmediata, aunque subraya la importancia de tenerla en cuenta. Armando Flores coincide en que se necesitará la tarjeta obligatoriamente, y Daniel Escribano añade que Pablo podría solicitar posteriormente la justificación de estos gastos de otra manera debido a la facturación.

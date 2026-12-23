@@ -1,0 +1,52 @@
+Diaria Spain Launch - 2026/12/23 08:34 CST - Notes by Gemini
+[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
+
+dic 23, 2026
+Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
+
+Resumen
+Revisión fiscal mexicana analizada y estrategia comercial debatida, con expansión europea propuesta
+
+Problema fiscal y contratación
+Un problema de impuestos en México impidió deducir pagos a conductores, requiriendo justificación para 1.000.000 de dólares en utilidad. Se indicó además la necesidad de impulsar la vacante del SDR y revisar candidatos.
+
+Operativa y métricas
+Se abordaron los pagos pendientes a conductores y la gestión de transportes previos a las festividades. Las métricas de servicio mostraron preocupación por la falta de ingresos reales de ciertos contactos.
+
+Estrategia y expansión
+Se discutió la rentabilidad a corto plazo y la contratación de un perfil comercial. Finalmente, se analizaron oportunidades de expansión en Alemania y Francia con recursos limitados.
+
+Decisiones
+Acordada
+- Estrategia de captación de clientes comerciales: Se acordó equilibrar la estrategia de captación combinando las grandes cuentas corporativas con el impulso al transporte rodado a corto plazo.
+
+Próximos pasos
+Armando Flores
+- Consultar el estatus de los candidatos para SDR durante la llamada de las 12 con Rafa para verificar si ya existen perfiles disponibles.
+
+Daniel Escribano
+- Revisar los pagos a conductores e incentivos de Lucía durante la junta de recursos humanos de las 4 con Pablo, considerando un 50% en los incentivos por no alcanzar el objetivo y poniendo en copia a Armando Flores en los correos.
+- Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes de las festividades o para el lunes 28 a raíz de la solicitud de Lucía.
+- Supervisar los 2 transportes largos programados para mañana con el fin de asegurar la asistencia en carretera y verificar que los pagos a conductores queden listos antes de las fiestas.
+- Presentar la propuesta del marketplace global de transportes a Armando Flores al finalizar la siguiente reunión para evaluar su viabilidad junto a operadores como Otoki, Floby, Driver Flow y Rodit.
+
+Detalles
+Problema fiscal de pagos a conductores en México: Armando Flores informó que un problema de impuestos en México impidió hacer deducibles los pagos a conductores, generando un millón de dólares en utilidad que requiere justificación. El equipo acordó continuar gestionando este asunto que se encuentra próximo a resolverse.
+
+Contratación de personal y seguimiento de candidatos: Armando Flores indicó que si se cuenta con otro candidato, se debe enviar rápidamente y preparar la oferta en paralelo. Daniel Escribano señaló la necesidad de impulsar la vacante del SDR y revisar el estatus de los candidatos con Rafa.
+
+Reunión de recursos humanos sobre pagos a conductores e incentivos: Daniel Escribano mencionó la junta programada a las 4 con recursos humanos y Pablo para abordar los pagos a conductores que no se han contestado ni realizado, considerando que las festividades de Nochebuena y Navidad trasladan los plazos hasta el lunes. Daniel Escribano también indicó que incluirá a Armando Flores en copia en los correos sobre los incentivos de Lucía, los cuales corresponden al 50% al no haberse alcanzado el objetivo.
+
+Solicitud de anticipo de nómina y marco legal: Daniel Escribano comentó que Lucía solicitó un anticipo de nómina, ante lo cual respondió que no son viables los anticipos, pero coordinará con recursos humanos para que la nómina del lunes 28 pueda quedar preparada con antelación. Daniel Escribano explicó que en España los anticipos de salario son obligatorios por ley según el artículo 29.1 del Estatuto de los Trabajadores, limitados al salario ya devengado del mes en curso. Daniel Escribano añadió que, dado el plazo legal de setenta y dos horas y la proximidad de la fecha de cobro habitual, la situación está controlada sin mayores inconvenientes.
+
+Gestión de transportes previos a las festividades: Daniel Escribano señaló que está pendiente de los transportes programados, indicando que los de la jornada han salido todos y solo quedan un par de transportes largos para los cuales supervisará la asistencia.
+
+Incidencia con el proveedor de matrículas y asistencia en carretera: Daniel Escribano reportó fallas continuas con el proveedor de matrículas al no volcar la información, lo cual generó preocupación ante una asistencia en carretera ocurrida por la mañana. Daniel Escribano destacó la intervención de Artur, quien realizó el registro manual a tiempo, logrando solucionar el problema de arranque de un vehículo en la campa. Adicionalmente, Daniel Escribano mencionó que sigue pendiente una respuesta sobre un incidente con una autocaravana en el norte, posiblemente debido a las vacaciones del personal.
+
+Revisión de métricas de servicio y análisis de clientes: Daniel Escribano indicó que añadió las barras a la revisión de servicio, organizadas por grupos, facturación, márgenes y tipos de tarifas mediante un gráfico de tarta. Daniel Escribano y Armando Flores revisaron los datos del mes en curso, analizando el rendimiento de clientes como Movo, Silsa y Clicars, donde Daniel Escribano expresó su preocupación por la falta de ingresos reales procedentes de los contactos gestionados por Gerardo.
+
+Estrategia de rentabilidad a corto plazo y contratación de perfil comercial: Daniel Escribano manifestó su objetivo de priorizar la rentabilidad a corto plazo mediante la contratación de un perfil comercial de tipo Hunter, calculando los costes mensuales del equipo para alcanzar la rentabilidad lo antes posible. Armando Flores comentó que en los primeros tres meses no se exige dicha rentabilidad inmediata y señaló que los tratos corporativos gestionados a nivel de CEO por Gerardo requieren tiempo de negociación en los procesos de licitación.
+
+Expansión europea y competencia en el sector de transporte: Daniel Escribano y Armando Flores analizaron las oportunidades de abrir operaciones en Alemania y Francia con recursos limitados, lo cual facilitaría captar empresas de alquiler de vehículos que realizan transporte europeo y reduciría la competencia frente a actores como Dimy, High Flow, Otoki, Floby, Driver Flow y Rodit. Daniel Escribano mencionó que Enrique indicó que Floby está abriendo mercado en Alemania.
+
+Propuesta de creación de un portal global de transporte: Daniel Escribano propuso la creación de un portal o mercado global donde operadores como Otoki, Floby, Driver Flow y Rodit puedan publicitar sus transportes, permitiendo que los conductores accedan a las ofertas de todos los participantes y agilicen la asignación en pocos minutos. Daniel Escribano sugirió que este espacio centralizado podría cobrar una comisión reducida por transporte y reducir el personal operativo necesario para la asignación. Armando Flores acordó continuar la conversación sobre esta propuesta tras finalizar la llamada.

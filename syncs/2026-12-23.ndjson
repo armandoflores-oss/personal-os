@@ -3,3 +3,5 @@
 {"creados": [], "leg": "inbound", "source": "drive", "suprimidos": [{"detail": "\\by si\\b", "item_id": "1bWERv9jqL-aQxK-K8DrWV7ynv_xFeOstrAXkmjcQJeQ", "reason": "exploratorio", "source": "drive", "subject": "Weekly Product & Ops Draiver Spain - 2026/12/22 16:58 CET - Notes by Gemini", "ts": "2026-12-23T14:47:58+00:00"}], "tope_alcanzado": 0, "ts": "2026-12-23T14:47:58+00:00", "vistos": 1, "watermark": "2026-12-23T08:35:49Z", "ya_vistos": 0}
 {"casi": [{"asunto": "Fwd: TIP AUTO AUTORIZACION 182355 TESLA MODEL Y SERIE LRWYGDEF2SC672370", "code": "T-152", "token": "tesla"}], "cerrados": [], "leg": "outbound", "revisados": 11, "ts": "2026-12-23T14:47:58+00:00"}
 {"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-23T14:48:00+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-23T14:48:04+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "brief-personal-os", "ts": "2026-12-23T15:09:07+00:00"}

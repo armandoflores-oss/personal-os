@@ -1,0 +1,52 @@
+How to improve closing process for revenue - Mexico - 2026/12/22 16:31 GMT-03:00 - Notes by Gemini (Spanish)
+[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
+
+dic 22, 2026
+Invitados: Gilberto Beledeli (gilberto.beledeli@draiver.com), Julia Diaz (julia.diaz@draiver.com), Marcelo Trevino (marcelo.trevino@driverdo.com), Cristhian Herrera (cristhian.herrera@draiver.com), Armando Flores (armando.flores@driverdo.com)
+
+Resumen
+Evaluación del proceso de cierre mensual con propuestas de presierre y automatización de tarifas para enero
+
+Optimización del cierre mensual
+El proceso de cierre mensual enfrenta demoras por la validación de Televía y la confirmación internacional. Se propuso emitir un presierre con montos validados para agilizar la facturación global.
+
+Automatización mediante tarifas
+La implementación de campos de tarifa en Salesforce permitirá cotizar desde el origen para cuentas seleccionadas. Esto reducirá el cálculo manual de costos aunque se mantendrán revisiones de rentabilidad.
+
+Cronograma y transición operativa
+Se fijó el 6 de enero como límite operativo para el cierre, optimizando la coordinación con el proveedor Cambo. Para diciembre se mantendrá el proceso manual habitual.
+
+Decisiones
+Acordada
+- Emisión de factura con monto total de Zapata: Se acordó facturar la cuenta de Zapata utilizando el monto total validado antes de tener el desglose detallado por agencia.
+- Ejecución semanal del script de Televía: Se decidió correr el script de Televía de forma semanal para prevenir retrasos al cierre del mes.
+- Configuración inicial limpia de cuentas en enero: Se acordó implementar una configuración limpia desde el origen para las cuentas principales a partir del 1 de enero.
+
+Próximos pasos
+Marcelo Trevino
+- Consultar a Paloma sobre los rate fields para confirmar si ya están habilitados en el sistema y agilizar el cálculo de la cifra final por viaje o unidad.
+- Compartir el calendario de cierre con el equipo para establecer las fechas límite de facturación correspondientes al tercer día hábil del mes.
+
+Julia Diaz
+- Solicitar a Cris un precierre de Zapata para obtener el monto total consolidado a tiempo y permitir que Marcelo facture antes de tener el desglose por agencia.
+- Revisar la conciliación de gastos de RAMP en la cuenta de Element para verificar que toda la información coincida con NetSuite y Salesforce sin fugas de dinero.
+- Coordinar el envío de información de cierre con su equipo durante los primeros 3 días hábiles del mes para que finanzas pueda facturar a tiempo.
+
+Cristhian Herrera
+- Confirmar el calendario de cierre de enero con Kavak para validar la fecha exacta correspondiente al tercer y quinto día hábil considerando los días inhábiles.
+- Gestionar el flujo de facturación con Cambo para establecer un repositorio compartido y asegurar que devuelvan las facturas emitidas el día 5 tras recibir la información el día 3.
+
+Armando Flores
+- Configurar las cuentas con precios reales de origen junto con Kevin, Paloma y Julia para implementar la nueva configuración limpia a partir del 1 de enero.
+- Revisar los conceptos pendientes de Kavak relacionados con combustible y casetas antes de la fecha estimada por el cliente para acelerar el cierre.
+
+Detalles
+Proceso de Cierre de Fin de Mes y Mejoras de Eficiencia: Gilberto Beledeli convocó a la reunión con el fin de evaluar y optimizar el proceso de cierre mensual para las informaciones que deben recibir de Julia Diaz, especialmente considerando la presión adicional por el cierre de año y la necesidad de asegurar números correctos con mayor rapidez. Marcelo Trevino señaló que, aunque los últimos meses el proceso ha mejorado, el factor que más suele demorar es el sistema de Televía debido a que faltaban elementos de pago de algunas casetas, requiriendo esperar de dos a tres días para finalizar el script con el apoyo de Moa y otros colaboradores. Adicionalmente, Marcelo Trevino indicó que el principal retraso radica en que Brasil y México confirmen que ya se puede facturar y cerrar, reconociendo el gran esfuerzo operativo que hay detrás de esa validación. Julia Diaz comentó que busca verificar si la información en RAMP coincide perfectamente con NetSuite sin que existan fugas de dinero por viajes, vuelos o autobuses que no se hayan subido a Salesforce. Para optimizar los tiempos, Marcelo Trevino propuso que Cristhian Herrera o el equipo de finanzas puedan emitir un presierre con el monto total validado de cuentas complejas como Zapata, permitiendo facturar y cerrar el mes a pesar de que el reporte detallado por agencia se entregue uno o dos días después.
+
+Optimización en Cuentas Complejas como Zapata y Cabac: Marcelo Trevino explicó que en cuentas como Zapata el proceso es tardado porque requiere una conciliación manual para desglosar qué cantidad se carga a cada una de las 15 o 20 agencias, por lo que tener el monto global de 500,000 pesos validado previamente permitiría avanzar con la facturación y el registro en Salesforce y NetSuite. Cristhian Herrera enfatizó que es indispensable contar con un soporte suficientemente sólido y libre de disputas para ese monto total, de modo que no se genere la necesidad constante de ajustar las ventas con posterioridad. Julia Diaz detalló que actualmente está corriendo el script de Televía de manera semanal para evitar que la carga acumulada de todo el mes demore el cierre, y mencionó que Cabac presentará un incremento de facturación de aproximadamente un 20% superior a los meses anteriores debido a la compra de gasolina y viajes interestatales. Marcelo Trevino y Julia Diaz coincidieron en que, a nivel macro, teniendo controlados los rubros de combustible y casetas, las cuentas más complejas seguirán siendo Zapata y Cabac.
+
+Implementación de Rate Fields y Automatización de Origen: Marcelo Trevino y Julia Diaz discutieron el impacto positivo que tendrá la implementación del campo de tarifa en Salesforce, ya que para cuentas pequeñas como subasta, Cemex, AMD y Tesla se podrá cotizar el precio desde el principio, permitiendo que al crear el viaje el Account Manager asigne un monto fijo que se trasladará automáticamente a Salesforce sin depender exclusivamente de los gastos posteriores. Marcelo Trevino destacó que este campo de tarifa eliminará varios dolores de cabeza en el cálculo del costo final por unidad o viaje, aunque se mantendrá la revisión de gastos para medir la rentabilidad de cada cuenta. Armando Flores añadió que, mediante las reuniones previstas con Kevin y Paloma, se configurarán las cuentas para que tomen los precios reales desde el origen de su creación, lo que evitará que el equipo tenga que revisar manualmente el precio de cada línea de transporte. Armando Flores advirtió que el proceso manual actual no es sostenible y que, a pesar de los ajustes, persisten riesgos de errores humanos o de operadores debido a la falta de un sistema estricto de auditoría de gastos en México.
+
+Cronograma, Hitos y Exigencias de Cierre para Enero: Cristhian Herrera planteó la necesidad de adoptar un calendario estricto en el que el tercer día hábil del mes sea el límite absoluto para registrar todas las ventas con costo, otorgando así los días restantes para auditorías y registros contables. Julia Diaz cuestionó esta directriz argumentando que la operación continúa en paralelo y que solicitar el cierre total en el tercer día hábil recarga drásticamente la operación en comparación con el estándar habitual de cinco días hábiles. Gilberto Beledeli sugirió que, a largo plazo, se podría evaluar la realización de un corte parcial de facturación hacia el día 25 del mes para facilitar el cierre definitivo al concluir el periodo. No obstante, para el mes de enero, el equipo acordó presionar a las áreas operativas para enviar la información lo antes posible, estimando que el tercer día hábil corresponderá al 6 de enero debido a los días inhábiles de inicio de año.
+
+Coordinación Externa con Proveedores y Compromisos de Facturación: Armando Flores expresó su preocupación en torno a la fase posterior al cierre financiero, específicamente en lo referente a la emisión de facturas fiscales y la gestión con los portales de clientes, señalando la falta de visibilidad previa sobre el estado de facturación de cada cuenta. Cristhian Herrera y Armando Flores señalaron que la transición operativa con el proveedor Cambo ofrece mayor credibilidad, apertura tecnológica y disposición para aprender en comparación con la experiencia previa con Auren. Bajo este nuevo esquema, Julia Diaz completará el envío de información el tercer día hábil, y Cambo dispondrá de dos días para entregar los repositorios con todo facturado hacia el quinto día hábil. Finalmente, Armando Flores detalló que para el cierre de diciembre se realizará el proceso manual habitual, mientras que a partir del primero de enero se implementará un inicio limpio con la configuración corregida en el origen para el 80% de las cuentas principales.

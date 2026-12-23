@@ -1,57 +1,30 @@
 Fuel - Brainstorming - 2026/12/21 11:01 CST - Notes by Gemini
-
-[Nota de la rutina: van las notas de Gemini completas, sin enlaces. Se omitió la transcripción cruda del Doc, que Gemini transcribió en el idioma equivocado y es ilegible.]
-
-# Quick notes
-
-## Fuel - Brainstorming
+[Contiene las notas de Gemini. La transcripción línea por línea no se copió (Gemini la transcribió en inglés sobre una junta en español y es ininteligible); está en el Doc de Drive con este mismo id.]
 
 Dec 21, 2026
+Invited: Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com)
 
-Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com)
-
+Quick notes
 Identity dashboard updates and blockchain integration with financial tracking of vouchers
+Driver performance and dashboard tracking
+- Julia Diaz reviewed the identity dashboard and driver performance metrics.
+- Armando Flores discussed the area manager and driver tracking systems.
+Financial records and personnel allocation
+- Armando Flores reviewed the financial records, vouchers, and ticket systems.
+- Personnel tracking included Eric, Salvador, and Jose Carlos for September and October.
+- Fuel and transport expenses were reviewed with peso currency figures in Mexico.
 
-## Driver performance and dashboard tracking
-
-  - Julia Diaz reviewed the identity dashboard and driver performance metrics.
-  - Armando Flores discussed the area manager and driver tracking systems.
-
-## Financial records and personnel allocation
-
-  - Armando Flores reviewed the financial records, vouchers, and ticket systems.
-  - Personnel tracking included Eric, Salvador, and Jose Carlos for September and October.
-  - Fuel and transport expenses were reviewed with peso currency figures in Mexico.
-
-## Next steps
-
+Next steps
 No suggested next steps were found for this meeting.
 
-# Full notes
+Summary
+Dashboard and Blockchain Review: Driver controls streamlined system configuration through quick wins and bypasses. Blockchain concepts addressed secret drivers and performance metrics.
+Financial Tracking and Vouchers: Overpayments and premium vouchers were reviewed through the Erica system and Fable 5C. System controls managed financial elements for September.
+Personnel and Fuel Management: Operational statuses and suspensions for September were reviewed alongside personnel records. Fuel management and transport pass-through metrics updated for October.
 
-### Summary
-
-Identity dashboard updates and blockchain integration with financial tracking of vouchers
-
-**Dashboard and Blockchain Review**
-Driver controls streamlined system configuration through quick wins and bypasses. Blockchain concepts addressed secret drivers and performance metrics.
-
-**Financial Tracking and Vouchers**
-Overpayments and premium vouchers were reviewed through the Erica system and Fable 5C. System controls managed financial elements for September.
-
-**Personnel and Fuel Management**
-Operational statuses and suspensions for September were reviewed alongside personnel records. Fuel management and transport pass-through metrics updated for October.
-
-### Details
-
-**Identity Dashboard and Driver Controls**: Julia Diaz and Armando Flores discuss the identity dashboard and note a quick win regarding driver controls and bypassing specific effects. Armando Flores and Julia Diaz evaluate these adjustments to streamline system configuration (00:03:58).
-
-**Blockchain Integration and Driver Performance**: Julia Diaz introduces blockchain concepts and consequences related to secret drivers, while Armando Flores addresses driver performance metrics, checklists, and coordination with an area manager (00:17:46).
-
-**Financial Tracking, Vouchers, and System Controls**: Armando Flores highlights financial issues including loss over payments, Tesla kilometers, and premium vouchers or tickets for drivers in September, while reviewing finances through the Erica system and Fable 5C with Julia Diaz. Communication protocols and system controls are highlighted to manage these financial elements (00:30:57).
-
-**Personnel Review and Scheduling**: Armando Flores reads a list of personnel consisting of Eric Pesos, Netor Salvador, Jose Carlos, Quatro, Abraham Hernandez, Miriam Carmona, Victor Horge, Robert Seur, Miriam trios, and Victor Andresos while discussing operational statuses and suspensions for September. Julia Diaz and Armando Flores acknowledge these personnel records and upcoming scheduling needs (00:41:24).
-
-**Fuel Management and October Operational Timeline**: Julia Diaz and Armando Flores address fuel, transport, and pass-through metrics involving Netor Salvador and Robert Seura, noting operational suspensions and updates planned for October. Armando Flores and Julia Diaz also reference financial figures such as 15, operations in Mexico, Interlas, and system control adjustments (00:48:00).
-
-You should review Gemini's notes to make sure they're accurate.
+Details
+Identity Dashboard and Driver Controls: Julia Diaz and Armando Flores discuss the identity dashboard and note a quick win regarding driver controls and bypassing specific effects. Armando Flores and Julia Diaz evaluate these adjustments to streamline system configuration.
+Blockchain Integration and Driver Performance: Julia Diaz introduces blockchain concepts and consequences related to secret drivers, while Armando Flores addresses driver performance metrics, checklists, and coordination with an area manager.
+Financial Tracking, Vouchers, and System Controls: Armando Flores highlights financial issues including loss over payments, Tesla kilometers, and premium vouchers or tickets for drivers in September, while reviewing finances through the Erica system and Fable 5C with Julia Diaz. Communication protocols and system controls are highlighted to manage these financial elements.
+Personnel Review and Scheduling: Armando Flores reads a list of personnel consisting of Eric Pesos, Netor Salvador, Jose Carlos, Quatro, Abraham Hernandez, Miriam Carmona, Victor Horge, Robert Seur, Miriam trios, and Victor Andresos while discussing operational statuses and suspensions for September. Julia Diaz and Armando Flores acknowledge these personnel records and upcoming scheduling needs.
+Fuel Management and October Operational Timeline: Julia Diaz and Armando Flores address fuel, transport, and pass-through metrics involving Netor Salvador and Robert Seura, noting operational suspensions and updates planned for October. Armando Flores and Julia Diaz also reference financial figures such as 15, operations in Mexico, Interlas, and system control adjustments.

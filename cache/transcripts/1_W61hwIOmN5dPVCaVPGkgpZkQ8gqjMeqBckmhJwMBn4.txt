@@ -1,88 +1,71 @@
 Diaria Spain Launch - 2026/12/21 08:32 CST - Notes by Gemini
-
-[Nota de la rutina: van las notas completas de Gemini (resumen, decisiones, próximos pasos, detalles), sin enlaces ni la pestaña de notas rápidas, que las repite. Se omitió la transcripción cruda por tamaño; está en el Doc original.]
-
-# Notas completas
+[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
 
 dic 21, 2026
+Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
 
-## Diaria Spain Launch
-
-Invitado Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
-
-### Resumen
-
+Resumen
 Indicadores semanales revisados con rentabilidad superada y planes de expansión europea definidos para optimizar operaciones.
 
-**Indicadores y rentabilidad mensual**
+Indicadores y rentabilidad mensual
 Se revisaron las solicitudes y los vehículos entregados junto con los indicadores de recogida. El margen neto superó el objetivo mínimo establecido para equilibrar la rentabilidad.
 
-**Expansión europea y tecnología**
+Expansión europea y tecnología
 Se evaluó la viabilidad de habilitar la recogida de vehículos en países comunitarios y el Reino Unido centralizando la operativa desde Madrid. Se desarrolló internamente una herramienta de inteligencia artificial para reducir costos.
 
-**Organización y festividades**
+Organización y festividades
 Se coordinó la disponibilidad operativa durante las festividades navideñas manteniendo atención a urgencias desde el domicilio particular. Se establecieron las fechas de ausencia del personal y la organización de pagos.
 
-### Decisiones
+Decisiones
+Acordada
+- Gráfica de participación de clientes: Se acordó añadir una gráfica de barras apiladas en el tablero para mostrar la participación proporcional de cada cliente en los movimientos.
+- Centralización de operaciones europeas: Se determinó centralizar desde Madrid la gestión y el soporte de las operaciones en los mercados europeos en lugar de abrir sucursales físicas en el extranjero.
 
-## Acordada
+Próximos pasos
+Daniel Escribano
+- Incluir una gráfica de barras apiladas en el dashboard para mostrar la proporción o participación de cada cliente sobre el volumen total y los ingresos a lo largo del tiempo.
+- Consultar por correo electrónico sobre la cobertura de asistencia en carretera con el proveedor europeo de seguros para verificar si cubre recogidas de vehículos en países de la Unión Europea como Francia.
+- Anotar los días libres de Artur Morais correspondientes al 28, 29 y 30 de diciembre para tener registro de su ausencia.
 
-  - **Gráfica de participación de clientes** Se acordó añadir una gráfica de barras apiladas en el tablero para mostrar la participación proporcional de cada cliente en los movimientos.
-  - **Centralización de operaciones europeas** Se determinó centralizar desde Madrid la gestión y el soporte de las operaciones en los mercados europeos en lugar de abrir sucursales físicas en el extranjero.
+Artur Morais
+- Programar un workshop de formación profundizada sobre la plataforma con el equipo después de los festivos para mejorar su manejo del sistema, la creación de viajes y su criterio ante incidencias.
+- Realizar un nuevo análisis y programar una reunión sobre las herramientas de IA con el equipo después de los festivos para evaluar los primeros ajustes realizados y definir las posibilidades futuras de la herramienta.
+- Revisar la viabilidad de habilitar la recogida de vehículos en otro país con Paloma para determinar qué tan difícil es activar el pickup internacional sin abrir el marketplace.
+- Enviar un correo a Pablo al día siguiente para gestionar el pago a los conductores de Kinal el miércoles antes de los festivos de jueves y viernes, repitiendo el mismo esquema la semana siguiente.
 
-### Próximos pasos
+Armando Flores
+- Alinear con Nico sobre las sesiones de workshop con el cliente de Dinamarca y asistir junto con Artur Morais a dichas sesiones para avanzar con el cliente aunque aún no comprometan volumen.
+- Solicitar a Paloma la habilitación operativa y legal de Francia y evaluar la activación de otros países de la Unión Europea como Alemania, Bélgica e Italia para realizar recogidas puntuales de vehículos.
+- Discutir el tema fiscal y de facturación europea con Rafa para definir la apertura de un CIF empresarial en Francia y Alemania y la facturación desde Iberia.
 
-## Daniel Escribano (daniel.escribano@draiver.com)
+Sin asignar
+- Estandarizar el registro de motivos de cancelación de actividades en la plataforma seleccionando la razón correcta y completando el campo de texto explicativo para diferenciar las cancelaciones reales de las pruebas o errores internos.
 
-  - **Incluir una gráfica de barras apiladas en el dashboard** para mostrar la proporción o participación de cada cliente sobre el volumen total y los ingresos a lo largo del tiempo.
-  - **Consultar por correo electrónico sobre la cobertura de asistencia en carretera** con el proveedor europeo de seguros para verificar si cubre recogidas de vehículos en países de la Unión Europea como Francia.
-  - **Anotar los días libres de Artur Morais** correspondientes al 28, 29 y 30 de diciembre para tener registro de su ausencia.
+Detalles
+Revisión de indicadores semanales y acumulados mensuales: Armando Flores sugirió implementar una dinámica para revisar los indicadores de cierre semanal utilizando los dashboards de Daniel Escribano. Al revisar el acumulado mensual, Daniel Escribano reportó 121 solicitudes (cinco más que el mes anterior) y 88 vehículos entregados (tres más que el mes anterior), aclarando que los datos del periodo previo se vieron distorsionados por transportes masivos de Harman. Asimismo, Artur Morais propuso incorporar métricas de participación de mercado o cuota por cliente para visualizar con mayor claridad la proporción de movimientos que representa cada cuenta.
 
-## Artur Morais (artur.morais@draiver.com)
+Retroalimentación de plataformas y problemas con Harman: Daniel Escribano compartió detalles de su conversación con Lucía de Harman, quien reconoció que la plataforma no resulta intuitiva y genera complicaciones para perfiles de gestión logística de gran volumen, aunque se comprometieron a enviar entre tres y cuatro transportes diarios de mejor calidad. Daniel Escribano explicó que, a diferencia de las grandes empresas, los clientes pequeños perciben la plataforma de manera favorable al facilitar la visualización de sus operaciones a menor escala. Como solución a largo plazo para mejorar la experiencia de usuario, Artur Morais propuso la integración de un asistente virtual o bot dentro de Command Center.
 
-  - **Programar un workshop de formación profundizada sobre la plataforma** con el equipo después de los festivos para mejorar su manejo del sistema, la creación de viajes y su criterio ante incidencias.
-  - **Realizar un nuevo análisis y programar una reunión sobre las herramientas de IA** con el equipo después de los festivos para evaluar los primeros ajustes realizados y definir las posibilidades futuras de la herramienta.
-  - **Revisar la viabilidad de habilitar la recogida de vehículos en otro país** con Paloma para determinar qué tan difícil es activar el pickup internacional sin abrir el marketplace.
-  - **Enviar un correo a Pablo** al día siguiente para gestionar el pago a los conductores de Kinal el miércoles antes de los festivos de jueves y viernes, repitiendo el mismo esquema la semana siguiente.
+Análisis de márgenes de ganancia y rentabilidad: Daniel Escribano destacó un incremento en el precio medio por transporte de 49 euros, así como un aumento en el kilometraje y una reducción de 8,6 horas en el tiempo medio de reserva en el marketplace. La venta neta registró un incremento de casi 5000 euros respecto al mes anterior, mientras que el margen neto superó los 3000 euros adicionales. Globalmente, el margen alcanzó casi el 37%, superando el objetivo mínimo del 30% establecido por Armando Flores y Daniel Escribano, logrando equilibrar la rentabilidad frente a cuentas de menor margen como Sirsa y Harman.
 
-## Armando Flores (armando.flores@driverdo.com)
+Gestión y desglose de cancelaciones de servicios: Daniel Escribano detalló que, además de los 88 vehículos entregados, existen 20 solicitudes pendientes de entrega, identificando un desfase operativo menor que incluye cancelaciones y fallidos. Daniel Escribano enfatizó que le interesa contabilizar únicamente las cancelaciones posteriores a la reserva o por averías de vehículos, excluyendo pruebas internas o cancelaciones previas que distorsionan los indicadores. Por su parte, Artur Morais sugirió estandarizar el registro obligatorio de los motivos de cancelación mediante campos de texto en el sistema para mejorar el control y evitar confusiones en los reportes.
 
-  - **Alinear con Nico sobre las sesiones de workshop con el cliente de Dinamarca** y asistir junto con Artur Morais a dichas sesiones para avanzar con el cliente aunque aún no comprometan volumen.
-  - **Solicitar a Paloma la habilitación operativa y legal de Francia** y evaluar la activación de otros países de la Unión Europea como Alemania, Bélgica e Italia para realizar recogidas puntuales de vehículos.
-  - **Discutir el tema fiscal y de facturación europea** con Rafa para definir la apertura de un CIF empresarial en Francia y Alemania y la facturación desde Iberia.
+Indicadores de recogida y seguimiento del equipo SAS: Daniel Escribano informó que se logró una mejora de 12 puntos respecto al mes anterior en las recogidas realizadas el mismo día de la solicitud inicial, alcanzando un 70% de cumplimiento, mientras que el 51% se recoge dentro de la hora solicitada. En cuanto al equipo SAS, Artur Morais indicó que aunque los integrantes ya saben manejar el sistema, todavía se presentan confusiones en la creación de viajes complejos, por lo que propuso programar un taller de formación avanzada después de los días festivos.
 
-## Sin asignar
+Desarrollo de herramientas de inteligencia artificial y estrategia de migración tecnológica: Artur Morais explicó que el desarrollo de los nuevos agentes de inteligencia artificial se realizó internamente en España para evitar los elevados costos de proveedores externos como Vapi, que solicitaba 30000 dólares por entidad. Aunque el lanzamiento inicial en España ha tomado más tiempo del esperado y presenta limitaciones técnicas, Artur Morais prevé que tras realizar ajustes y talleres de análisis, el próximo año se migrará este modelo a México, Brasil y Estados Unidos para optimizar costos.
 
-  - **Estandarizar el registro de motivos de cancelación de actividades en la plataforma** seleccionando la razón correcta y completando el campo de texto explicativo para diferenciar las cancelaciones reales de las pruebas o errores internos.
+Preparativos para el taller con Dinamarca: Armando Flores confirmó que el equipo de Dinamarca aceptó realizar el taller propuesto, por lo que Armando Flores y Daniel Escribano asistirán a las sesiones. Armando Flores indicó que se alineará previamente con Nico, ya que los clientes daneses aún no se comprometen a un volumen fijo, pero mantienen el interés en concretar las reuniones de capacitación.
 
-### Detalles
+Expansión operativa y recogida de vehículos en Europa: Daniel Escribano planteó la viabilidad de habilitar la recogida de vehículos en países de la Unión Europea como Francia y Alemania, argumentando que al tratarse del territorio comunitario no existen barreras normativas complejas. Armando Flores y Daniel Escribano coincidieron en que la estrategia inicial se centrará en gestionar la expansión desde la base en Madrid para el corredor de FTL, evitando la apertura de sucursales físicas en el extranjero y limitándose a casos puntuales o clientes pequeños antes de incorporar a grandes actores como BCA.
 
-**Revisión de indicadores semanales y acumulados mensuales**: Armando Flores sugirió implementar una dinámica para revisar los indicadores de cierre semanal utilizando los dashboards de Daniel Escribano (00:00:05). Al revisar el acumulado mensual, Daniel Escribano reportó 121 solicitudes (cinco más que el mes anterior) y 88 vehículos entregados (tres más que el mes anterior), aclarando que los datos del periodo previo se vieron distorsionados por transportes masivos de Harman. Asimismo, Artur Morais propuso incorporar métricas de participación de mercado o cuota por cliente para visualizar con mayor claridad la proporción de movimientos que representa cada cuenta (00:02:14).
+Consideraciones sobre barreras lingüísticas y contratación internacional: Daniel Escribano advirtió que, aunque a nivel directivo se puede operar en inglés en toda Europa, en el día a día operativo con mandos intermedios en Francia y Alemania resulta indispensable contar con personal que domine los idiomas locales. Para optimizar costos de infraestructura frente a abrir oficinas locales, Daniel Escribano propuso centralizar la operativa desde Madrid contratando empleados bilingües en francés y alemán que trabajen desde España.
 
-**Retroalimentación de plataformas y problemas con Harman**: Daniel Escribano compartió detalles de su conversación con Lucía de Harman, quien reconoció que la plataforma no resulta intuitiva y genera complicaciones para perfiles de gestión logística de gran volumen, aunque se comprometieron a enviar entre tres y cuatro transportes diarios de mejor calidad. Daniel Escribano explicó que, a diferencia de las grandes empresas, los clientes pequeños perciben la plataforma de manera favorable al facilitar la visualización de sus operaciones a menor escala (00:05:32) (00:08:29). Como solución a largo plazo para mejorar la experiencia de usuario, Artur Morais propuso la integración de un asistente virtual o bot dentro de Command Center (00:07:22) (00:11:23).
+Análisis de oportunidades en el mercado del Reino Unido: Daniel Escribano y Armando Flores evaluaron la posible expansión al mercado del Reino Unido, destacando que, a pesar de las complicaciones derivadas del Brexit, se trata de un mercado muy rentable con menor competencia y un volumen elevado de vehículos conducidos por carretera. Armando Flores comparó el marco regulatorio británico favorable para autónomos con las restricciones de España, sugiriendo que el Reino Unido ofrece un entorno atractivo para hacer negocios y escalar operaciones comerciales.
 
-**Análisis de márgenes de ganancia y rentabilidad**: Daniel Escribano destacó un incremento en el precio medio por transporte de 49 euros, así como un aumento en el kilometraje y una reducción de 8,6 horas en el tiempo medio de reserva en el marketplace. La venta neta registró un incremento de casi 5000 euros respecto al mes anterior, mientras que el margen neto superó los 3000 euros adicionales. Globalmente, el margen alcanzó casi el 37%, superando el objetivo mínimo del 30% establecido por Armando Flores y Daniel Escribano, logrando equilibrar la rentabilidad frente a cuentas de menor margen como Sirsa y Harman (00:13:28).
+Disponibilidad operativa durante las festividades navideñas: Armando Flores consultó sobre la política de operación para el 24 de diciembre, señalando que la normativa interna establece descanso, aunque ciertos clientes como CABAC operan a medio día y requieren guardias. Daniel Escribano confirmó que, a pesar del cierre general del comercio, mantendrá disponibilidad operativa desde el domicilio particular para atender cualquier urgencia de los clientes durante las festividades, tal como ocurre habitualmente los fines de semana.
 
-**Gestión y desglose de cancelaciones de servicios**: Daniel Escribano detalló que, además de los 88 vehículos entregados, existen 20 solicitudes pendientes de entrega, identificando un desfase operativo menor que incluye cancelaciones y fallidos (00:15:52). Daniel Escribano enfatizó que le interesa contabilizar únicamente las cancelaciones posteriores a la reserva o por averías de vehículos, excluyendo pruebas internas o cancelaciones previas que distorsionan los indicadores (00:16:55). Por su parte, Artur Morais sugirió estandarizar el registro obligatorio de los motivos de cancelación mediante campos de texto en el sistema para mejorar el control y evitar confusiones en los reportes (00:28:11).
+Disponibilidad y organización del equipo para los días festivos: Armando Flores indicó que no trabajará el 24 debido a un compromiso familiar por el cumpleaños de una hermana. Daniel Escribano señaló que la disponibilidad laboral será compleja el 22, 23, 28, 29 y 30 debido a que un hijo no tendrá colegio y la madre trabajará hasta tarde. Daniel Escribano resolvió la situación trasladando el trabajo al hogar con el menor.
 
-**Indicadores de recogida y seguimiento del equipo SAS**: Daniel Escribano informó que se logró una mejora de 12 puntos respecto al mes anterior en las recogidas realizadas el mismo día de la solicitud inicial, alcanzando un 70% de cumplimiento, mientras que el 51% se recoge dentro de la hora solicitada (00:21:20). En cuanto al equipo SAS, Artur Morais indicó que aunque los integrantes ya saben manejar el sistema, todavía se presentan confusiones en la creación de viajes complejos, por lo que propuso programar un taller de formación avanzada después de los días festivos (00:22:31).
+Coordinación de correos, presencia en Kinal y pagos a conductores: Artur Morais indicó que Danilo enviará un correo a Pablo y confirmó que la presencia en Kinal será jueves y viernes. Adicionalmente, se confirmó que el pago a los conductores quedó cubierto el miércoles. Daniel Escribano propuso y acordó con Artur Morais y Armando Flores replicar la misma organización para la semana siguiente con motivo de las fiestas.
 
-**Desarrollo de herramientas de inteligencia artificial y estrategia de migración tecnológica**: Artur Morais explicó que el desarrollo de los nuevos agentes de inteligencia artificial se realizó internamente en España para evitar los elevados costos de proveedores externos como Vapi, que solicitaba 30000 dólares por entidad. Aunque el lanzamiento inicial en España ha tomado más tiempo del esperado y presenta limitaciones técnicas, Artur Morais prevé que tras realizar ajustes y talleres de análisis, el próximo año se migrará este modelo a México, Brasil y Estados Unidos para optimizar costos (00:30:03).
-
-**Preparativos para el taller con Dinamarca**: Armando Flores confirmó que el equipo de Dinamarca aceptó realizar el taller propuesto, por lo que Armando Flores y Daniel Escribano asistirán a las sesiones (00:31:14). Armando Flores indicó que se alineará previamente con Nico, ya que los clientes daneses aún no se comprometen a un volumen fijo, pero mantienen el interés en concretar las reuniones de capacitación (00:32:25).
-
-**Expansión operativa y recogida de vehículos en Europa**: Daniel Escribano planteó la viabilidad de habilitar la recogida de vehículos en países de la Unión Europea como Francia y Alemania, argumentando que al tratarse del territorio comunitario no existen barreras normativas complejas (00:33:20) (00:35:59). Armando Flores y Daniel Escribano coincidieron en que la estrategia inicial se centrará en gestionar la expansión desde la base en Madrid para el corredor de FTL, evitando la apertura de sucursales físicas en el extranjero y limitándose a casos puntuales o clientes pequeños antes de incorporar a grandes actores como BCA (00:35:59) (00:42:23).
-
-**Consideraciones sobre barreras lingüísticas y contratación internacional**: Daniel Escribano advirtió que, aunque a nivel directivo se puede operar en inglés en toda Europa, en el día a día operativo con mandos intermedios en Francia y Alemania resulta indispensable contar con personal que domine los idiomas locales (00:38:46) (00:41:31). Para optimizar costos de infraestructura frente a abrir oficinas locales, Daniel Escribano propuso centralizar la operativa desde Madrid contratando empleados bilingües en francés y alemán que trabajen desde España (00:43:22).
-
-**Análisis de oportunidades en el mercado del Reino Unido**: Daniel Escribano y Armando Flores evaluaron la posible expansión al mercado del Reino Unido, destacando que, a pesar de las complicaciones derivadas del Brexit, se trata de un mercado muy rentable con menor competencia y un volumen elevado de vehículos conducidos por carretera (00:51:36). Armando Flores comparó el marco regulatorio británico favorable para autónomos con las restricciones de España, sugiriendo que el Reino Unido ofrece un entorno atractivo para hacer negocios y escalar operaciones comerciales (00:52:50).
-
-**Disponibilidad operativa durante las festividades navideñas**: Armando Flores consultó sobre la política de operación para el 24 de diciembre, señalando que la normativa interna establece descanso, aunque ciertos clientes como CABAC operan a medio día y requieren guardias (00:54:53). Daniel Escribano confirmó que, a pesar del cierre general del comercio, mantendrá disponibilidad operativa desde el domicilio particular para atender cualquier urgencia de los clientes durante las festividades, tal como ocurre habitualmente los fines de semana (00:56:03) (00:57:31).
-
-**Disponibilidad y organización del equipo para los días festivos**: Armando Flores indicó que no trabajará el 24 debido a un compromiso familiar por el cumpleaños de una hermana (00:58:19). Daniel Escribano señaló que la disponibilidad laboral será compleja el 22, 23, 28, 29 y 30 debido a que un hijo no tendrá colegio y la madre trabajará hasta tarde. Daniel Escribano resolvió la situación trasladando el trabajo al hogar con el menor.
-
-**Coordinación de correos, presencia en Kinal y pagos a conductores**: Artur Morais indicó que Danilo enviará un correo a Pablo y confirmó que la presencia en Kinal será jueves y viernes. Adicionalmente, se confirmó que el pago a los conductores quedó cubierto el miércoles. Daniel Escribano propuso y acordó con Artur Morais y Armando Flores replicar la misma organización para la semana siguiente con motivo de las fiestas.
-
-**Ausencia programada de Artur Morais**: Daniel Escribano confirmó que Artur Morais estará ausente los días 28, 29 y 30, anotando las fechas para el registro pertinente relacionado con Brasil. Artur Morais manifestó que permanecerá pendiente y disponible en caso de que se necesite asistencia.
-
-Revisa las notas de Gemini para asegurarte de que sean precisas.
+Ausencia programada de Artur Morais: Daniel Escribano confirmó que Artur Morais estará ausente los días 28, 29 y 30, anotando las fechas para el registro pertinente relacionado con Brasil. Artur Morais manifestó que permanecerá pendiente y disponible en caso de que se necesite asistencia.
