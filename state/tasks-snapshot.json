@@ -4700,6 +4700,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "e17b09307af5": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-189",
+  "counterparty": "gruhaber",
+  "created": "2026-12-23T19:46:23+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "¿Me podrían confirmar si con la factura pueden procesar el pago o es necesario que les compartamos algún documento adicional?",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2a40e3aa719db7",
+  "status": "open",
+  "task_id": "e17b09307af5",
+  "title": "Enviar a Gruhaber: **FACT DRIVERDO DICIEMBRE-26//03 JUEGOS**",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "e1985c9c701d": {
   "action": "enviar",
   "applied": false,

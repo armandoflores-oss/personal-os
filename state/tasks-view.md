@@ -13,6 +13,7 @@
 - **T-181** Confirmar a Gruhaber si con sus facturas de diciembre se puede procesar el pago
 - **T-183** Seguimiento con Gmail: Solid offer
 - **T-187** Seguimiento con Camb: Draiver SaaS Invoicing US - Mexico
+- **T-189** Enviar a Gruhaber: **FACT DRIVERDO DICIEMBRE-26//03 JUEGOS**
 
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
