@@ -4431,6 +4431,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "d875d2e0e6c6": {
+  "action": "preparar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-188",
+  "counterparty": "clicars",
+  "created": "2026-12-23T16:47:37+00:00",
+  "domain": "reuniones-espana",
+  "due_date": null,
+  "evidence": "- Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes de las festividades o para el lunes 28 a raíz de la solicitud de Lucía.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "drive:1AD7hb3oEUsT2QBe5q8o-3rvkQ8aBrsYiLNVnWAj5kYA",
+  "status": "open",
+  "task_id": "d875d2e0e6c6",
+  "title": "- Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes ",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "d8e42c4bace2": {
   "action": "otro",
   "applied": false,

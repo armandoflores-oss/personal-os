@@ -17,6 +17,9 @@
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
 
+## Reuniones España
+- **T-188** - Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes 
+
 ## Pipeline estratégico
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
 
