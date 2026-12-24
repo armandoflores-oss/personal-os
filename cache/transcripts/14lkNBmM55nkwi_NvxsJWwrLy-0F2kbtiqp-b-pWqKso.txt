@@ -1,28 +1,62 @@
-Daily Huddle - Ops MX - 2026/12/22 09:31 CST - Notes by Gemini
+# **✍️ Quick notes**
+
+## **Daily Huddle - Ops MX**
 
 Dec 22, 2026
-Invited: Uriel Vargas (uriel.vargas@driverdo.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@draiver.com), Diego Diaz (diego.diaz@draiver.com), camila.flores@draiver.com, Jose Duran (jose.duran@driverdo.com), Gerardo Acosta (gerardo.acosta@kavak.com)
 
-Quick notes
+[Uriel Vargas](mailto:uriel.vargas@driverdo.com) [Cristian Arizmendi](mailto:cristian.arizmendi@driverdo.com) [Julia Diaz](mailto:julia.diaz@draiver.com) [Armando Flores](mailto:armando.flores@draiver.com) [Diego Diaz](mailto:diego.diaz@draiver.com) <camila.flores@draiver.com> [Jose Duran](mailto:jose.duran@driverdo.com) [Gerardo Acosta](mailto:gerardo.acosta@kavak.com)
+
 Driver coordination review evaluated traffic issues and software systems with shipping status updates
-Cancun operations and shipping
-- Jose Duran noted dry runs in Cancun.
-- Oscar is ready to ship.
-System platforms and ticketing
-- NetSuite and Salesforce are referenced.
-- Hotspot tickets are mentioned.
 
-Next steps
-No suggested next steps were found for this meeting.
+## **Cancun operations and shipping**
 
-Summary
-Driver Operations and Traffic: Traffic issues and driver coordination were addressed at the beginning of the session. Cancun dry runs were underway and ready for shipping.
-Personnel and Finances: Personnel matters including a potential suspension were discussed by the team. Financial transactions and location-based updates were reviewed next.
-Software and Facilities: Hotspot tickets and software systems including NetSuite and Salesforce were examined. Facilities and upcoming weather conditions concluded the session.
+  - Jose Duran noted dry runs in Cancun.
+  - Oscar is ready to ship.
 
-Details
-Driver Operations and Traffic Conditions: Julia Diaz, Diego Diaz, and Uriel Vargas addressed traffic issues and driver coordination at the beginning of the session.
-Cancun Dry Runs and Shipping Status: Jose Duran provided an update indicating that dry runs were underway in Cancun and that Oscar was prepared to ship.
-Personnel and Suspension Matters: Jose Duran, Cristian Arizmendi, and Julia Diaz discussed personnel including Carlos and Victoria, while considering a potential suspension.
-Financial and Location-Based Updates: Jose Duran, Cristian Arizmendi, Julia Diaz, and Uriel Vargas referenced Eric Perez, financial transactions, a hospital visit, and activities in Canada.
-Software Systems, Facilities, and Weather Updates: Julia Diaz, Uriel Vargas, Cristian Arizmendi, Jose Duran, and Diego Diaz reviewed hotspot tickets, Starbucks locations, NetSuite and Salesforce software systems, Quintanos, Wyoming, and noted that it was going to snow again.
+## **System platforms and ticketing**
+
+  - NetSuite and Salesforce are referenced.
+  - Hotspot tickets are mentioned.
+
+## **Next steps**
+
+*No suggested next steps were found for this meeting.*
+
+# **Full notes**
+
+Dec 22, 2026
+
+## **Daily Huddle - Ops MX**
+
+### **Summary**
+
+Driver coordination review evaluated traffic issues and software systems with shipping status updates
+
+**Driver Operations and Traffic**
+Traffic issues and driver coordination were addressed at the beginning of the session. Cancun dry runs were underway and ready for shipping.
+
+**Personnel and Finances**
+Personnel matters including a potential suspension were discussed by the team. Financial transactions and location-based updates were reviewed next.
+
+**Software and Facilities**
+Hotspot tickets and software systems including NetSuite and Salesforce were examined. Facilities and upcoming weather conditions concluded the session.
+
+### **Details**
+
+**Driver Operations and Traffic Conditions**: Julia Diaz, Diego Diaz, and Uriel Vargas addressed traffic issues and driver coordination at the beginning of the session.
+
+-----
+
+**Cancun Dry Runs and Shipping Status**: Jose Duran provided an update indicating that dry runs were underway in Cancun and that Oscar was prepared to ship.
+
+-----
+
+**Personnel and Suspension Matters**: Jose Duran, Cristian Arizmendi, and Julia Diaz discussed personnel including Carlos and Victoria, while considering a potential suspension.
+
+-----
+
+**Financial and Location-Based Updates**: Jose Duran, Cristian Arizmendi, Julia Diaz, and Uriel Vargas referenced Eric Perez, financial transactions, a hospital visit, and activities in Canada.
+
+-----
+
+**Software Systems, Facilities, and Weather Updates**: Julia Diaz, Uriel Vargas, Cristian Arizmendi, Jose Duran, and Diego Diaz reviewed hotspot tickets, Starbucks locations, NetSuite and Salesforce software systems, Quintanos, Wyoming, and noted that it was going to snow again.

@@ -1,0 +1,21 @@
+[
+  {
+    "start": "2026-12-24T00:00:00-06:00",
+    "summary": "OOO",
+    "attendees": []
+  },
+  {
+    "start": "2026-12-24T09:30:00-06:00",
+    "summary": "Daily Huddle - Ops MX",
+    "attendees": [
+      "uriel.vargas@driverdo.com",
+      "cristian.arizmendi@driverdo.com",
+      "julia.diaz@draiver.com",
+      "armando.flores@driverdo.com",
+      "diego.diaz@draiver.com",
+      "camila.flores@draiver.com",
+      "jose.duran@driverdo.com",
+      "gerardo.acosta@kavak.com"
+    ]
+  }
+]

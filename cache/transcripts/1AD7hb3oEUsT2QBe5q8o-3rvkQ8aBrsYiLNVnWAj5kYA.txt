@@ -1,52 +1,507 @@
-Diaria Spain Launch - 2026/12/23 08:34 CST - Notes by Gemini
-[Contiene las notas de Gemini: resumen, decisiones, próximos pasos y detalles. La transcripción línea por línea no se copió; está en el Doc de Drive con este mismo id.]
+# **✍️ Notas rápidas**
+
+## **Diaria Spain Launch**
 
 dic 23, 2026
-Invitados: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com)
 
-Resumen
+[Daniel Escribano](mailto:daniel.escribano@draiver.com) [Armando Flores](mailto:armando.flores@driverdo.com) [Artur Morais](mailto:artur.morais@draiver.com)
+
 Revisión fiscal mexicana analizada y estrategia comercial debatida, con expansión europea propuesta
 
-Problema fiscal y contratación
+## **Gestión fiscal y pagos a conductores en México**
+
+  - Armando Flores señaló 1,000,000 de dólares en utilidades no deducibles por pagos a conductores en México.
+
+## **Normativa de anticipos de nómina en España**
+
+  - Daniel Escribano señaló que los anticipos de nómina son obligatorios por ley en España.
+
+## **Incidencias con el proveedor de matrículas y logística**
+
+  - Daniel Escribano reportó fallas del proveedor de matrículas al no volcar los datos a tiempo.
+
+## **Análisis de rentabilidad de clientes y cuentas**
+
+  - Daniel Escribano priorizó captar clientes rentables a corto plazo para optimizar los costos operativos.
+  - El beneficio neto de Clicars supera a cuentas con mayor volumen pero menor margen.
+
+## **Propuesta de marketplace global de transporte**
+
+  - Daniel Escribano propuso crear un marketplace global con otros operadores para agilizar la asignación de transportes.
+
+## **Próximos pasos**
+
+## [**Armando Flores**](mailto:armando.flores@driverdo.com)
+
+  - **Consultar el estatus de los candidatos para SDR** durante la llamada de las 12 con Rafa para verificar si ya existen perfiles disponibles.
+
+## [**Daniel Escribano**](mailto:daniel.escribano@draiver.com)
+
+  - **Revisar los pagos a conductores e incentivos de Lucía** durante la junta de recursos humanos de las 4 con Pablo, considerando un 50% en los incentivos por no alcanzar el objetivo y poniendo en copia a Armando Flores en los correos.
+  - **Consultar con recursos humanos el adelanto del pago de nómina** para verificar si pueden dejarla preparada mañana antes de las festividades o para el lunes 28 a raíz de la solicitud de Lucía.
+  - **Supervisar los 2 transportes largos programados** para mañana con el fin de asegurar la asistencia en carretera y verificar que los pagos a conductores queden listos antes de las fiestas.
+  - **Presentar la propuesta del marketplace global de transportes** a Armando Flores al finalizar la siguiente reunión para evaluar su viabilidad junto a operadores como Otoki, Floby, Driver Flow y Rodit.
+
+# **Notas completas**
+
+dic 23, 2026
+
+## **Diaria Spain Launch**
+
+### **Resumen**
+
+Revisión fiscal mexicana analizada y estrategia comercial debatida, con expansión europea propuesta
+
+**Problema fiscal y contratación**
 Un problema de impuestos en México impidió deducir pagos a conductores, requiriendo justificación para 1.000.000 de dólares en utilidad. Se indicó además la necesidad de impulsar la vacante del SDR y revisar candidatos.
 
-Operativa y métricas
+**Operativa y métricas**
 Se abordaron los pagos pendientes a conductores y la gestión de transportes previos a las festividades. Las métricas de servicio mostraron preocupación por la falta de ingresos reales de ciertos contactos.
 
-Estrategia y expansión
+**Estrategia y expansión**
 Se discutió la rentabilidad a corto plazo y la contratación de un perfil comercial. Finalmente, se analizaron oportunidades de expansión en Alemania y Francia con recursos limitados.
 
-Decisiones
-Acordada
-- Estrategia de captación de clientes comerciales: Se acordó equilibrar la estrategia de captación combinando las grandes cuentas corporativas con el impulso al transporte rodado a corto plazo.
+### **Decisiones**
 
-Próximos pasos
-Armando Flores
-- Consultar el estatus de los candidatos para SDR durante la llamada de las 12 con Rafa para verificar si ya existen perfiles disponibles.
+## **Acordada**
 
-Daniel Escribano
-- Revisar los pagos a conductores e incentivos de Lucía durante la junta de recursos humanos de las 4 con Pablo, considerando un 50% en los incentivos por no alcanzar el objetivo y poniendo en copia a Armando Flores en los correos.
-- Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes de las festividades o para el lunes 28 a raíz de la solicitud de Lucía.
-- Supervisar los 2 transportes largos programados para mañana con el fin de asegurar la asistencia en carretera y verificar que los pagos a conductores queden listos antes de las fiestas.
-- Presentar la propuesta del marketplace global de transportes a Armando Flores al finalizar la siguiente reunión para evaluar su viabilidad junto a operadores como Otoki, Floby, Driver Flow y Rodit.
+  - **Estrategia de captación de clientes comerciales** Se acordó equilibrar la estrategia de captación combinando las grandes cuentas corporativas con el impulso al transporte rodado a corto plazo.
 
-Detalles
-Problema fiscal de pagos a conductores en México: Armando Flores informó que un problema de impuestos en México impidió hacer deducibles los pagos a conductores, generando un millón de dólares en utilidad que requiere justificación. El equipo acordó continuar gestionando este asunto que se encuentra próximo a resolverse.
+### **Próximos pasos**
 
-Contratación de personal y seguimiento de candidatos: Armando Flores indicó que si se cuenta con otro candidato, se debe enviar rápidamente y preparar la oferta en paralelo. Daniel Escribano señaló la necesidad de impulsar la vacante del SDR y revisar el estatus de los candidatos con Rafa.
+## [**Armando Flores**](mailto:armando.flores@driverdo.com)
 
-Reunión de recursos humanos sobre pagos a conductores e incentivos: Daniel Escribano mencionó la junta programada a las 4 con recursos humanos y Pablo para abordar los pagos a conductores que no se han contestado ni realizado, considerando que las festividades de Nochebuena y Navidad trasladan los plazos hasta el lunes. Daniel Escribano también indicó que incluirá a Armando Flores en copia en los correos sobre los incentivos de Lucía, los cuales corresponden al 50% al no haberse alcanzado el objetivo.
+  - **Consultar el estatus de los candidatos para SDR** durante la llamada de las 12 con Rafa para verificar si ya existen perfiles disponibles.
 
-Solicitud de anticipo de nómina y marco legal: Daniel Escribano comentó que Lucía solicitó un anticipo de nómina, ante lo cual respondió que no son viables los anticipos, pero coordinará con recursos humanos para que la nómina del lunes 28 pueda quedar preparada con antelación. Daniel Escribano explicó que en España los anticipos de salario son obligatorios por ley según el artículo 29.1 del Estatuto de los Trabajadores, limitados al salario ya devengado del mes en curso. Daniel Escribano añadió que, dado el plazo legal de setenta y dos horas y la proximidad de la fecha de cobro habitual, la situación está controlada sin mayores inconvenientes.
+## [**Daniel Escribano**](mailto:daniel.escribano@draiver.com)
 
-Gestión de transportes previos a las festividades: Daniel Escribano señaló que está pendiente de los transportes programados, indicando que los de la jornada han salido todos y solo quedan un par de transportes largos para los cuales supervisará la asistencia.
+  - **Revisar los pagos a conductores e incentivos de Lucía** durante la junta de recursos humanos de las 4 con Pablo, considerando un 50% en los incentivos por no alcanzar el objetivo y poniendo en copia a Armando Flores en los correos.
+  - **Consultar con recursos humanos el adelanto del pago de nómina** para verificar si pueden dejarla preparada mañana antes de las festividades o para el lunes 28 a raíz de la solicitud de Lucía.
+  - **Supervisar los 2 transportes largos programados** para mañana con el fin de asegurar la asistencia en carretera y verificar que los pagos a conductores queden listos antes de las fiestas.
+  - **Presentar la propuesta del marketplace global de transportes** a Armando Flores al finalizar la siguiente reunión para evaluar su viabilidad junto a operadores como Otoki, Floby, Driver Flow y Rodit.
 
-Incidencia con el proveedor de matrículas y asistencia en carretera: Daniel Escribano reportó fallas continuas con el proveedor de matrículas al no volcar la información, lo cual generó preocupación ante una asistencia en carretera ocurrida por la mañana. Daniel Escribano destacó la intervención de Artur, quien realizó el registro manual a tiempo, logrando solucionar el problema de arranque de un vehículo en la campa. Adicionalmente, Daniel Escribano mencionó que sigue pendiente una respuesta sobre un incidente con una autocaravana en el norte, posiblemente debido a las vacaciones del personal.
+### **Detalles**
 
-Revisión de métricas de servicio y análisis de clientes: Daniel Escribano indicó que añadió las barras a la revisión de servicio, organizadas por grupos, facturación, márgenes y tipos de tarifas mediante un gráfico de tarta. Daniel Escribano y Armando Flores revisaron los datos del mes en curso, analizando el rendimiento de clientes como Movo, Silsa y Clicars, donde Daniel Escribano expresó su preocupación por la falta de ingresos reales procedentes de los contactos gestionados por Gerardo.
+**Problema fiscal de pagos a conductores en México**: Armando Flores informó que un problema de impuestos en México impidió hacer deducibles los pagos a conductores, generando un millón de dólares en utilidad que requiere justificación. El equipo acordó continuar gestionando este asunto que se encuentra próximo a resolverse (00:05:59).
 
-Estrategia de rentabilidad a corto plazo y contratación de perfil comercial: Daniel Escribano manifestó su objetivo de priorizar la rentabilidad a corto plazo mediante la contratación de un perfil comercial de tipo Hunter, calculando los costes mensuales del equipo para alcanzar la rentabilidad lo antes posible. Armando Flores comentó que en los primeros tres meses no se exige dicha rentabilidad inmediata y señaló que los tratos corporativos gestionados a nivel de CEO por Gerardo requieren tiempo de negociación en los procesos de licitación.
+-----
 
-Expansión europea y competencia en el sector de transporte: Daniel Escribano y Armando Flores analizaron las oportunidades de abrir operaciones en Alemania y Francia con recursos limitados, lo cual facilitaría captar empresas de alquiler de vehículos que realizan transporte europeo y reduciría la competencia frente a actores como Dimy, High Flow, Otoki, Floby, Driver Flow y Rodit. Daniel Escribano mencionó que Enrique indicó que Floby está abriendo mercado en Alemania.
+**Contratación de personal y seguimiento de candidatos**: Armando Flores indicó que si se cuenta con otro candidato, se debe enviar rápidamente y preparar la oferta en paralelo. Daniel Escribano señaló la necesidad de impulsar la vacante del SDR y revisar el estatus de los candidatos con Rafa (00:07:11).
 
-Propuesta de creación de un portal global de transporte: Daniel Escribano propuso la creación de un portal o mercado global donde operadores como Otoki, Floby, Driver Flow y Rodit puedan publicitar sus transportes, permitiendo que los conductores accedan a las ofertas de todos los participantes y agilicen la asignación en pocos minutos. Daniel Escribano sugirió que este espacio centralizado podría cobrar una comisión reducida por transporte y reducir el personal operativo necesario para la asignación. Armando Flores acordó continuar la conversación sobre esta propuesta tras finalizar la llamada.
+-----
+
+**Reunión de recursos humanos sobre pagos a conductores e incentivos**: Daniel Escribano mencionó la junta programada a las 4 con recursos humanos y Pablo para abordar los pagos a conductores que no se han contestado ni realizado, considerando que las festividades de Nochebuena y Navidad trasladan los plazos hasta el lunes (00:07:11). Daniel Escribano también indicó que incluirá a Armando Flores en copia en los correos sobre los incentivos de Lucía, los cuales corresponden al 50% al no haberse alcanzado el objetivo (00:08:07).
+
+-----
+
+**Solicitud de anticipo de nómina y marco legal**: Daniel Escribano comentó que Lucía solicitó un anticipo de nómina, ante lo cual respondió que no son viables los anticipos, pero coordinará con recursos humanos para que la nómina del lunes 28 pueda quedar preparada con antelación (00:08:07). Daniel Escribano explicó que en España los anticipos de salario son obligatorios por ley según el artículo 29.1 del Estatuto de los Trabajadores, limitados al salario ya devengado del mes en curso (00:10:14). Daniel Escribano añadió que, dado el plazo legal de setenta y dos horas y la proximidad de la fecha de cobro habitual, la situación está controlada sin mayores inconvenientes (00:11:10).
+
+-----
+
+**Gestión de transportes previos a las festividades**: Daniel Escribano señaló que está pendiente de los transportes programados, indicando que los de la jornada han salido todos y solo quedan un par de transportes largos para los cuales supervisará la asistencia (00:11:10).
+
+-----
+
+**Incidencia con el proveedor de matrículas y asistencia en carretera**: Daniel Escribano reportó fallas continuas con el proveedor de matrículas al no volcar la información, lo cual generó preocupación ante una asistencia en carretera ocurrida por la mañana. Daniel Escribano destacó la intervención de Artur, quien realizó el registro manual a tiempo, logrando solucionar el problema de arranque de un vehículo en la campa (00:12:14). Adicionalmente, Daniel Escribano mencionó que sigue pendiente una respuesta sobre un incidente con una autocaravana en el norte, posiblemente debido a las vacaciones del personal (00:14:17).
+
+-----
+
+**Revisión de métricas de servicio y análisis de clientes**: Daniel Escribano indicó que añadió las barras a la revisión de servicio, organizadas por grupos, facturación, márgenes y tipos de tarifas mediante un gráfico de tarta (00:15:23). Daniel Escribano y Armando Flores revisaron los datos del mes en curso, analizando el rendimiento de clientes como Movo, Silsa y Clicars, donde Daniel Escribano expresó su preocupación por la falta de ingresos reales procedentes de los contactos gestionados por Gerardo (00:16:46).
+
+-----
+
+**Estrategia de rentabilidad a corto plazo y contratación de perfil comercial**: Daniel Escribano manifestó su objetivo de priorizar la rentabilidad a corto plazo mediante la contratación de un perfil comercial de tipo Hunter, calculando los costes mensuales del equipo para alcanzar la rentabilidad lo antes posible. Armando Flores comentó que en los primeros tres meses no se exige dicha rentabilidad inmediata y señaló que los tratos corporativos gestionados a nivel de CEO por Gerardo requieren tiempo de negociación en los procesos de licitación (00:19:00).
+
+-----
+
+**Expansión europea y competencia en el sector de transporte**: Daniel Escribano y Armando Flores analizaron las oportunidades de abrir operaciones en Alemania y Francia con recursos limitados, lo cual facilitaría captar empresas de alquiler de vehículos que realizan transporte europeo y reduciría la competencia frente a actores como Dimy, High Flow, Otoki, Floby, Driver Flow y Rodit (00:21:12). Daniel Escribano mencionó que Enrique indicó que Floby está abriendo mercado en Alemania (00:22:16).
+
+-----
+
+**Propuesta de creación de un portal global de transporte**: Daniel Escribano propuso la creación de un portal o mercado global donde operadores como Otoki, Floby, Driver Flow y Rodit puedan publicitar sus transportes, permitiendo que los conductores accedan a las ofertas de todos los participantes y agilicen la asignación en pocos minutos (00:24:36). Daniel Escribano sugirió que este espacio centralizado podría cobrar una comisión reducida por transporte y reducir el personal operativo necesario para la asignación (00:25:42). Armando Flores acordó continuar la conversación sobre esta propuesta tras finalizar la llamada (00:26:57).
+
+# **Transcripción**
+
+dic 23, 2026
+
+## **Diaria Spain Launch - Transcripción**
+
+### **00:05:59**
+
+**Daniel Escribano:** ¿Cómo está?
+
+**Armando Flores:** ¿Cómo estás?
+
+**Daniel Escribano:** Bien. ¿Y tú?
+
+**Armando Flores:** Bien, bien, bien. Es que esas llamadas de finanzas tenía una desde las 8 y luego me me buscó Rafa. Ahora, este hay ahí hay un tema de impuestos aquí en México en el cual todos los pagos a conductores no se no se pudieron hacer deducibles. Entonces tenemos un millón de dólares en utilidad que tenemos que hacer algo ahí, ¿no?
+
+**Daniel Escribano:** para justificar.
+
+**Armando Flores:** Entonces está entonces
+
+**Daniel Escribano:** Hostia,
+
+**Armando Flores:** eso eso ha sido un caos estas estos días, pero ya está a punto de resolverse este.
+
+**Daniel Escribano:** Artur me ha dicho que no se puede conectar, por eso te estaba escriendo yo
+
+**Armando Flores:** Ah, ya. No, no, yo estaba, o sea, justo justo cuando me iba a conectar me marcó Rafa y entonces traía yo ese tipo de cosas y ya, pero ahí va. Este, Jacki, ya no te agendó nada, desapareció. Bueno, pues es que está de vacaciones, o sea,
+
+**Daniel Escribano:** Sí, claro. de vacaciones.
+
+**Armando Flores:** no creo que nos no este,
+
+### **00:07:11**
+
+**Daniel Escribano:** No creo que haya hecho gran cosa.
+
+**Armando Flores:** pero bueno, lo que le dije que creo que fue lo mismo que platicamos es si tienes otro candidato, pásalo rápido y ve preparando la oferta en paralelo. Hm. Este y ya prácticamente es eso. Em,
+
+**Daniel Escribano:** Y atacarle al SDR.
+
+**Armando Flores:** sí, sí, sí, sí. Eso también se lo puse, o sea, que quería entender dónde estaba, si ya habían candidatos porque no habías recibido tus candidatos todavía.
+
+**Daniel Escribano:** Vale,
+
+**Armando Flores:** Este, pero igual eso lo hablo con Rafa al ratito.
+
+**Daniel Escribano:** ahora perfecto.
+
+**Armando Flores:** Tengo otra llamada con él a las creo que a las 12, entonces.
+
+**Daniel Escribano:** Y ahora a las 4 tenemos la junta de recursos humanos. Si se conecta Pablo porque le ha mandado a Artur esta mañana lo de los pagos a conductores y no han
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** contestado ni se han realizado y claro, mañana es Nochebuena y el viernes es Navidad, entonces nos iríamos al lunes.
+
+**Armando Flores:** Se oy
+
+**Daniel Escribano:** Claro, por eso. Entonces, a ver ahora a las 4 si hablamos con ellos.
+
+### **00:08:07**
+
+**Daniel Escribano:** Exactamente igual con los incentivos de Lucía, pero bueno, es poco porque como no llego a objetivo es el 50%. Y que por cierto te va a meter en copia en esos emails, claro, para que tú estés al tanto. Me estoy cayendo ya ahora.
+
+**Armando Flores:** a mí.
+
+**Daniel Escribano:** Hay aquí también para lo de los incentivos.
+
+**Armando Flores:** Tenemos que meter recursos humanos en todo.
+
+**Daniel Escribano:** Sí, vale. Eh, ¿y qué más te iba a decir? Ah, y lo mismo un poco porque me ha llamado Lucía, eh, que queda entre nosotros. Quiero decir que es que si le podíamos anticipar algo de la nómina y digo, a ver, digo, anticipo no se puede y más la fecha que es, ya se lo he dicho yo, digo más la fecha que es, digo, es más, lo que sí puedo hacer es hablar con recursos humanos y como el 28 es lunes y se suele dejar la la nómina pagada el 2627 para que llegue el 2728,
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** pues hablaré con recursos humanos por si quieren hacerla eh si trabajan mañana, dejarla preparada mañana para que llegue o mañana en el día o el 28 ya que es lunes.
+
+### **00:09:14**
+
+**Armando Flores:** Sí,
+
+**Daniel Escribano:** Pero otra cosa no se puede hacer
+
+**Armando Flores:** es que es y y sabes que a mí a mí me toca que de repente piensan que que la empresa es como un banco. Hm.
+
+**Daniel Escribano:** ya.
+
+**Armando Flores:** Este,
+
+**Daniel Escribano:** Sí, yo pienso igual.
+
+**Armando Flores:** yo no soy fanático de eso. Digo, hay empresas, luego hay convenios que puedes tener con algún banco que da créditos o cosas así. Yo lo que les digo es, ah, bueno, sácalo con con este con esta institución, pero yo andar este administrando si ya te pagué, si no me pagaste, si este cuánto te di antes, o sea, es es un tema,
+
+**Daniel Escribano:** Ya.
+
+**Armando Flores:** pero supongo que debe tener alguna necesidad por ahí.
+
+**Daniel Escribano:** Sí. Y a ver, normal, pero ya se lo he dicho. Digo, no hay mejor anticipo que vender. Ya se lo he dicho. Digo, no hay mejor anticipo que vender para que dure más.
+
+**Armando Flores:** Bien.
+
+**Daniel Escribano:** Estoy estoy mirando porque no vaya a ser esto una vez me lo dijeron, ¿ves?
+
+### **00:10:14**
+
+**Daniel Escribano:** El problema es que es obligatorio por ley.
+
+**Armando Flores:** ¿Qué?
+
+**Daniel Escribano:** Aquí en España no se lo puedes negar por ley en los anticipos.
+
+**Armando Flores:** ¿Qué cosa? En serio.
+
+**Daniel Escribano:** Sí, mira, digo, es que una vez me acuerdo que nos lo dijeron, en España sí son obligatorios para la empresa si tú los pides, pero solo hasta el importe del salario ya devengado, es decir, hasta el día que que lo estés pidiendo,
+
+**Armando Flores:** Hm.
+
+**Daniel Escribano:** el trabajo que ya hayas hecho en mes en curso. El artículo 21,1 29,1 del Estatuto de los Trabajadores reconoce el derecho a recibir anticipos a cuenta del trabajo ya realizado antes del día habitual de cobro. Que si es obligatorio y que no. Sí, obligatorio. Salario de vengado. Si llevas ah, es obligatorio solamente si llevas, depende del del convenio, 15 o 20 días trabajados del mes. C 20 días trabajados no tiene sentido porque eso son las empresas, las pocas empresas que quedan que paguen del 1 al 5 del mes que viene. Casi todas las empresas pagan entre el 25 y el 31 del mes.
+
+### **00:11:10**
+
+**Daniel Escribano:** Entonces,
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** la no tendría la bo mucho sentido porque si vas a pedir un anticipo el día 20 y por ley tú tienes un plazo de 72 horas para entregarle el este, ya prácticamente te vas al día de cobro. Da igual, no hay que darle más vuelta. Así que solo eso porque parecía curioso porque me lo había pedido Lucía, pero listo, que está capeado, o sea, que no hay problema.
+
+**Armando Flores:** Bien, pues creo que no tenemos Bueno, sería entonces lo de los pagos y listo. No, no hay
+
+**Daniel Escribano:** los pagos a conductores, es lo que me preocupa a mí para que esté hecho antes por el tema de las fiestas. Mañana si hay algún transporte, pero poco, que estoy pendiente, voy a estar pendiente.
+
+**Armando Flores:** hubo Finalmente transportes
+
+**Daniel Escribano:** Sí, hay un par de ellos de momento y no sé si alguno de hoy, nada, los de hoy ya están han salido todos. Sí, los de hoy han salido todos, así que no creo que haya problema para mañana. Nada más que quedarán dos.
+
+### **00:12:14**
+
+**Daniel Escribano:** Eso sí, son dos eh son larguitos, pero bueno, estoy pendiente por la asistencia y ya está, ¿eh? Y listo. De hecho, hay un problema que estamos teniendo con el proveedor de matrículas que no están volcando las matrículas y me ha asustado.
+
+**Armando Flores:** Sigue, sigue, sigue pasando eso. Habían dicho que lo iban a arreglar,
+
+**Daniel Escribano:** Sí,
+
+**Armando Flores:** ¿no?
+
+**Daniel Escribano:** sigue fallando y Artur me ha mandado un pantazo de la última conversación con ellos y dicen que es un problema con el proveedor de ellos en España y que lo intentarán solucionar. Pero vamos, el problema de eso es que me me he asustado porque hemos tenido una asistencia en carretera esta mañana y digo,
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** "A ver si como no se ha volcado el seguro a tiempo, ¿sabes? o algo. Eso es lo que me preocupa y por suerte sí se ha volcado porque eh Artur ya estaba al quite y si ves y si ve que alguna no se vuelca, la estaba poniendo manual y yo igual lo intentaba, pero menos mal, menos mal que Artur está el quite,
+
+### **00:13:17**
+
+**Armando Flores:** Sí.
+
+**Daniel Escribano:** así que y ya se ha solucionado. Era una batería que no arrancaba para echar gasolina. Es una tontería, pero bueno,
+
+**Armando Flores:** Y que en esos casos lo que me dices es que en la misma campa ellos le pasan corriente, batería,
+
+**Daniel Escribano:** sí,
+
+**Armando Flores:** ¿no?
+
+**Daniel Escribano:** en este en este caso la campa eh bueno, no todos eh hay algunos que se niegan, pero bueno, siempre hay sin algún conductor o alguien que te que intenta ayudar, pero el problema es que ahí allí en la campa lo han arrancado, pero luego él a mitad de camino al echar gasolina solo tenía una solo tenía una llave y el y
+
+**Armando Flores:** Se apagó.
+
+**Daniel Escribano:** el y el El depósito del combustible iba con llave, entonces ha tenido que quitar la llave sí o sí y ya al echar gasolina no le arrancaba el coche. Entonces le he dicho, "Entonces no es batería, es más motor de Bueno, al algo distinto.
+
+**Armando Flores:** Sí, algo.
+
+**Daniel Escribano:** Un motor de arranque tampoco porque arranca, pero y alternador tampoco porque el alternador si no al rato de circular también se caería,
+
+### **00:14:17**
+
+**Armando Flores:** Sí, sí, porque si no,
+
+**Daniel Escribano:** pero bueno.
+
+**Armando Flores:** si la batería está muerta completamente, si ya no retiene carga o el alternador no funciona, se te va a dejar tirado en algún momento.
+
+**Daniel Escribano:** Sí, pero a lo mejor es algo del líquido de la batería que esté mal o lo que sea y solo hace el arranque de contacto al principio y ya está.
+
+**Armando Flores:** Sí, a mí me pasaba con un coche que era era una bobina, un el automático le llaman de de arranque, entonces tenías que esperar que se enfriara y ya que estaba frío ya lo arrancabas. O si no hacías un puente y era era muy chistoso porque era de los primeros coches que yo tenía, pero era tenía que bajarme con un cable pasa corriente le pasaba directo, le daba como hacía un puente en el automático y ya arrancaron este
+
+**Daniel Escribano:** De todas formas, Por suerte nos están respetando, quitando el Bueno, no y no me han contestado nada de lo de el golpecito de autocaravana al norte. También las fechas que son estarán de vacaciones alguno o lo que sea y se les habrá pasado.
+
+### **00:15:23**
+
+**Armando Flores:** de ser temporada alta para ellos, No.
+
+**Daniel Escribano:** No lo sé porque no están pidiendo mucho transporte. Es cierto que cambiaron el responsable de transportes que no consigo dar con ella, que es una mujer, me dieron el número, llamado varias veces y no consigo dar con ella porque lo poco que han pedido lo ha seguido pidiendo el de siempre, o sea, que pero bueno, no lo sé. Así que añadí lo de las barras que me dijiste que me he acordado. Añadido de las barras a lo de la revisión de servicio.
+
+**Armando Flores:** Sí, lo que decía Artur para ver la proporción de los clientes. ¿Me
+
+**Daniel Escribano:** Sí, hice adás lo he administrado por grupos para que no lo haga solo por cuentas sino por grupos y también de facturación y de margen de las dos cosas y luego de una, lo diré, una especie de tarta de gráfica para verlo también por tipo de tarifas.
+
+**Armando Flores:** envias otra vez la liga, no? No sé cuál es. Finalmente para tenerla abierta, puedo dejarla abierta aquí.
+
+**Daniel Escribano:** Y toma.
+
+### **00:16:46**
+
+**Daniel Escribano:** Yo la yo la tengo siempre abierta. Mira,
+
+**Armando Flores:** está.
+
+**Daniel Escribano:** hemos bajado en hemos bajado en solicitudes porque justo aquí al final fue cuando entraron las masivas de Harman,
+
+**Armando Flores:** Ah, mira, ya le si ya le cambiaste semana en curso,
+
+**Daniel Escribano:** mes en curso.
+
+**Armando Flores:** ¿eh?
+
+**Daniel Escribano:** Lo ideal es que veas el mes en curso. Luego lo vemos por semana si quieres, pero lo ideal es que veas el mes en curso.
+
+**Armando Flores:** Pues ya traes bastantes clientes. Eso.
+
+**Daniel Escribano:** Sí, lo y intentar equilibrar que sean clientes de calidad. Mira, yo movo, por ejemplo, ¿ves? Yo movo eso que tiene tarifas de grandes cuentas, pero como casi siempre hace viajes muy largos, ¿sabes?
+
+**Armando Flores:** Kilómetros medos. 569. M. 485. Es que trae un viaje ahí. Vehículos. Uno. Está muy completo. Está está muy bueno.
+
+**Daniel Escribano:** Porque mira, Silsa que es el que más número de movimiento Entos pide, no es el que más factura ni el que ni el que mayor beneficio da. De hecho, mira, en beneficio baja mucho,
+
+### **00:18:07**
+
+**Armando Flores:** Sí.
+
+**Daniel Escribano:** baja ya en en la escala. Clicar sube mucho en beneficio porque como el SAS entra limpio, la barra del SAR vienen dos colores, la barra de clicas, la parte marrón que es el SAS y la
+
+**Armando Flores:** Ah, ya vi, ya vi. Está bueno eso. Sí, pero es que es el beneficio limpio, el de Clickups, ¿no? O sea,
+
+**Daniel Escribano:** Sí,
+
+**Armando Flores:** todo lo deshaces eso.
+
+**Daniel Escribano:** por eso por eso se factura menos, pero claro, el beneficio es limpio. Bueno, que tiene Clicars, lo que pasa que con Clicar no terminamos de arrancar en el rodado ni nada.
+
+**Armando Flores:** No,
+
+**Daniel Escribano:** Ayer,
+
+**Armando Flores:** después del
+
+**Daniel Escribano:** yo ayer cuando lo decía Gerardo, yo no le quería porque Jor va a parecer que que conteste, a lo mejor va a parecer que es un ataque y no es ningún ataque ni mucho menos porque vamos todos en el mismo barco, pero al final mi la sensación era, digo, sí, tratamos con mucha gente, pero no ha entrado ni un euro de esa gente todavía.
+
+### **00:19:00**
+
+**Daniel Escribano:** Entonces vamos a intentar también poner el foco en parte en lo que podemos meter ahora a corto plazo. Por eso mi ansia de meter ese Hunter, ¿sabes?
+
+**Armando Flores:** Sí, sí, sí, sí.
+
+**Daniel Escribano:** Porque a corto plazo lo que nos vamos a porque ahora mismo yo intento analizar como si fueses tú o como si fuese eh Nico o como si fuese Fede o como si fuese Carlos y digo, "¿Cuánto me cuesta Dani al mes? ¿Cuánto me cuesta Artur al mes? ¿Cuánto me cuesta Lucía al mes? ¿Cuánto me cuesta el tiempo que le quitamos a Armando de México al mes? ¿Sabes lo que te digo?
+
+**Armando Flores:** Mm.
+
+**Daniel Escribano:** Y a mí no me da para mantener con lo que estamos haciendo
+
+**Armando Flores:** Pero no es no se espera que lo tengas eh
+
+**Daniel Escribano:** a corto brazo.
+
+**Armando Flores:** así los primeros tres meses,
+
+**Daniel Escribano:** No.
+
+**Armando Flores:** ¿no, Dani? Este, yo creo que lo que estás haciendo es bueno, o sea, no está peleado. Eh, yo creo que, a ver, sí nos también es un hecho que cuando viene desde arriba la decisión, como lo estamos viendo, porque los que trae Gerardo, pues viene a nivel CEO o dueño o cosas así, puede tardar un poco, luego es incómodo.
+
+### **00:20:10**
+
+**Armando Flores:** Este, a mí me ha tocado que me traen un proveedor y es, ay, a ver, ¿quién me trajo ahora? Fede, no.
+
+**Daniel Escribano:** Que yo lo sé, que yo lo sé. Si a mí me ha pasado en en Diving con los clientes grandes, tienes que esperar negociaciones, tender, tienes que presentar un proyecto que te lo cojan en el tender, o sea, que es complicado. y yo soy el primero que lo sé. Por eso yo mi obsesión desde el principio también en irme a los otros a los otros clientes para que vayamos facturando mientras y es solamente por eso, por esa obsesión de de ser rentable y yo sacar pecho delante de ti y decir, "Oye, mira, eh, somos rentables en menos tiempo de lo que de lo que pensábamos o somos rentables lo antes posible." ¿Sabes?
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** Esa esa es mi obsesión. Pero porque yo he tenido negocio y sé lo que es. Entonces, mi La idea es esa. Entonces, yo sé que hay que cerrar acuerdos y hay que hacer cosas, pero se ahora mira, creíamos que estaban cerrado una cosa y le dan una vuelta y le dan otra, pero es que eso nos va a pasar con casi todos.
+
+### **00:21:12**
+
+**Daniel Escribano:** No quiero discionarnos,
+
+**Armando Flores:** Hm.
+
+**Daniel Escribano:** pero nos va a pasar con casi todos. Entonces, y que cuando caigan, ojo, cuando caigan va a ser la leche porque te va a dar el beneficio con carácter retroactivo, porque son tan grandes que te da ese esa rentabilidad. Pero si ya hemos visto lo que hay, pues vamos a poner la mitad de los huevos en la cesta que se nos va a llenar.
+
+**Armando Flores:** Mira, e yo creo que esto va a depender mucho de dos de dos cosas, ¿no? uno es cómo nos va con lo de Argus y demás.
+
+**Daniel Escribano:** M.
+
+**Armando Flores:** Entonces, eh ahí se va a definir, yo creo que bastante. Y la otra es eh yo creo que lo que está haciendo, o sea, lo que platicamos de a ver, detenernos un poco y empujar más hacia los transportes rodados y tener eso creo que nos va a ayudar, ¿no? Este, oye, el tema de que pues en una de esas podemos abrir Alemania relativamente fácil, con muy pocos recursos, pues lo hacemos, ¿no? Este, Francia igual e
+
+### **00:22:16**
+
+**Daniel Escribano:** No, y eso eso también viene bien para España porque podremos abrir rentacares que hacen ese porque los rentacares grandes hacen transporte europeo.
+
+**Armando Flores:** Sí,
+
+**Daniel Escribano:** Entonces eso, el tener esos países abiertos también va a hacer que podamos crecer mucho tanto en España como en Europa.
+
+**Armando Flores:** sí. Entonces, mira, veamos, veamos esos puntos, ¿no? Este
+
+**Daniel Escribano:** Sobre todo porque ya también te quitas la mitad de los competidores, porque competidores que hagan transporte fuera de España ya no ya no tienes tantos, solamente tienes Dimy, tienes High Flow, eh, y bueno, Otoki creo, porque Oki también está fuerte, arrancando fuerte en Francia, por lo que sé, pero ya está. O sea, eh, bueno, Floby que tiene, pero Flobby pega mucho salto porque Floby está aquí, pero luego tiene Polonia y países nórdicos ahora. Y pero es lo que te dije ayer, me llamó Enrique, Floby está abriendo Alemania,
+
+**Armando Flores:** Hm.
+
+**Daniel Escribano:** ¿sabes que están mirando ya para abrir Alemania en Floby? Entonces al final ya te limitas porque te quitas a los Rodit, te quitas a Driver Flow, te quitas a los locales, ¿sabes?
+
+### **00:23:27**
+
+**Armando Flores:** Sí.
+
+**Daniel Escribano:** Y entonces ya las cuentas grandes dicen, "¿Con quién voy a trabajar? con el que me va a dar el resultado si necesito traer coches de fuera o mover coches afuera o solamente me limito con el que me me mueve en España y los que pide por fuera, ¿quién se los pido? Entonces, ya para los clientes grandes estamos limitados a las empresas grandes.
+
+**Armando Flores:** Pues mira, yo creo que este No. Vamos a tener ya pronto, ¿no? Este, vamos avanzando.
+
+**Daniel Escribano:** y lo que estoy preparando, pero bueno, te puedo anticipar algo si quieres a ti en Pet Comité para que le demos una vuelta si podem si tú
+
+**Armando Flores:** Mm.
+
+**Daniel Escribano:** crees que podemos ir por esa vía. Yo creo que sí. Todos me llama Enrique y me llora con es que Drimy está sentado, mira lo que construimos en Draimy, no sé qué está todo asentado. Perfecto, tal. Muy bien. Todos los nuevos actores y los actores locales van a tener el mismo problema. Tardan en asignar conductores, etc., etc.
+
+### **00:24:36**
+
+**Daniel Escribano:** ¿Por qué? Porque tienen los que tienen los conductores afianzados es Driving, ¿vale? Es es la empresa en España que tiene los conductores más afianzados. Sin embargo,
+
+**Armando Flores:** Mhm.
+
+**Daniel Escribano:** es es casi la que peor paga. Entonces, ¿cómo cómo te comes eso? Decir, yo soy conductor y yo diría al que más me paga, pero no. El conductor dice, ostras, pero es que Dreamy me saca transportes todos los días. Entonces dice, pues gano un poco menos, pero me quedo con ellos. Y si de vez en cuando hecho un vistazo en otra aplicación de estas nuevas y consigo un transporte mejor,
+
+**Armando Flores:** Hm.
+
+**Daniel Escribano:** bien. ¿Por qué no sentarnos? Yo ya que tengo contacto con Enrique, eh, con el de Driver Flow que me llamó también, me ha llamado varias veces, igual no es mala idea crear un un hub, un marketplace global
+
+**Armando Flores:** ¿Cómo?
+
+**Daniel Escribano:** que nosotros, Otoki, Floby, Driverflow,
+
+**Armando Flores:** Ha.
+
+**Daniel Escribano:** Rod, nos anunciemos en un solo portal. ¿Qué va a hacer eso?
+
+### **00:25:42**
+
+**Daniel Escribano:** que todos nuestros transportes se van a asignar en 5 minutos en vez de estar con un equipo de operaciones detrás intentando asignar transportes todo el rato porque si no no salen.
+
+**Armando Flores:** Subcontratar algunos transportes con los demás players.
+
+**Daniel Escribano:** No, no, no,
+
+**Armando Flores:** No.
+
+**Daniel Escribano:** no, no es sub contratar, no, al contrario, no que los que los conductores entren en una plataforma y puedan ver los transportes de todos los players. Si nosotros somos el player, el la operadora que controla eso, vamos a controlar el mercado. No sé si me estoy explicando y y creo que a todos nos va a venir bien.
+
+**Armando Flores:** Sí.
+
+**Daniel Escribano:** Y te explico el por qué. porque se van a quitar gente de operaciones. Es decir, si nosotros desde ese hub control eh podemos operar todo eso, Floby, Otoki, Driver Flow, Rodit, se pueden quitar una o dos personas de operaciones porque no van a tener que estar asignando transporte ni tener que estar tal. Ahora bien, ese Hub puede cobrar una comisión de 2 € por transporte, por ejemplo,
+
+**Armando Flores:** Mhm.
+
+### **00:26:57**
+
+**Daniel Escribano:** ¿vale? Pero, ¿qué ganas tú? con eso como Rodit o qué ganas tú con eso como Floby o qué ganas tú con eso como Toky que aseguro al 100% casi a mi cliente que su transporte sale en tiempo y hora, ¿no? Ahora que como no tenemos afianzado todavía todos los conductores al 100% porque no tienes el volumen suficiente como para tener 300 conductores afianzados, tardas más en asignar transportes porque el tener que estar moviendo transportes de días o que te tarden más tiempo en asignar, por lo que hablé con Enrique es la tónica, ¿sabes?
+
+**Armando Flores:** Sí.
+
+**Daniel Escribano:** Y no todas las empresas que entramos nuevas queremos invertir en tener personal.
+
+**Armando Flores:** Oye, tenemos la otra reunión, creo, ¿no?
+
+**Daniel Escribano:** Sí, es verdad.
+
+**Armando Flores:** Sí, pero sí, si quieres ahorita continuamos terminando esta, continuamos.
+
+**Daniel Escribano:** Vale,
+
+**Armando Flores:** O sea, está interesante lo que estás planteando. Estoy nada más me quedé pensando en la cabeza cómo se organiza, pero es algo parecido a lo que Sí, ahorita lo lo platicamos.
+
+**Daniel Escribano:** lo y te lo puedo hasta medio presentar.
+
+**Armando Flores:** Vamos al otro.
+
+**Daniel Escribano:** No lo tengo terminado, pero te lo puedo hasta medio presentar. Vamos a la otra. Ah.
+
+### **La transcripción finalizó después de 00:28:12**
