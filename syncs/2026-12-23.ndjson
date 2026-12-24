@@ -20,3 +20,4 @@
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-23T21:46:04+00:00"}
 {"creados": [], "leg": "inbound", "source": "gmail", "suprimidos": [{"detail": "^\\s*invitation:", "item_id": "1a2a4747a25d4b66", "reason": "meta", "source": "gmail", "subject": "Invitation: Check rápido Kavak file @ Wed Dec 23, 2026 4pm - 4:30pm (CST) (Armando Flores)", "ts": "2026-12-23T21:46:28+00:00"}], "tope_alcanzado": 0, "ts": "2026-12-23T21:46:28+00:00", "vistos": 2, "watermark": "2026-12-23T19:50:26Z", "ya_vistos": 1}
 {"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-23T21:46:29+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-23T21:46:31+00:00"}
