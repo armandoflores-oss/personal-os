@@ -18,3 +18,6 @@
 {"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-24T19:46:29+00:00"}
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-24T21:46:06+00:00"}
 {"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-24T21:46:26+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-24T21:46:28+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-24T23:45:33+00:00"}
+{"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-24T23:45:51+00:00"}
