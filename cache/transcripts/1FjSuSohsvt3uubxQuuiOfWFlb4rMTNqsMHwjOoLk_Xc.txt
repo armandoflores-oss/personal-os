@@ -1,6 +1,8 @@
-# **✍️ Quick notes**
+Daily Huddle - Ops MX - 2026/12/23 09:30 CST - Notes by Gemini
 
-## **Daily Huddle - Ops MX**
+# Quick notes
+
+## Daily Huddle - Ops MX
 
 Dec 23, 2026
 
@@ -8,25 +10,23 @@ Dec 23, 2026
 
 Equipment status review established connectivity checks and command center monitoring priorities for driver operations.
 
-## **Tesla drivers and command center monitoring**
+## Tesla drivers and command center monitoring
 
   - Discussed Tesla drivers in coordination with command center trials and system monitoring.
 
-## **Finance and operational reviews**
+## Finance and operational reviews
 
   - Referenced general finance topics alongside the status of coaching activities.
 
-## **Next steps**
+## Next steps
 
 *No suggested next steps were found for this meeting.*
 
-# **Full notes**
+# Full notes
 
 Dec 23, 2026
 
-## **Daily Huddle - Ops MX**
-
-### **Summary**
+### Summary
 
 Equipment status review established connectivity checks and command center monitoring priorities for driver operations.
 
@@ -39,18 +39,12 @@ Driver trials monitors were reviewed alongside command center details. Operation
 **Finance Operations Finalized**
 Finance and coach tasks were confirmed as completed. The team concluded the session after aligning on operational readiness.
 
-### **Details**
+### Details
 
 **Wi-Fi Connector and Equipment Status**: Jose Duran and Uriel Vargas discussed the Wi-Fi connector and equipment checks, while Julia Diaz and Cristian Arizmendi participated in the initial conversational exchange.
 
------
-
 **Tesla Vehicle References**: Uriel Vargas, Julia Diaz, Jose Duran, and Cristian Arizmendi briefly referenced Tesla vehicles along with mentions of Cancun and Mexico.
 
------
-
 **Command Center and Driver Trials**: Julia Diaz, Cristian Arizmendi, and Diego Diaz discussed driver trials monitors, while Diego Diaz brought up details concerning the command center and drivers.
-
------
 
 **Finance and Driver Operations**: Julia Diaz, Diego Diaz, and Jose Duran addressed driver details and address confusion, with Julia Diaz noting that finance and the coaches work was completed before ending the meeting.
