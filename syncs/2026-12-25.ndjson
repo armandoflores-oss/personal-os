@@ -3,3 +3,6 @@
 {"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-25T14:45:53+00:00"}
 {"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-25T14:45:55+00:00"}
 {"leg": "heartbeat", "stage": "start", "task": "brief-personal-os", "ts": "2026-12-25T15:08:41+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "brief-personal-os", "ts": "2026-12-25T15:09:50+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-25T16:45:31+00:00"}
+{"cambiadas": 0, "cards": 177, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-25T16:45:44+00:00"}
