@@ -14,12 +14,15 @@
 - **T-183** Seguimiento con Gmail: Solid offer
 - **T-187** Seguimiento con Camb: Draiver SaaS Invoicing US - Mexico
 - **T-189** Enviar a Gruhaber: **FACT DRIVERDO DICIEMBRE-26//03 JUEGOS**
+- **T-190** Responder a Podium: Book service appointments after hours with Voice AI
+- **T-191** Seguimiento con Kavak: Draiver SaaS Invoicing US - Mexico
 
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
 
 ## Reuniones España
 - **T-188** - Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes 
+- **T-192** La operación enfrentó limitaciones severas de tiempo debido a que la ruta implicaba trasladarse a Valencia, recoger otro
 
 ## Pipeline estratégico
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
