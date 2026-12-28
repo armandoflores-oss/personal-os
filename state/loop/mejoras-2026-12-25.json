@@ -1,0 +1,11 @@
+{"mejoras":[
+  {"titulo":"El cierre por correo enviado no debe bastar con el nombre de una persona",
+   "toca":"ingesta, etapa outbound (match de tokens para cerrar tareas)",
+   "por":"T-185 (subir el precio del viaje de Hartman del día 28) se cerró el 22-dic con el correo 'Congreso Faconauto 2027': solo coincidían 'daniel' y 'escribano'. Exigir al menos un token del asunto de la tarea, sin contar nombres propios. Revisar si T-185 sigue viva."},
+  {"titulo":"Antes de abrir una cotización, revisar si alguien del equipo ya contestó en el hilo",
+   "toca":"rutina de ingesta de gmail (creación de tareas) y revisión de las abiertas",
+   "por":"Única corrección de la semana: una cotización que José Durán u otro del equipo ya contestó no es pendiente de Armando. Leer el hilo completo y no solo el último mensaje antes de abrirla o mantenerla."},
+  {"titulo":"No abrir tareas desde respuestas automáticas",
+   "toca":"clasificador de la rutina de ingesta de gmail (patrones meta)",
+   "por":"T-184 se abrió el 21-dic desde un correo con asunto 'Autosvar:' (respuesta automática en sueco). Agregar a los patrones meta: Autosvar, Automatic reply, Respuesta automática."}
+]}
