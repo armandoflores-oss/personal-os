@@ -18,6 +18,7 @@
 - **T-191** Seguimiento con Kavak: Draiver SaaS Invoicing US - Mexico
 - **T-194** Seguimiento con Mx: ¿A dónde vamos a volar en 2027?
 - **T-195** Seguimiento con Sigortaladim: Solid offer
+- **T-196** Enviar a Mendel: Seguimiento de saldo pendiente - Solicitud de estatus de pago | DRIVERDO
 
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot

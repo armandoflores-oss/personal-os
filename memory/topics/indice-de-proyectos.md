@@ -7,7 +7,7 @@ no_weave: true
 
 _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Generado por `scripts/weave.py`; no editar a mano._
 
-**48 cards**
+**50 cards**
 
 - [[24-sep-2026-quito|24 sep 2026: Armando quito el candado sobre ~/.claude/settings.json, asi que aho]]
 - [[a-1-razon-social-matriz|A-1 (razon social de la matriz UK para COGESA) descartada: solo vuelve a ser acc]]
@@ -15,6 +15,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[arranca-17-dic-2026|Arranca (17-dic-2026) el plan de control de fugas con conductores MX: fuel, case]]
 - [[ayvens-mexico-decisiones-finales|Ayvens México: en decisiones finales de contrato (dic 2026).]]
 - [[borusan-agenda-junta-seguimiento|Borusan: Armando agenda junta de seguimiento con Fede y Nico]]
+- [[captacion-sellos-csd-conductores|Captación de sellos (CSD) a conductores MX arrancó: CAMB mandó el primer comunic]]
 - [[carta-responsiva-escribe-9-sep|Armando escribe hoy (9 sep 2026) a Julianna por la carta responsiva.]]
 - [[carta-responsiva-juliana-confirmo-puede|Juliana confirmó que sí se puede usar la carta responsiva: T-9 deja de estar esp]]
 - [[centauro-arranque-piloto-9|El arranque del piloto Centauro (9 sep 2026) no salió bien según Dani; queda dud]]
@@ -22,6 +23,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[discutir-julia-cristian-arizmendi|Discutir con Julia (y Cristian Arizmendi) el plan de control de fugas con conduc]]
 - [[ftl-hauler-planner-estructura|FTL hauler planner, estructura comercial acordada con Nico (WhatsApp 1-dic-2026)]]
 - [[junta-tax-mexico-17|Junta Tax Mexico (17 dic 2026): pedir los sellos (CSD) a los conductores recuper]]
+- [[kavak-drivers-nuevos-mx|Drivers nuevos MX: obligatorio entregar credenciales fiscales (CSD) e IMSS al al]]
 - [[mercado-libre-mx-nuevas|Mercado Libre (MX): nuevas pláticas abiertas (dic 2026).]]
 - [[p-3-reunion-ocurrio-demo|P-3 cerrada: la reunion ya ocurrio y el demo se hizo en vivo, no hubo que grabar]]
 - [[p-4-modulo-n18-kevin|P-4 (modulo N18 con Kevin) descartada: no es accionable de Armando.]]

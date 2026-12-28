@@ -11,8 +11,8 @@ atención. Está aquí por si algún día quieres ver cómo creció._
 
 ## 2026-12-28
 
-  - Tamaño: 48 proyectos · 61 reglas · 32 contexto · 11 gente · 1 fuentes
-  - Sin cards nuevas.
+  - Tamaño: 50 proyectos · 61 reglas · 32 contexto · 11 gente · 1 fuentes
+  - **projects**: [[captacion-sellos-csd-conductores]], [[kavak-drivers-nuevos-mx]]
 
 ## 2026-12-25
 

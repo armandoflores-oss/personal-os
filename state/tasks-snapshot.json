@@ -1445,6 +1445,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "483fb6e29278": {
+  "action": "enviar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-196",
+  "counterparty": "mendel",
+  "created": "2026-12-28T23:46:54+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Hemos notado que su pago ya presenta varios días de retraso, por lo que agradeceríamos nos pudiera compartir el estatus actual del mismo.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2bf0ac51443729",
+  "status": "open",
+  "task_id": "483fb6e29278",
+  "title": "Enviar a Mendel: Seguimiento de saldo pendiente - Solicitud de estatus de pago | DRIVERDO",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "4a32890ac91e": {
   "action": "enviar",
   "applied": false,

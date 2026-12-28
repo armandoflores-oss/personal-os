@@ -4014,3 +4014,8 @@
 {"detail": "", "item_id": "1a2bdf04084c13f6", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: 5TDYZRFH8KS303988 _ ORDENES INTERNAS _ SOLICITUD DE PIEZAS", "ts": "2026-12-28T19:51:14+00:00"}
 {"detail": "", "item_id": "1a2bdf0eee03613d", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: 5TDYZRFH8KS303988 _ ORDENES INTERNAS _ SOLICITUD DE PIEZAS", "ts": "2026-12-28T19:51:14+00:00"}
 {"detail": "^\\s*invitation:", "item_id": "1a2be82fc7cf0ce1", "reason": "meta", "source": "gmail", "subject": "Invitation: Drivers Ganancia Garantizada @ Tue Dec 29, 2026 12pm - 1pm (CST) (Armando Flores)", "ts": "2026-12-28T21:50:28+00:00"}
+{"detail": "", "item_id": "1a2beb2e8e364ccd", "reason": "sin_compromiso", "source": "gmail", "subject": "BASE DE DATOS DE DRIVERS 2026", "ts": "2026-12-28T23:46:54+00:00"}
+{"detail": "", "item_id": "1a2bef3e8aeba6c9", "reason": "sin_compromiso", "source": "gmail", "subject": "Aprovação de Proposta - Início em 11 de Janeiro", "ts": "2026-12-28T23:46:54+00:00"}
+{"detail": "", "item_id": "1a2bef49b20d7e2e", "reason": "sin_compromiso", "source": "gmail", "subject": "Document shared with you: \"Offer Letter - Karen Gallego.docx\"", "ts": "2026-12-28T23:46:54+00:00"}
+{"detail": "", "item_id": "1a2bf07297591fe5", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: PROPUESTA DE DRAIVERS FIJOS POR MES - ATENCION CLIENTE EDENRED", "ts": "2026-12-28T23:46:54+00:00"}
+{"action": "enviar", "counterparty": "tesla", "detail": "ya abierto en T-152", "item_id": "1a2bf09cd0645d12", "reason": "duplicado", "source": "gmail", "subject": "Re: Re: Tesla - Draiver - LARMEX Monterrey to Punto Valle Q4 2026 Dic", "ts": "2026-12-28T23:46:54+00:00"}
