@@ -16,6 +16,8 @@
 - **T-189** Enviar a Gruhaber: **FACT DRIVERDO DICIEMBRE-26//03 JUEGOS**
 - **T-190** Responder a Podium: Book service appointments after hours with Voice AI
 - **T-191** Seguimiento con Kavak: Draiver SaaS Invoicing US - Mexico
+- **T-194** Seguimiento con Mx: ¿A dónde vamos a volar en 2027?
+- **T-195** Seguimiento con Sigortaladim: Solid offer
 
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
