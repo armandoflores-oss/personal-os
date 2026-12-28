@@ -4013,3 +4013,4 @@
 {"action": "enviar", "counterparty": "kavak", "detail": "ya abierto en T-191", "item_id": "1a2bdeaf16855c99", "reason": "duplicado", "source": "gmail", "subject": "Re: Draiver SaaS Invoicing US - Mexico", "ts": "2026-12-28T19:51:14+00:00"}
 {"detail": "", "item_id": "1a2bdf04084c13f6", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: 5TDYZRFH8KS303988 _ ORDENES INTERNAS _ SOLICITUD DE PIEZAS", "ts": "2026-12-28T19:51:14+00:00"}
 {"detail": "", "item_id": "1a2bdf0eee03613d", "reason": "sin_compromiso", "source": "gmail", "subject": "RE: 5TDYZRFH8KS303988 _ ORDENES INTERNAS _ SOLICITUD DE PIEZAS", "ts": "2026-12-28T19:51:14+00:00"}
+{"detail": "^\\s*invitation:", "item_id": "1a2be82fc7cf0ce1", "reason": "meta", "source": "gmail", "subject": "Invitation: Drivers Ganancia Garantizada @ Tue Dec 29, 2026 12pm - 1pm (CST) (Armando Flores)", "ts": "2026-12-28T21:50:28+00:00"}
