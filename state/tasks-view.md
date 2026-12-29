@@ -29,6 +29,7 @@
 
 ## Pipeline estratégico
 - **T-152** Seguimiento con Tesla: Claim 1989 payment request Tesla MX, trip 4113460.2 VIN LRW3E7ET8SC509438
+- **T-197** Responder a Tesla: Notes: “Weekly Product & Ops Draiver Spain” Dec 29, 2026
 
 ## Operación semanal y márgenes
 - **T-173** Discutir con Julia y Cristian Arizmendi el plan de control de fugas con conductores · vence 2026-12-21

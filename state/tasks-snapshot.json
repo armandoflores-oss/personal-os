@@ -3053,6 +3053,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "87901c23598e": {
+  "action": "responder",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-197",
+  "counterparty": "tesla",
+  "created": "2026-12-29T16:47:04+00:00",
+  "domain": "pipeline-estrategico",
+  "due_date": null,
+  "evidence": "Daniel Escribano solicitó que las modificaciones de planes notifiquen directamente a los conductores sobre los cambios.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2c2a1afdf6a0e8",
+  "status": "open",
+  "task_id": "87901c23598e",
+  "title": "Responder a Tesla: Notes: “Weekly Product & Ops Draiver Spain” Dec 29, 2026",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "87c2d4f5e363": {
   "action": "enviar",
   "applied": false,
