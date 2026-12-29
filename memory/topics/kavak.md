@@ -14,6 +14,7 @@ _Hub. Concentra la densidad de enlaces para que las cards sueltas se mantengan l
 ## Contexto
 
 - [[kavak-draiverdo-espana-estructura|DRAIVERDO España — estructura y modelo operativo]]
+- [[kavak-viajes-lerma-mexico|Kavak: los viajes Lerma–México y los locales no deben llevar casetas; si las hay]]
 - [[nico-ariza-canal-contacto|Nico Ariza: canal de contacto]]
 
 ---
