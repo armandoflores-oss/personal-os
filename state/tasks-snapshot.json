@@ -26,6 +26,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "005758beeb48": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-201",
+  "counterparty": null,
+  "created": "2026-12-30T18:06:11+00:00",
+  "domain": "reuniones-espana",
+  "due_date": "2027-01-04",
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "005758beeb48",
+  "title": "Revisar con Dani la franquicia actual de AXA y la propuesta de Lagun Aro",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "01dfe48f47f9": {
   "action": "otro",
   "applied": false,

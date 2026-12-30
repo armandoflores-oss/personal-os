@@ -27,6 +27,7 @@
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot
 
 ## Reuniones España
+- **T-201** Revisar con Dani la franquicia actual de AXA y la propuesta de Lagun Aro · vence 2027-01-04
 - **T-188** - Consultar con recursos humanos el adelanto del pago de nómina para verificar si pueden dejarla preparada mañana antes 
 - **T-192** La operación enfrentó limitaciones severas de tiempo debido a que la ruta implicaba trasladarse a Valencia, recoger otro
 
