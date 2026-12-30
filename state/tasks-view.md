@@ -21,6 +21,7 @@
 - **T-196** Enviar a Mendel: Seguimiento de saldo pendiente - Solicitud de estatus de pago | DRIVERDO
 - **T-198** Responder a Vendors: Resolvé tu consulta hoy con el Asistente de Vendor Hub  🟡
 - **T-199** Estrategia de Contratación y Vacantes de Drivers: Josue Vader Luevano Medina indicó que se está presionando a LOB para a
+- **T-200** Revisar a Pexcard: Alert: Suspicious activity for Pedro Sanchez S
 
 ## Operación Kavak
 - **T-186** Responder a Kavak: Seguimiento Kavak x HappyRobot

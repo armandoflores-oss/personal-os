@@ -7,7 +7,7 @@ no_weave: true
 
 _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Generado por `scripts/weave.py`; no editar a mano._
 
-**50 cards**
+**52 cards**
 
 - [[24-sep-2026-quito|24 sep 2026: Armando quito el candado sobre ~/.claude/settings.json, asi que aho]]
 - [[a-1-razon-social-matriz|A-1 (razon social de la matriz UK para COGESA) descartada: solo vuelve a ser acc]]
@@ -20,6 +20,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[carta-responsiva-juliana-confirmo-puede|Juliana confirmó que sí se puede usar la carta responsiva: T-9 deja de estar esp]]
 - [[centauro-arranque-piloto-9|El arranque del piloto Centauro (9 sep 2026) no salió bien según Dani; queda dud]]
 - [[clicars-adenda-hermes-alinea|Clicars, adenda Hermes: Armando alinea con Nico la postura de apertura sobre la]]
+- [[decision-empezar-timbrar-sellos|Decisión: empezar a timbrar con los sellos que ya se tengan, como prueba, para v]]
 - [[discutir-julia-cristian-arizmendi|Discutir con Julia (y Cristian Arizmendi) el plan de control de fugas con conduc]]
 - [[ftl-hauler-planner-estructura|FTL hauler planner, estructura comercial acordada con Nico (WhatsApp 1-dic-2026)]]
 - [[junta-tax-mexico-17|Junta Tax Mexico (17 dic 2026): pedir los sellos (CSD) a los conductores recuper]]
@@ -32,6 +33,7 @@ _Todo lo que el sistema sabe sobre frentes de trabajo, abiertos y cerrados. Gene
 - [[penske-sesion-dan-rizzo|Armando ya tuvo la sesión con Dan Rizzo sobre el caso Penske (antes del 13-sep-2]]
 - [[propuso-17-dic-2026|Armando propuso (17 dic 2026) otras palancas para compensar el impacto fiscal, e]]
 - [[rafa-17-dic-2026|Rafa quedó (17 dic 2026) de mandar a Armando el mensaje final a conductores, las]]
+- [[reciben-sellos-csd-conductores|Ya se reciben sellos (CSD) de conductores por WhatsApp; revisión de avances acor]]
 - [[suspension-angel-niquete-velocidad|Suspensión de Angel Niquete por velocidad]]
 - [[t-140-pendiente-mandar-ftl-propuesta|T-140 · Pendiente de Armando: mandar a FTL la propuesta del Hauler Planner; draf]]
 - [[t-22-manos-artur-contesta|T-22 quedó en manos de Artur: él le contesta a Paloma cómo llegan shipper, carri]]

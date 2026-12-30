@@ -5234,6 +5234,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "ebd0c09a46c3": {
+  "action": "revisar",
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-200",
+  "counterparty": "pexcard",
+  "created": "2026-12-30T14:47:34+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": "Please review all recent transactions on the above card, including approvals, declines and reversals.",
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": "gmail:1a2c4b88b35e5d02",
+  "status": "open",
+  "task_id": "ebd0c09a46c3",
+  "title": "Revisar a Pexcard: Alert: Suspicious activity for Pedro Sanchez S",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "ec52174721aa": {
   "action": null,
   "applied": false,
