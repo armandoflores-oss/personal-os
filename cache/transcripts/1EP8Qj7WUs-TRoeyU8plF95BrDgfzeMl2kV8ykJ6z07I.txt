@@ -1,42 +1,26 @@
 Diaria Spain Launch - 2026/12/28 08:30 CST - Notes by Gemini
 
-# Notas rápidas
-
-## Diaria Spain Launch
-
 dic 28, 2026
+Invitado: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com, declinó)
 
-Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), ~~Artur Morais~~ (artur.morais@draiver.com)
-
+Notas rápidas
 Problemas de transporte por cancelación urgente con estrategias de control y gestión de personal.
 
-## Gestión de incidencias de transporte y conductores nuevos
+Gestión de incidencias de transporte y conductores nuevos
+- Daniel resolvió una cancelación de última hora de un conductor nuevo para un transporte doble.
+- El transporte doble implicaba rutas desde Madrid hasta Valencia y desde Valencia hasta Alicante.
+- Las recogidas sufrieron demoras de 1 hora tanto en Madrid como en Valencia.
+- El servicio llegó con el tiempo justo debido al cierre de Alicante a las 19:00.
+- El equipo completó 4 transportes el sábado por la mañana y 3 o 4 en Nochebuena.
+- Se realizan llamadas de seguimiento a los conductores nuevos utilizando las alertas del sistema Cabac.
 
-  - Daniel resolvió una cancelación de última hora de un conductor nuevo para un transporte doble.
-  - El transporte doble implicaba rutas desde Madrid hasta Valencia y desde Valencia hasta Alicante.
-  - Las recogidas sufrieron demoras de 1 hora tanto en Madrid como en Valencia.
-  - El servicio llegó con el tiempo justo debido al cierre de Alicante a las 19:00.
-  - El equipo completó 4 transportes el sábado por la mañana y 3 o 4 en Nochebuena.
-  - Se realizan llamadas de seguimiento a los conductores nuevos utilizando las alertas del sistema Cabac.
+Disponibilidad del personal y vacaciones
+- Artur y Lucía disfrutan de sus vacaciones, mientras Artur apoya puntualmente respondiendo diversas gestiones.
 
-## Disponibilidad del personal y vacaciones
-
-  - Artur y Lucía disfrutan de sus vacaciones, mientras Artur apoya puntualmente respondiendo diversas gestiones.
-
-## Próximos pasos
-
+Próximos pasos
 No se encontraron próximos pasos sugeridos para esta reunión.
 
-# Notas completas
-
-dic 28, 2026
-
-## Diaria Spain Launch
-
-Invitado Daniel Escribano, Armando Flores, ~~Artur Morais~~
-
-### Resumen
-
+Resumen
 Problemas de transporte por cancelación urgente con estrategias de control y gestión de personal.
 
 Incidencias de Transporte Sábado
@@ -48,7 +32,7 @@ Se discutió el control mediante alertas de Cabac debido a problemas frecuentes 
 Disponibilidad del Personal
 Parte del equipo estuvo de vacaciones aunque disponible para gestiones clave. La situación actual se consideró una oportunidad de aprendizaje para dominar el sistema operativo.
 
-### Detalles
+Detalles
 
 Incidencias de Transporte en Sábado y Cancelación de Conductores: Daniel Escribano informó sobre un problema ocurrido el sábado por la mañana cuando un conductor nuevo canceló en el último momento un servicio de transporte de clicas, el cual era un transporte doble que requería recoger un vehículo en Madrid para entregarlo en Valencia, y luego recoger otro en Valencia para entregarlo en Alicante. Daniel Escribano tuvo que buscar de urgencia un conductor alternativo, lo que generó retrasos y quejas de los clientes. Armando Flores señaló que la dificultad para encontrar reemplazos se debió a que gran parte de la población en Madrid se tomó el fin de semana como puente largo, aunque destacó que lograron sacar cuatro transportes esa mañana y una cantidad similar en Nochebuena (00:03:36).
 
@@ -58,14 +42,9 @@ Retrasos Logísticos y Tiempos de Entrega en las Rutas: Tras la cancelación de 
 
 Disponibilidad de Personal y Operativa del Equipo: Armando Flores preguntó si Artur se había conectado o brindado apoyo durante las incidencias, a lo que Daniel Escribano respondió que tanto Artur como Lucía se encuentran de vacaciones para liquidar días pendientes, aunque Artur ha estado pendiente y respondiendo a diversas gestiones. Armando Flores manifestó su expectativa de incorporar a alguien pronto, mientras que Daniel Escribano valoró la situación actual como una oportunidad de aprendizaje para dominar completamente el sistema. Finalmente, Daniel Escribano reiteró que lo prioritario es asegurar que el trabajo se complete de manera efectiva (00:06:21).
 
-# Transcripción
+Transcripción
 
-dic 28, 2026
-
-## Diaria Spain Launch - Transcripción
-
-### 00:01:49
-
+00:01:49
 Armando Flores: Hola, Dani.
 Daniel Escribano: Hola, Armando, ¿cómo estás?
 Armando Flores: Tú, ¿qué tal lo pasaste?
@@ -81,8 +60,7 @@ Daniel Escribano: Sí, un poquito. Sí, sí, han sido días de movimiento, pero 
 Armando Flores: Vi que hubo movimientos.
 Daniel Escribano: problemas el sábado por la mañana, eh, pero bueno, nada que no se pudiera solucionar. Así que
 
-### 00:03:36
-
+00:03:36
 Armando Flores: Pero que los mismos de de siempre del que no está el vehículo, cosas por el estilo o
 Daniel Escribano: lo del sábado fue que canceló un conductor nuevo en el último momento justo de la salida y era un transporte de clicas, el segundo transporte que lo hacemos en a clicas,
 Armando Flores: qué poca madre.
@@ -91,8 +69,7 @@ Armando Flores: Sí.
 Daniel Escribano: recogía en Valencia y entregaba en Alicante. Entonces, claro, corriendo, pero bueno, al final lo solucionamos y ha dado un poco de problemas también porque llegaron tarde, se han quejado y bueno, ya sabes, pero por lo menos lo solventamos.
 Armando Flores: Yo creo que también nos lo dieron porque nadie lo iba a tomar ese día, ¿no? Sábado. Y eso yo creo que la gente estaba, o sea, este fin de semana lo han tomado largo, ¿no? Casi todos en Madrid.
 
-### 00:04:33
-
+00:04:33
 Daniel Escribano: Sí, pero bueno, nosotros sacamos tres transportes, bueno, cuatro al final porque uno fue doble, ¿no? Tres, cuatro transportes sacamos. 1, dos, 3, correcto. Cuatro transportes, cuatro coches sacamos el por la mañana y el y en Nochebuena también
 Armando Flores: Sí,
 Daniel Escribano: sacamos otros tres o cuatro, me parece.
@@ -105,8 +82,7 @@ Daniel Escribano: Sí, a mí me pasa y les llamo y les escribo. De hecho,
 Armando Flores: Sí.
 Daniel Escribano: eh, le hago le doy mucho cariño precisamente por miedo a, ¿sabes?
 
-### 00:05:26
-
+00:05:26
 Armando Flores: Hm.
 Daniel Escribano: Y además este me da rabia precisamente porque hablé con él. Preguntó también lo de la deducción del IRPF, le dije que por defecto viene el 15% y me dice, "Ya, pero es que a mí en otras empresas me descuentan el 7%. digo, "Vale, digo, pues mándanoslo de la gestoría que no pasa nada, que te lo regulamos, o sea, que le di cariño,
 Armando Flores: Aha.
@@ -116,8 +92,7 @@ Daniel Escribano: ya me lo sé." Y le mandé el manual, "Oye, cualquier cosa que
 Armando Flores: Mhm.
 Daniel Escribano: pero lo recogieron como a la 1. ¿Cuál es el problema? que tenían que ir de aquí a Valencia,
 
-### 00:06:21
-
+00:06:21
 Armando Flores: Sí.
 Daniel Escribano: en Valencia coger otro, entregar en Alicante, pero es que en Alicante cerraban a las 7 de la tarde, entonces iba muy justo y encima cuando llegó tardaron una hora en darle el coche en Madrid, otra hora en darle el coche en Valencia, pero bueno, que es es el pan nuestro de cada día, si es que ya lo sabemos, o sea, que tampoco es es problema,
 Armando Flores: Pero Artur no se conectó ni ni apoyó en esto ahorita.
@@ -133,4 +108,4 @@ Daniel Escribano: Lo importante es que se haga el trabajo, que es lo que nos int
 Armando Flores: sí. Este tenía una junta a las 8 de la mañana, no la había visto. ¿Quién sabe de qué era. Ah, también.
 Daniel Escribano: Os he mandado un email. Espera, quita las notas. Voy a quitar las notas. A ver.
 
-### La transcripción finalizó después de 00:07:48
+La transcripción finalizó después de 00:07:48

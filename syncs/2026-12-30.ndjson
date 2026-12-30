@@ -7,3 +7,5 @@
 {"creados": [], "leg": "inbound", "source": "drive", "suprimidos": [{"detail": "", "item_id": "158hyyi2lqKpatDs7NvCaYpZKMDxuV37W6Rjc8Hdz7sU", "reason": "sin_compromiso", "source": "drive", "subject": "Configuración de precio fijo: Zapata, Ford y Tesla - 2026/12/29 16:00 CST - Notes by Gemini", "ts": "2026-12-30T14:47:35+00:00"}], "tope_alcanzado": 0, "ts": "2026-12-30T14:47:35+00:00", "vistos": 1, "watermark": "2026-12-29T23:59:58Z", "ya_vistos": 0}
 {"casi": [{"asunto": "RE: Revisión status contrato DRIVERDO - AYVENS", "code": "T-187", "token": "draiver"}], "cerrados": [], "leg": "outbound", "revisados": 2, "ts": "2026-12-30T14:47:35+00:00"}
 {"cambiadas": 0, "cards": 185, "huerfanas": 0, "leg": "tejido", "ts": "2026-12-30T14:47:36+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-30T14:47:39+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "brief-personal-os", "ts": "2026-12-30T15:08:37+00:00"}

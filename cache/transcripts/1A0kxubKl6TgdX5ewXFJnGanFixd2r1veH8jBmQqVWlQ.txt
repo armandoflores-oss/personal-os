@@ -1,34 +1,19 @@
 Daily Huddle - Ops MX - 2026/12/28 09:29 CST - Notes by Gemini
 
-# Quick notes
-
-## Daily Huddle - Ops MX
-
 Dec 28, 2026
+Invited: Uriel Vargas (uriel.vargas@driverdo.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@draiver.com), Diego Diaz (diego.diaz@draiver.com), camila.flores@draiver.com, Jose Duran (jose.duran@driverdo.com), Gerardo Acosta (gerardo.acosta@kavak.com)
 
-Uriel Vargas (uriel.vargas@driverdo.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@draiver.com), Diego Diaz (diego.diaz@draiver.com), camila.flores@draiver.com, Jose Duran (jose.duran@driverdo.com), Gerardo Acosta (gerardo.acosta@kavak.com)
-
+Quick notes
 Program and driver review established Tesla setup parameters and regional management details.
 
-## Driver setup and configuration
+Driver setup and configuration
+- Driver setup options involving Tesla vehicles were briefly explored.
+- Mexico was referenced during the driver logistics discussion.
 
-  - Driver setup options involving Tesla vehicles were briefly explored.
-  - Mexico was referenced during the driver logistics discussion.
-
-## Next steps
-
+Next steps
 No suggested next steps were found for this meeting.
 
-# Full notes
-
-Dec 28, 2026
-
-## Daily Huddle - Ops MX
-
-Invited Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
-
-### Summary
-
+Summary
 Program and driver review established Tesla setup parameters and regional management details.
 
 Initial Program Discussion
@@ -40,7 +25,7 @@ Technical setup elements involving Tesla and conductors were evaluated. The team
 Driver Management Details
 Regional topics concerning drivers were reviewed alongside specific operational figures. Management finalized the approach for handling 61 regional assets.
 
-### Details
+Details
 
 Initial Program and Driver Discussion: Jose Duran, Uriel Vargas, Cristian Arizmendi, and Julia Diaz exchanged brief remarks touching upon a program and driver references during the opening portion of the meeting.
 

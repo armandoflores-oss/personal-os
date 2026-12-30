@@ -1,0 +1,89 @@
+Weekly Kavak / Draiver Leaders - 2026/12/29 11:01 CST - Notes by Gemini
+
+dic 29, 2026
+Invitado: Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com), josue.luevano@kavak.com, Gerardo Acosta (gerardo.acosta@kavak.com), Diego Diaz (diego.diaz@draiver.com), jose.reyes.r@kavak.com, Cristian Arizmendi (cristian.arizmendi@driverdo.com), Fede Ranero (fede.ranero@driverdo.com, declinó), aristides.calvani@kavak.com (declinó)
+
+Notas rápidas
+Revisión de métricas operativas y backlog con discusiones sobre automatización y herramientas tecnológicas
+
+Validación de seguridad social y procesos de CAM
+- El número de seguridad social es obligatorio para nuevos conductores desde el 22 de diciembre.
+- El documento adjunto de seguridad social se mantiene como opcional en el sistema.
+
+Desempeño operativo y crecimiento del backlog
+- La semana corta redujo un 15% los volúmenes entregados con un cumplimiento del 63%.
+- El backlog aumentó a 1551 autos debido a un incremento del 82% en solicitudes.
+- Ciudad de México, Guadalajara, Querétaro y León concentran las mayores alertas operativas actuales.
+- El 72% del backlog requiere capacidad de movimientos y el 28% corresponde a depuración.
+
+Optimización de rutas y herramientas de operación
+- Jose Duran explicó la lógica de pernocta y paradas provisionales en traslados largos.
+- El sistema Legacy es preferido sobre Command Center por su velocidad operativa inmediata.
+- Existen 40 servicios disponibles del ARM 5 para optimizar las operaciones de ruta.
+
+Centralización de la plataforma Data Bricks
+- Josue Vader Luevano Medina anunció una vista centralizada en Data Bricks para enero.
+- Network Architect permitirá gestionar servicios a nivel nacional sin requerir autorizaciones previas.
+
+Resumen
+Revisión de métricas operativas y backlog con discusiones sobre automatización y herramientas tecnológicas
+
+Automatización y métricas operativas
+Desarrollo de automatización para notificar sobre el número de seguridad social en nuevos ingresos. Presentación de métricas con 1,748 unidades entregadas y un incremento del backlog operativo hasta 1,551 autos.
+
+Planificación de rutas y costos
+Discusión sobre la limitación de personal regional que eleva los tiempos de ciclo y la necesidad de optimizar costos de traslados. Análisis de la modificación de rutas y costos directamente desde Sales Force.
+
+Herramientas y sistemas operativos
+Preferencia por el sistema Legacy frente a las demoras operativas presentadas en Command Center. Anuncio del lanzamiento de una nueva herramienta en Data Bricks para centralizar la visibilidad nacional.
+
+Decisiones
+Acordada
+- Implementación de tablero centralizado en DataBricks: Se estableció que el tablero en DataBricks sea la única vista operativa disponible a partir de la segunda semana de enero, bloqueando las demás vistas.
+
+Próximos pasos
+
+Sin asignar
+- Revisar el porcentaje de ingresos de drivers con documento de número de seguridad social sobre el porcentaje de driver pay, además de verificar con el equipo de CAM si se ha recibido respuesta respecto al nuevo proceso con los drivers.
+- Limpiar y depurar la plantilla de conductores involucrados en robo de combustible comenzando con 3 personas identificadas inicialmente para incluirlas en la lista negra.
+- Depurar los servicios logísticos del backlog de Kavak eliminando registros duplicados y unidades sustituidas, además de confirmar disponibilidades e intervenir con bonos durante el corte del 31 de diciembre y el 1 y 2 de enero.
+- Escalar los problemas de acceso y lentitud entre Legacy y Command Center para solucionar el bloqueo que impide ingresar al portal anterior y optimizar los tiempos de actualización al cancelar o sustituir unidades.
+- Alistar los servicios vivos en Network Architect asegurando que estén en estado ready to shift para su traslado a nivel nacional.
+
+Josue Vader Luevano Medina
+- Enviar contactos de exconductores de Lerma y la ciudad a Cristian Arizmendi o a Julia Diaz para evaluar su documentación y registrarlos bajo sus términos y condiciones.
+- Revisar en privado el proceso de cancelación y reestructuración de trips con Jose Duran y Diego Diaz para mostrar cómo liberar y volver a rutear unidades de manera inmediata en Legacy.
+- Ejecutar los ajustes operativos para lograr una mejora notable durante la primera semana de enero.
+- Gestionar la operación de lobo considerando su impacto en los traslados y la logística general de los conductores.
+- Enviar el enlace de acceso a Data Bricks a Julia Diaz y al equipo para que verifiquen su ingreso a la plataforma.
+- Bloquear las vistas anteriores en la plataforma para dejar únicamente activa la nueva herramienta centralizada durante la segunda semana de enero, una vez que se confirme el acceso de todos.
+
+Julia Diaz
+- Revisar la forma en que el equipo está ruteando las unidades para identificar qué servicios no se están asignando y mejorar la conexión de viajes de ida y vuelta.
+
+Gerardo Acosta Romero
+- Limpiar el inventario pendiente utilizando los 40 servicios disponibles del ARM 5 a más tardar entre el resto de esta semana y la próxima.
+
+Diego Diaz
+- Verificar el acceso a Data Bricks mediante el enlace proporcionado antes de que se bloqueen las vistas anteriores en la segunda semana de enero.
+
+Jose Duran
+- Verificar el acceso a Data Bricks mediante el enlace proporcionado antes de que se bloqueen las vistas anteriores en la segunda semana de enero.
+
+Detalles
+
+Automatización y Validación del Número de Seguridad Social para Drivers: Cristian Arizmendi desarrolló una automatización para notificar automáticamente a los drivers que carecen de número de seguridad social, aunque Paloma confirmó que dicho documento ya es obligatorio para los nuevos ingresos a partir del 22 de diciembre. Armando Flores y Cristian Arizmendi señalaron que se debe revisar el porcentaje de drivers registrados en relación con el driver pay, evaluando también la respuesta de CAM al nuevo proceso.
+
+Indicadores de Desempeño y Crecimiento del Backlog Operativo: Gerardo Acosta Romero presentó las métricas operativas, destacando que la semana previa tuvo un día menos de operación, resultando en un 15% menos de volumen entregado con un total de 1,748 unidades y un cumplimiento del 63% frente a la demanda. El backlog operativo se incrementó hasta alcanzar 1,551 autos al 28 de diciembre, lo que representa un aumento del 82% en solicitudes. Las zonas con mayor concentración de servicios logísticos activos son Ciudad de México con 1,034, Guadalajara con 125, Querétaro con 122, seguidas por Puebla, León, Monterrey y el sureste.
+
+Distribución de Personal y Tiempos de Ciclo Regionales: Josue Vader Luevano Medina explicó que el personal de marketplace en Guadalajara y Querétaro se ve limitado al tener que cubrir otros estados como Mazatlán, Culiacán, León, Aguascalientes y San Luis Potosí, lo que reduce la disponibilidad local de drivers y eleva los tiempos de ciclo. De acuerdo con el análisis, el 72% del backlog requiere capacidad de movimientos de driver y el 28% corresponde a tareas de depuración de datos y duplicados. Gerardo Acosta Romero advirtió que, de no implementar cambios operativos ágiles en soporte y planeación, la saturación del backlog podría proyectarse hasta febrero o abril.
+
+Estrategia de Contratación y Vacantes de Drivers: Josue Vader Luevano Medina indicó que se está presionando a LOB para asegurar 10 drivers antes del 15 de enero, sumando un déficit actual de tres vacantes para un total de 13 posiciones. Asimismo, Josue Vader Luevano Medina mencionó la opción de canalizar a exdrivers confiables que salieron en buenas condiciones, siempre bajo el cumplimiento de los términos, condiciones y validación con People.
+
+Análisis Crítico de la Planificación de Rutas y Traslados: Josue Vader Luevano Medina cuestionó la planeación de un viaje específico estructurado por Jose Duran que involucraba múltiples unidades y paradas interestatales, argumentando que se asignaron conductores de forma separada en lugar de agrupar las rutas para optimizar costos de vuelos y tiempos. Jose Duran explicó que las solicitudes llegaron desfasadas y detalló que las paradas intermedias en lugares como Minatitlán, Campeche y Cancún corresponden a pernoctas provisionales para el descanso del conductor y resguardo de la unidad.
+
+Modificación de Costos y Gestión de Trabs en Plataforma: Jose Duran aclaró que los costos de las rutas se modifican directamente desde Sales Force según las cotizaciones y puntos de recolección o entrega. Respecto a la reestructuración de viajes por desfases de tiempo, Jose Duran argumentó que prefiere conectar los viajes o mantener la ruta asignada para evitar el retrabajo de desarmar y rearmar los trips en el sistema. Josue Vader Luevano Medina y Cristian Arizmendi señalaron que es posible cancelar un trip completo para liberar las unidades como disponibles, aunque Diego Diaz advirtió sobre un retraso de 20 a 40 minutos en el reflejo de la disponibilidad en el sistema.
+
+Contraste entre Command Center y Legacy para la Operación: Josue Vader Luevano Medina y Gerardo Acosta Romero manifestaron su preferencia por el sistema Legacy debido a su rapidez y efectividad inmediata para cancelar y rutear, señalando que Command Center presenta demoras operativas significativas de hasta 40 minutos y complicaciones para realizar cambios de unidades. Gerardo Acosta Romero comentó que este problema de lentitud en Command Center ya fue reportado previamente a Paloma y Bruno.
+
+Centralización de la Red y Nueva Herramienta en Data Bricks: Josue Vader Luevano Medina anunció el lanzamiento de un enlace en Data Bricks con una pestaña denominada Network Architect, proyectada para implementarse plenamente en la segunda semana de enero. Esta herramienta busca centralizar la visibilidad de los servicios vivos a nivel nacional para las operaciones en Ciudad de México, Monterrey, Puebla, Cuernavaca y Querétaro, permitiendo a Diego Diaz, Jose Duran y el equipo gestionar y asignar unidades de cualquier región sin requerir autorizaciones cruzadas.

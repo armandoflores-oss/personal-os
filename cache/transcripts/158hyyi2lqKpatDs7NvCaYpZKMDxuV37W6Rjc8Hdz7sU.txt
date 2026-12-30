@@ -1,0 +1,108 @@
+Configuración de precio fijo: Zapata, Ford y Tesla - 2026/12/29 16:00 CST - Notes by Gemini
+
+dic 29, 2026
+Invitado: Paloma Calderon (paloma.calderon@draiver.com), Uriel Vargas (uriel.vargas@driverdo.com), Kevin Burke (kevin.burke@driverdo.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com)
+
+Notas rápidas
+Configuración de pruebas revisó errores de conductores y analizó tarifas de pago para optimizar operaciones.
+
+Configuración de tarifas y automatización en Command Center
+- Paloma Calderon presentó la estructura de payment items con markups del 30% para conductores y clientes.
+- Cristian Arizmendi notó diferencias entre las tarifas configuradas previamente y los valores mostrados en las pruebas.
+- Uriel Vargas explicó que la operación de patio requiere mover filas completas sin conocer los VIN previamente.
+- Uriel Vargas indicó que las rutas estándar utilizan notas internas y las excepciones se editan manualmente.
+- Paloma Calderon señaló que el servidor MCP permite automatizar la creación de movimientos mediante correos electrónicos.
+
+Gestión de cancelaciones y restricciones en contratistas
+- Uriel Vargas propuso exigir el VIN obligatoriamente para registrar un dry run y facilitar su rastreo.
+- Cristian Arizmendi expuso complicaciones al gestionar cancelaciones de vehículos individuales dentro de viajes con contratistas.
+- Paloma Calderon aclaró que los independent contractors no permiten finalizar anticipadamente un trip por compromisos contractuales.
+- Paloma Calderon indicó que los payment items permiten ajustar manualmente montos o agregar categorías de dry runs.
+
+Resumen
+Configuración de pruebas revisó errores de conductores y analizó tarifas de pago para optimizar operaciones.
+
+Errores de conductores y pagos
+La demostración de pruebas reveló un fallo del sistema al confirmar un viaje con conductores disponibles. El sistema genera elementos de pago separados que detallan la compensación estimada para conductores y los cobros aplicados a clientes.
+
+Diferencias operativas de planes
+La creación de planes de viaje difiere entre cuentas porque se reciben datos detallados o listas masivas sin identificaciones específicas. Se propuso utilizar notas internas para asignar tarifas fijas y explorar automatizaciones mediante servidores dedicados.
+
+Requisitos y gestión de cancelaciones
+Surgieron dudas sobre la obligatoriedad de registrar identificaciones vehiculares en traslados no realizados y la restricción para finalizar viajes de contratistas independientes. Se evaluará la viabilidad de modificar estas validaciones en futuras actualizaciones del sistema.
+
+Decisiones
+Acordada
+- Implementación de tarifas para Zapata: Se acordó que los viajes de Zapata comiencen a operar completamente con tarifas configuradas a partir de hoy mediante la modificación de los archivos de carga.
+- Asignación de tarifas mediante notas internas: Se determinó utilizar notas internas en los planes para aplicar tarifas masivas a los vehículos de Tesla y Ford, y realizar ajustes manuales únicamente en las excepciones.
+
+Próximos pasos
+
+Paloma Calderon
+- Revisar el error de los driver groups de Zapata Logistics con Kevin para resolver por qué aparece el mensaje de que no hay suficientes conductores disponibles al crear viajes.
+- Habilitar el campo de tarifa en la creación de planes dentro de Command Center para facilitar que Uriel Vargas agregue el precio directamente al planear los movimientos.
+- Registrar la retroalimentación sobre los dry runs para evaluar la posibilidad de exigir la información del VIN del vehículo antes de marcar un viaje como dry run.
+- Revisar con el equipo legal la posibilidad de hacer un ajuste para permitir la edición o finalización anticipada de viajes ya aceptados o en proceso asignados a independent contractors si el caso se presenta con frecuencia.
+- Diseñar una mejor solución para gestionar la cancelación de vehículos individuales en un viaje o definir el cobro de un dry run directamente en la interfaz de usuario sin depender únicamente de notas manuales en las instrucciones.
+- Recopilar actualizaciones sobre los tickets de Kevin para compartirlas durante la próxima reunión de seguimiento.
+
+Cristian Arizmendi
+- Modificar el archivo de carga de viajes de Zapata para que obtenga automáticamente la tarifa según los tramos e iniciar hoy mismo la creación de viajes con tarifas incluidas.
+- Implementar la carga de viajes con tarifas en las cuentas de Subasta con José y en Abasa para evitar ajustes manuales en los cierres mensuales.
+
+Uriel Vargas
+- Crear los viajes de Ford y Tesla con tarifas utilizando el campo de notas internas para rutas estándar y editando manualmente las excepciones como Querétaro para agilizar la facturación.
+
+Sin asignar
+- Explorar el uso del servidor MCP con Claude para automatizar la creación de viajes a partir de correos electrónicos y hojas de cálculo.
+- Revisar los permisos de edición de payment items con el equipo de finanzas para verificar si los coordinadores operativos pueden modificar montos y razones de los dry runs directamente en Salesforce.
+- Programar una reunión de seguimiento la próxima semana o después del cierre para revisar cómo avanza el uso del rate y analizar las observaciones detectadas durante el proceso de cierre.
+
+Detalles
+
+Configuración inicial de pruebas y errores de conductores en la plataforma: Paloma Calderon realizó una demostración configurando un viaje de prueba para el 31 de diciembre a las 11:00 de la noche utilizando el grupo de conductores Zapata Logistics (00:00:00). Al intentar confirmar el viaje, el sistema arrojó un error indicando que no hay suficientes conductores a pesar de que los miembros del grupo están disponibles, lo cual Armando Flores y Paloma Calderon atribuyeron a un fallo de código que Kevin debe revisar (00:01:26). Paloma Calderon grabó un video del error para enviárselo a Kevin con el fin de resolverlo, lo que también beneficiará la operación de las cuentas de Ford y Tesla (00:02:32).
+
+Detalle de elementos de pago y costos estimados para conductores y clientes: Paloma Calderon explicó que al crear una solicitud de viaje, el sistema genera dos elementos de pago distintos para separar los conceptos financieros. El primer elemento detalla la compensación estimada para el conductor, incorporando la distancia y el tiempo junto con un recargo del 30% que puede ajustarse, resultando en un depósito final de 58 pesos si se completa el viaje (00:04:02). El segundo elemento detalla el cobro final para el cliente, mostrando un total de 550 pesos basado en los detalles del vehículo y la tarifa configurada, y permitiendo además integrar gastos adicionales como boletos de gasolina con un recargo del 10% (00:05:28).
+
+Diferencias operativas en la creación de planes de viaje entre cuentas: Cristian Arizmendi y Uriel Vargas explicaron que la creación de planes difiere según el cliente, ya que Cristian Arizmendi recibe información detallada con números de identificación vehicular para Ford, mientras que Uriel Vargas recibe listas masivas de Tesla sin datos específicos de las unidades. Uriel Vargas señaló que los automóviles en el patio de Tesla deben salir en el orden exacto en que están formados por líneas completas, por lo que resulta inviable asignar identificaciones vehiculares o placas al estructurar el plan inicial (00:07:46) (00:21:33). Por su parte, Armando Flores y Paloma Calderon analizaron cómo manejar estas divergencias operativas para garantizar que los planes reflejen las rutas correctas sin exigir datos vehiculares por adelantado (00:10:05).
+
+Métodos de asignación de tarifas para Tesla y alternativas de automatización: Paloma Calderon presentó opciones para asignar tarifas cuando no se dispone de los números de identificación vehicular específicos, sugiriendo el empleo del campo de notas internas para aplicar una tarifa fija a toda la ruta o ingresar tarifas manuales para excepciones (00:13:42). Uriel Vargas planteó dudas sobre cómo gestionar múltiples trayectos con distintas tarifas, ante lo cual Paloma Calderon indicó que es posible modificar manualmente los casos específicos mientras se aplica una tarifa general al resto del lote (00:15:01). Asimismo, Paloma Calderon sugirió explorar el servidor MCP para automatizar la creación de viajes mediante la lectura directa de correos electrónicos, optimizando la carga de datos sin requerir procesos manuales complejos por parte de Uriel Vargas (00:17:42) (00:20:15).
+
+Cronograma de implementación y planes para el cierre mensual con tarifas automáticas: Armando Flores estableció los plazos de implementación, indicando que Cristian Arizmendi solicitará la modificación de su archivo para integrar las tarifas de Zapata Logistics y comenzar a operar de manera automatizada (00:27:19). Uriel Vargas acordó aplicar tarifas generales mediante notas internas para los viajes recurrentes de Tesla y editar manualmente los casos excepcionales, como el servicio semanal a Querétaro (00:28:19). Paloma Calderon se comprometió a trabajar en la incorporación del campo de tarifa dentro de la interfaz de creación de planes en Command Center para simplificar el proceso y eliminar las discrepancias de facturación al cierre de mes que actualmente gestiona Marcelo (00:24:54) (00:30:23).
+
+Requisitos de números de identificación vehicular en traslados no realizados: Uriel Vargas planteó un problema operativo recurrente ante la ocurrencia de traslados no realizados, señalando que en ocasiones los conductores marcan un traslado no realizado sin tener asignado un número de identificación vehicular, lo que complica su rastreo y cobro posterior. Uriel Vargas propuso que el sistema exija obligatoriamente un número de identificación vehicular para poder registrar un traslado no realizado (00:33:44). Paloma Calderon respondió que actualmente no existe una solución inmediata para esta validación estricta debido a que implicaría un cambio mayor en la arquitectura del sistema, por lo que decidió registrarlo como una solicitud pendiente para futuras mejoras (00:34:54).
+
+Gestión de cancelaciones y diferencias entre empleados y contratistas independientes: Cristian Arizmendi consultó sobre el manejo de traslados cancelados cuando un vehículo ya no sale y el conductor debe continuar con el resto de la ruta, así como la imposibilidad de finalizar un viaje directamente en la plataforma cuando se trata de contratistas independientes. Paloma Calderon explicó que la restricción para finalizar viajes en contratistas independientes existe porque dichos perfiles ya tienen un compromiso contractual y de pago establecido, aunque aceptó revisarlo con el departamento legal si representa un bloqueo operativo significativo (00:36:48) (00:41:49). Finalmente, acordaron programar una nueva reunión en una semana y media para evaluar los avances en la aplicación de tarifas y el comportamiento operativo durante el cierre mensual (00:39:22) (00:44:16).
+
+Transcripción (extracto literal: solo los tramos de acuerdos y pendientes; el resto se omitió al depositar)
+
+00:26:12
+Armando Flores: Entonces digo, de aquí, o sea, lo que me quiero llevar es Uri. Eh, son son bueno son creo que tres cosas. Uno es bueno y no nada más. Cris Zapata,
+Armando Flores: tú ya estás subiendo los viajes con los rates y ya están apareciendo los rates, ¿sí o no?
+Cristian Arizmendi: algunos eh
+Armando Flores: ¿Qué te hace falta para que salgan los viajes con los rates?
+
+00:27:19
+Cristian Arizmendi: ah solo modificar mi archivo para que jale el el el ro dependiendo los los tramos y y
+Armando Flores: Okay.
+Cristian Arizmendi: ya
+Armando Flores: Y eso, ¿cuándo lo tendrías? O sea, ¿cuándo iniciarías ya full con rates de zapata?
+Cristian Arizmendi: ahorita se lo pido a a que que me modifique mi archivo y y ya con eso empezamos hoy.
+Armando Flores: Va, entonces Zapata sale ya con los rates y ya la planeación, o sea, ya jala, ¿no? ¿Por qué? Porque Zapata sí te da las prioridades y te dice cuáles son los primeros que salen, los segundos, los terceros, ¿no? Entonces, con eso creo que la facturación de zapata en teoría Paloma debería de jalar. Eso dice la teoría, ¿no? Luego este faltaría nada más lo de los driver groups, que eso es algo que nos llevamos. Bueno, te llevas Paloma con Kevin para ver si jala después o no,
+Armando Flores: no. Ahora, eh, Tesla, eh, Uri, ¿cuándo empiezas a usar este campo de los rates eh en las en los planes o o qué necesitas que desarrollemos para que puedas cargar tú, digamos, igual como lo tienes ahorita sin beans, pero con el rate, ¿no?
+
+00:30:23
+Paloma Calderon: Y yo voy a trabajar e para que ese campo de rate también te aparezca cuando estás agregando los moves en el plan para que esté más fácil, o se estés como a un clic de hacerlo.
+
+00:31:34
+Armando Flores: Va. Em, pues entonces digo, el chiste es que ya los queremos con los rates, este, Ford y Tesla Uri,
+Uriel Vargas: Sí.
+Armando Flores: y veamos como jala si ya estamos el campo ya y este y sabes qué, Cris, yo creo que hay que ver cómo lo podemos implementar en suasta con José y en Abasa, ¿no? ¿Cuáles son otras que tenemos broncas para hacer los cierres? Serían esos dos nada más, ¿no? Subasta y abarta
+
+00:44:16
+Paloma Calderon: ¿les parece? Creo que esta meing era de Armando, pero poner una en la semana que entra o en una y media para ver cómo van con
+Cristian Arizmendi: Sí, sí, sí.
+Paloma Calderon: el rate.
+Uriel Vargas: para ver cómo nos va en este cierre. Lo podemos tener después del cierre para que te digamos qué observaciones vemos durante el cierre.
+
+La transcripción finalizó después de 00:46:09

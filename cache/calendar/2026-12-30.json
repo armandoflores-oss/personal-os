@@ -1,0 +1,22 @@
+[
+  {
+    "start": "2026-12-30T08:30:00-06:00",
+    "summary": "Diaria Spain Launch",
+    "attendees": ["daniel.escribano@draiver.com", "armando.flores@driverdo.com", "artur.morais@draiver.com"]
+  },
+  {
+    "start": "2026-12-30T09:30:00-06:00",
+    "summary": "Daily Huddle - Ops MX",
+    "attendees": ["uriel.vargas@driverdo.com", "cristian.arizmendi@driverdo.com", "julia.diaz@draiver.com", "armando.flores@driverdo.com", "diego.diaz@draiver.com", "camila.flores@draiver.com", "jose.duran@driverdo.com", "gerardo.acosta@kavak.com"]
+  },
+  {
+    "start": "2026-12-30T10:30:00-06:00",
+    "summary": "catch up Julia",
+    "attendees": ["julia.diaz@draiver.com", "armando.flores@driverdo.com"]
+  },
+  {
+    "start": "2026-12-30T13:00:00-06:00",
+    "summary": "Gastos de conductores: ajuste por modo de falla, casetas y score",
+    "attendees": ["cristian.arizmendi@driverdo.com", "julia.diaz@draiver.com", "armando.flores@driverdo.com"]
+  }
+]

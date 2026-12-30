@@ -1,0 +1,312 @@
+Diaria Spain Launch - 2026/12/30 08:30 CST - Notes by Gemini
+
+dic 30, 2026
+Invitado: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com, declinó)
+
+Notas rápidas
+Compensación variable debatida y pagos autorizados, con incidentes técnicos resueltos y personal evaluado.
+
+Estructura de compensación y pagos
+- Armando estableció el pago variable en un 10% para México de forma trimestral.
+- Nico autorizó el pago actual y programó los siguientes desembolsos para abril.
+
+Incidencia técnica en la aplicación
+- La aplicación falló durante la tarde y noche debido a un error temporal de despliegue.
+- Varios conductores experimentaron interrupciones y temor a bloqueos por la falla.
+- El equipo técnico resolvió la incidencia operativa en un plazo de una hora.
+
+Desempeño del personal y procesos de contratación
+- Lucía mejoró sus resultados al cierre del mes tras una reunión de revisión.
+- Lucía registró cancelaciones de transporte por falta de claridad en el servicio rodado.
+- Daniel detectó que Lucía mantiene procesos de entrevista externos con Draimy.
+- La empresa descartó realizar contraofertas laborales para perfiles sin criticidad estratégica.
+- Karen se perfila como candidata ideal para cubrir vacantes por su experiencia previa.
+
+Resumen
+Compensación variable debatida y pagos autorizados, con incidentes técnicos resueltos y personal evaluado.
+
+Compensación variable en México
+Se propuso establecer un componente variable del 10 por ciento para el equipo en México pagado de forma trimestral. Esto coincide con acuerdos previos para mejorar la representación actual.
+
+Incidente técnico superado
+Una caída de la aplicación afectó a conductores durante la tarde noche debido a una historia no activada. El equipo resolvió el problema rápidamente minimizando el impacto operativo.
+
+Evaluación de personal
+Se evaluó el desempeño reciente y se acordó no realizar contraofertas ante posibles renuncias. Asimismo, se valoró positivamente un nuevo perfil para incorporarse a la organización.
+
+Decisiones
+Acordada
+- Comisión variable trimestral para México: Se acordó establecer un 10 por ciento de comisión variable para México, pagadera de forma trimestral.
+
+Próximos pasos
+
+Armando Flores
+- Resolver los procesos de selección abiertos con Jacki respecto a los candidatos entrevistados externamente para 2 vacantes en México.
+
+Daniel Escribano
+- Revisar el desempeño mensual con Lucía durante una reunión presencial para señalarle que sus resultados en diciembre demuestran que puede lograr mejores números en un mes normal sin excusas.
+- Filtrar las nuevas candidaturas para el puesto de SDR durante el fin de semana o en ratos libres para enviárselas a Jacki lo antes posible, planteando la búsqueda como si fueran 2 vacantes para tener un candidato de respaldo ante una posible salida.
+
+Sin asignar
+- Cerrar y fijar los objetivos para el tema autorizado por Nico aprovechando la garantía vigente, con la expectativa de tenerlo listo la próxima semana.
+
+Detalles
+
+Compensación variable y pagos en México: Armando Flores indicó que las correcciones pendientes se pospondrán para enero y propuso establecer un componente variable del 10% para el equipo en México, pagado de forma trimestral. Daniel Escribano confirmó que esta propuesta coincide con lo acordado previamente, señalando que el nivel actual es del 5% pero el 10% resulta más representativo (00:00:16).
+
+Incidente técnico y caída de la aplicación: Daniel Escribano reportó que la aplicación sufrió una caída durante la tarde-noche, lo que generó preocupación entre los conductores al creer que habían sido bloqueados o que no podían acceder a la información de los viajes (00:00:16). El equipo de Paloma y Arthur intervino rápidamente, resolviendo el problema en un lapso de media hora a una hora. Daniel Escribano explicó que el fallo ocurrió porque omitieron conectar y activar una nueva historia dentro de la aplicación durante su desarrollo, concluyendo que el horario nocturno minimizó el impacto operativo (00:01:24).
+
+Autorización de pagos y fijación de objetivos: Armando Flores comunicó que Nico autorizó el pago correspondiente a Daniel Escribano, acordando liquidarlo de inmediato mientras que el siguiente desembolso se aplazará hasta abril. Armando Flores señaló que se mantuvo la garantía acordada previamente en este asunto y sugirió cerrar y fijar objetivos durante la próxima semana (00:02:40).
+
+Situación laboral de Lucía y consulta desde Draimy: Daniel Escribano informó haber recibido una consulta desde Draimy debido a que Lucía fue convocada para una entrevista laboral, coincidiendo con el final del periodo de prueba (00:03:33) (00:06:33). Daniel Escribano y Armando Flores analizaron el desempeño reciente de Lucía, quien mejoró sus números al cierre del mes alcanzando doce o trece cierres, a pesar de haber enfrentado problemas con cancelaciones de transportes rodados derivados de la falta de claridad con los clientes y restricciones presupuestarias por descuentos del 20% (00:04:35). Armando Flores descartó que exista un riesgo crítico de fuga de información técnica o estratégica debido a que la persona colaboradora no posee visibilidad de proyectos clave como flexicar o Eurotransport Card (00:06:33) (00:09:31). Ambos concluyeron que no se realizarán contraofertas en caso de renuncia y acordaron dejar marchar a Lucía por la paz, activando un plan de contingencia para cubrir el puesto (00:11:29) (00:13:21).
+
+Evaluación de Karen y proceso de selección para SDR: Armando Flores y Daniel Escribano evaluaron positivamente el perfil de Karen para incorporarse a la organización, destacando su experiencia previa, resiliencia y la mejora que representa en balance de vida frente a empleos anteriores con turnos de madrugada (00:14:17). Daniel Escribano se comprometió a revisar las nuevas candidaturas para el puesto de SDR durante el fin de semana para filtrarlas y compartirlas con Yacki, planteando el proceso con capacidad para dos vacantes con el fin de asegurar un reemplazo inmediato en la recámara (00:15:19).
+
+Transcripción
+
+00:00:16
+Armando Flores: Hola, Dani.
+Daniel Escribano: Hola, Armando, ¿cómo estás?
+Armando Flores: Bien. ¿Y tú?
+Daniel Escribano: Bien, bien, bien,
+Armando Flores: Bueno, este, pues ya aquí creo que no no ha hecho las correcciones y entonces yo creo que esto se nos va a ir para para enero, ¿no?
+Daniel Escribano: vale.
+Armando Flores: Este sí necesitamos que hagan, o sea, yo decía un 10% de variable este el que tienen aquí en México.
+Daniel Escribano: Sí, es lo que acordamos. es lo que acordamos, ¿no?
+Armando Flores: Sí, ya lo que pasa es que en México tienen cinco, pero creo que el 10 es un poquito más representativo, ¿no? Entonces,
+Daniel Escribano: Eh,
+Armando Flores: este, pagado trimestralmente y con eso avanzamos, ¿no?
+Daniel Escribano: vale.
+Armando Flores: Este, pues listo. O sea, creo que de ese lado no tengo nada. Vi que ya mandaron lo de lo el pago conductores. Este, según yo no de este lado no traigo nada. No sé si tú traes algo.
+Daniel Escribano: Eh, no, ayer se cayó la se cayó la aplicación.
+Armando Flores: En serio.
+Daniel Escribano: Sí, por la tarde, por la tarde noche, además.
+
+00:01:24
+Daniel Escribano: Y tuvimos muchos problemas porque conductores creían que les habíamos bloqueado,
+Armando Flores: Ah.
+Daniel Escribano: que querían que que cancelaban los viajes porque no podían acceder a la información ni prepararse nada.
+Armando Flores: Mm.
+Daniel Escribano: Pues fue un poco fue un poco, pero bueno, eh hablando con el equipo al final lo conseguimos solucionar,
+Armando Flores: ¿Te ayudó Artur o
+Daniel Escribano: o sea, que el equipo también estuvo rápido, o sea, que lo reporté yo a al equipo de
+Armando Flores: tú lo reportaste?
+Daniel Escribano: Paloma y y estuvieron al
+Armando Flores: Ok.
+Daniel Escribano: tanto y lo solucionaron todo rápido. Arthur también estuvo pendiente, Arthur también vi que vi que leyó y y puso un par de cosas, así que también estuvo pendiente y y eso por suerte fue cosa de media hora, una hora no más. Lo que pasa que claro,
+Armando Flores: Dijeron finalmente, dijeron finalmente por qué fue o no.
+Daniel Escribano: yo tenía el ¿Qué?
+Armando Flores: Dijeron finalmente por qué fue o ya no.
+Daniel Escribano: Porque estaban haciendo un eh una historia en en la aplicación, lo pusieron aquí, no me acuerdo exactamente lo que dijeron, estaban haciendo algo en la aplicación y durante un tiempo como que se les pasó conectarlo y activarlo y se quedó la la aplicación un tiempo sin funcionar.
+
+00:02:40
+Armando Flores: Ok. Ok. No,
+Daniel Escribano: De repente empezaron a llamarme por teléfono muchos conductores, un montón de mensajes y pantallazos con lo mismo. Digo, "Qué raro."
+Armando Flores: no, sí se de haber espantado, and pensado que les bloquean, como tú dices, ¿no? Que ya lo sacamos que algo así.
+Daniel Escribano: Sí, además luego tiene fácil argumento, oye, estamos en mantenimiento de la aplicación y lo hemos hecho por la tarde noche porque es la el momento en el que menos afecta y ya está. Así que eso por esa parte sin problemas,
+Armando Flores: Bien,
+Daniel Escribano: se solucionó bien, así que sin problema.
+Armando Flores: bien. E lo tuyo, bueno, finalmente lo autorizó Nico, o sea, bueno, hablé con Nico y creo que lo mejor era pagarlo ahorita, pero lo siguiente se va para abril. Okay.
+Daniel Escribano: Perfecto.
+Armando Flores: Este, o sea, en este tema tuvimos todavía la garantía, como habíamos platicado antes. Entonces, en ese ya podemos avanzar. Hay que cerrar y fijar objetivos. Yo creo que la próxima semana no sale.
+
+00:03:33
+Daniel Escribano: Perfecto, perfecto.
+Armando Flores: Este,
+Daniel Escribano: Te lo agradezco.
+Armando Flores: y lo único que te iba a preguntar a lo de Lucía es que ahí sí me confundí, o sea, entonces
+Daniel Escribano: ya lo vi y yo no quería dar información en el grupo, pero como ya lo pusiste digo, "Bueno, pues lo digo." Eh, me he recibido un me vamos me preguntaron que por Lucía directamente desde Draimy y digo, "¿Y a qué viene esa pregunta?" Me dice, "Porque la van a entrevistar aquí." Y
+Armando Flores: Hm.
+Daniel Escribano: digo, "Bueno, pues ya está." Me preguntaron un poco, yo tampoco doy doy más información de la que debo dar. O sea, que digo, bueno, pues es normal. Digo, una chica que no iba a pasar el periodo de prueba es normal,
+Armando Flores: Mhm.
+Daniel Escribano: es normal que que pruebe en otros sitios sin dar más información.
+Armando Flores: Mhm.
+Daniel Escribano: ¿Sabes lo que te digo?
+Armando Flores: Mhm.
+Daniel Escribano: Así que y será eso, como ella estaba ahí en duda, porque es cierto que el principio de mes fue malo, igual que lo anterior, pero la segunda la segunda mitad del mes,
+
+00:04:35
+Armando Flores: Mhm.
+Daniel Escribano: en cuanto justo unos días antes de la renovación me senté con ella, vimos tal, parece que ahí ha espabilado un montón y al final el fin de meses, bueno, lleva ya 12 o 13, me parece. Es cierto que yo le ayudo mucho a cerrar, ¿sabes?
+Armando Flores: Sí, pero eso es digo Hm.
+Daniel Escribano: Pero es normal, pero eso es normal, sobre todo al principio. Así que lo único que tiene alguna c***** así eh pues dos o tres transportes que se han cancelado porque cuando han ido el chóer a recoger el coche, resulta que el cliente no sabe que es un transporte rodado, por ejemplo. Ha pasado yado dos o tres veces.
+Armando Flores: Mm.
+Daniel Escribano: Entonces,
+Armando Flores: Sí.
+Daniel Escribano: le he dicho que esté pendiente con eso.
+Armando Flores: Y luego la gente asume que es transporte con,
+Daniel Escribano: Pero claro,
+Armando Flores: o sea, transporte tal cual, ¿no?
+Daniel Escribano: a ver, tú puedes decir transporte rodado, pero si no lo explicas bien y es una persona así un poco más antigua de un pueblo que no esté acostumbrado a trabajar con este servicio, pues
+
+00:05:34
+Armando Flores: Alguien nuevo o alguien que, o sea, sí, sí, no entiendo. Perfecto. A mí me a mí me ha tocado que, o sea, tienes que aclarar que son conductores y que ellos mismos los manejan a ese grado.
+Daniel Escribano: claro. Y y luego es lo que es lo que le digo a ella, si estamos haciendo una promoción en el que el primer transporte le estamos haciendo un 20% de descuento, que prácticamente ya es comido por servido.
+Armando Flores: Mm.
+Daniel Escribano: Y y si encima tenemos que pagar un viaje a un conductor que no hacemos, ¿sabes?
+Armando Flores: Claro.
+Daniel Escribano: Le he dicho que ya piense en esa parte de la rentabilidad y que eh esté un poco más pendiente de eso y que haga más hincapié que es transporte rodado con chóer que conduciendo.
+Armando Flores: Bien, está bien.
+Daniel Escribano: Y por lo demás, la preocupación de que haga la entrevista con Draimy es más por una fuga de información que por otra cosa.
+Armando Flores: Pues sí, ¿no? O sea, digo, yo creo que e, o sea, si lo tienes en hotspot y demás es difícil que ella pueda bajar la lista de prospectos.
+
+00:06:33
+Armando Flores: Hm. Este, si ella, o sea, tampoco es una persona que esté haciendo un proceso clave o que esté muy pegado a la tecnología o, o sea, preocupante puede ser alguien como Artur,
+Daniel Escribano: Por eso,
+Armando Flores: hazte cuenta, ¿no? Que se te vaya un no a ese nivel.
+Daniel Escribano: eso es eso es
+Armando Flores: Eh, sí, pero tampoco es que sea alguien extraordinario o que sea alguien que pues pueda este articular todo lo que traemos de este lado. Entonces,
+Daniel Escribano: no. Lo lo que sí, ponernos un poco, yo hago como que no sé nada y ponernos un poco las pilas con lo
+Armando Flores: mm.
+Daniel Escribano: de el SDR nuevo por no quedarnos sin ninguno y y ver qué pasa.
+Armando Flores: Ella no dijo nada.
+Daniel Escribano: El perdón,
+Armando Flores: Entonces ella no te dijo nada.
+Daniel Escribano: a mí no me ha dicho nada. De hecho, a mí me llamó, me ha llamado varias veces unos días antes de su renovación diciendo que está preocupada porque piensa que no va, que no la vamos a a renovar, que no va a pasar el periodo de prueba, que tiene un hijo, bueno, que tiene dos hijos, que no sé qué, que que necesita el trabajo, que que promete que va a hacer todo lo posible por sacar los números, que tal y le digo,
+
+00:07:43
+Armando Flores: Mhm.
+Daniel Escribano: "Ya está, está en tu mano." Digo, "Es ver esa mejoría. Ahora yo me sentaré con ella y le diré, si en si en en diciembre, que es un mes raro, Navidad, te has hecho estos números, está claro que puedes hacer más en un mes normal, no nos vale ya el otra excusa.
+Armando Flores: Mhm.
+Daniel Escribano: Lo único que eso pues que en Dimi creo que la pagarían más porque el no es que la pagasen más, sino que el variable es mucho más atractivo. Puede ser que la paguéis un poco más de fijo, ¿vale?
+Armando Flores: Mm.
+Daniel Escribano: Pero el variable es cierto que en Draimy es muy atractivo lo que es el variable,
+Armando Flores: Ya,
+Daniel Escribano: pero yo no sé hasta qué punto si la contratan es por creer que nos están fastidiando, porque ella no tiene experiencia en el sector ni tiene, ¿sabes?
+Armando Flores: yo creo que va por ese lado, Dani. O sea, yo he visto este tipo de, o sea, por lo que me has platicado, están un poco tensos en driving,
+Daniel Escribano: Sí.
+
+00:08:44
+Armando Flores: ¿eh? Y yo he visto este tipo de, digamos, de guerras en el pasado en el cual no pues tráete esta persona o fastidia o de este lado y eso, pero en realidad pues es, o sea, si lograste desarrollar a alguien en tres meses que ya está cerrando esas cosas, puedes desarrollar a alguien más, No, y esta no era especialmente buena, ¿no?
+Daniel Escribano: No, no, no.
+Armando Flores: Por lo que
+Daniel Escribano: y y y te hablo con toda la franqueza del mundo. A mí la misma persona que me ha dado esta información me ha tanteado, o sea, a mí me ha tanteado y a y a Nacho, eh, el de BCA, que estuvo también en Drainy, que tenía el puesto que tenía yo, o sea, el que me el que me llamó a mí para entrar a trabajar, pero el que luego yo tuve su puesto. ¿Sabes lo que te digo?
+Armando Flores: sí.
+Daniel Escribano: cuando él se fue y a él también le han tanteado por lo que sé y Enrique de Flobi cuando me llamó el otro día también
+
+00:09:31
+Armando Flores: Mhm.
+Daniel Escribano: tanteó.
+Armando Flores: Hm.
+Daniel Escribano: Entonces está un poco revuelto esa parte y y es que este es un sector en el que están entrando muchos actores nuevos,
+Armando Flores: Mhm.
+Daniel Escribano: pero profesionales puros y duros especialistas en este sector. En España no hay tantos.
+Armando Flores: No hay
+Daniel Escribano: Claro. Entonces, hm la preocupación es eso, que pues la paguen más y tal, pero a mí por profesional no me preocupa. Me preocupa más por lo que hemos dicho, por que tenga algún tipo de fuga de información o que les diga nuestra forma de trabajar o sabes.
+Armando Flores: ella no tiene visibilidad tampoco mucho de lo de que tenemos con flicar ni flexicar ni nada de eso realmente,
+Daniel Escribano: No,
+Armando Flores: ¿no?
+Daniel Escribano: no.
+Armando Flores: Entonces te digo que no,
+Daniel Escribano: Lo único
+Armando Flores: no, o sea, digo, si es vamos es no, a ver es no quiero decir que no sea preocupante porque si hay ahí un porcentaje, pero la el daño es muy muy pequeño realmente, ¿no? Este,
+Daniel Escribano: lo único que me preocupa es que que no lo sé, eh, no estoy seguro.
+
+00:10:39
+Daniel Escribano: Yo no hablo de esos temas porque tampoco coincido tanto con ella. De hecho, en diciembre, como estamos ella y yo solos, no estamos yendo apenas a la oficina. ¿Sabes lo que te digo?
+Armando Flores: sí.
+Daniel Escribano: llevamos ir a la oficina tres semanas porque entre las Navidades y que estamos ahí ellos solos, ¿sabes?
+Armando Flores: Mm.
+Daniel Escribano: No hemos no hemos ido.
+Armando Flores: Sí.
+Daniel Escribano: Pero eh y yo no hablo del tema de Eurotransport Cardelante, pero me puede preocupar que a lo mejor nos haya escuchado en alguna conversación. Eso es lo que más me preocupa, la fuga de información de que haya escuchado campana sin saber dónde, ¿sabes?
+Armando Flores: Pues digo lo de Eurotransportar no tiene por qué haberlo escuchado.
+Daniel Escribano: Yo creo que no.
+Armando Flores: Este no pensaría que no.
+Daniel Escribano: Yo creo que no. Yo creo que tampoco,
+Armando Flores: Este,
+Daniel Escribano: pero
+Armando Flores: entonces mira, o sea, y eso hay que negarlo hasta el final.
+Daniel Escribano: no, obvio, obvio,
+Armando Flores: Siempre pregunta,
+Daniel Escribano: está claro,
+Armando Flores: no, hombre, ni idea.
+
+00:11:29
+Armando Flores: No, este, ya nos integramos.
+Daniel Escribano: ¿no?
+Armando Flores: Sí, claro que nos vimos y nos integramos por unos transportes y ya es
+Daniel Escribano: y que sinceramente no creo que tenga ese conocimiento todavía del sector como para saber qué y para qué,
+Armando Flores: No, no, no lo tiene.
+Daniel Escribano: porque no lo tiene,
+Armando Flores: Entonces,
+Daniel Escribano: porque no ha tenido acceso a nada más.
+Armando Flores: entonces mira, yo creo que si te dice, "Oye, me voy, no sé cuál," le dices, "Bueno, gracias." Este,
+Daniel Escribano: Muchas,
+Armando Flores: o sea, no.
+Daniel Escribano: muchas gracias por tu tiempo.
+Armando Flores: Sí, o sea, no vamos a hacer una contraoferta, no vamos a detener, o sea, no es alguien clave, te digo, este, incluso driver con personas clave no negocia. Eh, o sea, yo he visto gente, o sea,
+Daniel Escribano: Mhm.
+Armando Flores: de que amplio conocimiento, sector tal, tal, tal, que se va a mover y y Fede dice, "No le voy a pagar más." Hm. No, o sea, es entonces la política no es no es tanto por ese lado. Si fuera alguien bueno, pues entonces más bien lo que estaríamos buscando sería mejorar las condiciones o algo así, ¿no?
+
+00:12:27
+Daniel Escribano: Sí, entiendo.
+Armando Flores: Este,
+Daniel Escribano: No.
+Armando Flores: pero vamos a ver si y si va mejorando, pues yo creo que lo vamos a poder mejorar y todo. Entonces, veamos ahí. Este, tampoco que si si se roba lo que ya tiene de cartera o los que ya cerró, pues tampoco es un impacto tan grande a nivel empresa, ¿no? Entonces, o sea, no no quiero decir que sea preocupante,
+Daniel Escribano: Esta parte no
+Armando Flores: pero o sea, el impacto sí hay sí puede haber un impacto, yo te la compro, pero no es este debido a muerte. Vamos.
+Daniel Escribano: esa parte no preocupa porque ya te digo, muchos clientes se los he cerrado yo y son clientes que se los ha hecho porque ha dicho que van de mi parte.
+Armando Flores: Mhm.
+Daniel Escribano: No sé si me entiendes o quiero decir que esa parte no no me preocupa y
+Armando Flores: Sí.
+Daniel Escribano: y ya te digo, yo casi todos los días estoy resolviendo altas que ha hecho ella con algún fallo, quiero decir, con alguna falta de información o lo que sea, que al final tengo que llamar yo al cliente para decir, "Oye, disculpa, ¿qué es que tal?" ¿Sabes?
+
+00:13:21
+Daniel Escribano: O sea,
+Armando Flores: Mm.
+Daniel Escribano: o sea, que no no creo que sea una persona que se pueda llevar clientes. Eso no, eso tampoco va a ser.
+Armando Flores: No, entonces mira, yo te diría este, déjala ir por la paz este y ella si no te mencionado nada ni nada, pues bueno,
+Daniel Escribano: No,
+Armando Flores: Estamos
+Daniel Escribano: y y además veremos a ver porque también ya aquí con lo de teletrabajo y tal con los niños, pero vamos que por si acaso nosotros tenemos nuestro plan B y de hecho casi puede ser hasta bueno porque seguramente la persona que entre será mejor, o sea, quiero decir,
+Armando Flores: sí.
+Daniel Escribano: vamos esos plan B y ya está.
+Armando Flores: Y este y digo, si quieres platicamos un poquito más de esta chica. Karen, ¿no se llamaba,
+Daniel Escribano: Sí,
+Armando Flores: no Karen?
+Daniel Escribano: paren.
+Armando Flores: Yo creo que, o sea, yo la vi en este sector, o sea, yo creo que es es la persona adecuada. O sea, como te digo yo, o sea, sí, por mucho mejor que la otra chica.
+
+00:14:17
+Armando Flores: La otra chica traía energía,
+Daniel Escribano: Sí.
+Armando Flores: traía todo, este, lo que quieras, ¿no? Pero esta ya conoce, ya vivió, tiene piel dura, este, sabe de qué trata y la ventaja es que viene de un mundo mucho peor, ¿no? Este, en el cual tiene que ser turnos de madrugada, tiene que ser cosas así. Entonces, realmente es un alivio también para ella de manera personal y balance de vida tomar este tipo de trojos.
+Daniel Escribano: Sí,
+Armando Flores: Entonces este
+Daniel Escribano: totalmente de acuerdo. Totalmente de acuerdo contigo. Por eso yo en cuanto la vi escribí rápido porque creo que es un temam,
+Armando Flores: sí, bueno, eh espero un poco. Eh, también yo tengo tenemos que resolver con Jacki aquí de tengo varias personas que, o sea, yo estab también entrevistando por fuera este para dos vacances abiertas aquí en México y tenido que estar entrevistando por fuera y toda esa parte. Entonces, este, de ese lado,
+Daniel Escribano: perfecto.
+Armando Flores: de ese lado estamos igual, ¿no? Pero bueno, o sea,
+Daniel Escribano: Yo voy a ver también.
+
+00:15:19
+Armando Flores: va a cambiar mucho que lo hagamos hoy a que lo hagamos el lunes. ¿Estás de acuerdo?
+Daniel Escribano: Muy de acuerdo, es fiesta, tampoco vamos a solucionar nada, o sea, que no es no es algo relevante, ¿eh?
+Armando Flores: que lo de que debería de suceder antes, sí, pero bueno, ya sabemos cómo cómo funciona este tema.
+Daniel Escribano: Sí, por eso,
+Armando Flores: Este,
+Daniel Escribano: pero de hoy al lunes no soluciona nada, o sea, estoy de acuerdo contigo. Y con el con el SDR, voy a aprovechar estos días a ratitos, eh, el fin de semana o a ratitos me voy metiendo para ver los nuevos los nuevas las nuevas candidaturas y se las voy filtrando, se las voy filtrando a Yacki para meter esa parte también lo antes posible y más si se no si al final se nos va la otra persona. O sea, que me pongo al día con eso también.
+Armando Flores: sí, Sí,
+Daniel Escribano: De hecho,
+Armando Flores: bien.
+Daniel Escribano: de hecho lo voy a plantear como si como si buscáramos dos personas, aunque solo cojamos una, ¿sabes? Pero lo voy a plantear así por tener una segunda en la recámara por si en cualquier momento nos dice hasta aquí lo tenemos
+Armando Flores: Exacto,
+Daniel Escribano: solucionado.
+Armando Flores: exacto.
+Daniel Escribano: Perfecto.
+Armando Flores: Bien, pues de ese lado ya no traigo nada más. Entonces, Dani, este,
+Daniel Escribano: Vale, si se te ocurre algo, de todas formas yo estoy pendiente todo el día, o sea,
+Armando Flores: ¿vale?
+Daniel Escribano: que cualquier cosa me vas diciendo.
+Armando Flores: Sí, yo igual digo y mañana este yo creo que la mañana voy a estar medio libre, pues después tengo una comida y tengo eso, pero bueno, ya comida y demás es bastante tarde España, es casi todo año nuevo. Entonces este pues listo,
+Daniel Escribano: Yo yo estaré operativo de todas formas, así que cualquier cosa me dices, ¿vale?
+Armando Flores: ¿vale? Listo, Dani, cuídate,
+Daniel Escribano: Venga,
+Armando Flores: que lo pases muy bien, festeja.
+Daniel Escribano: igualmente si no hablamos que lo pases bien.
+Armando Flores: Igualmente, nos vemos.
+Daniel Escribano: Co?
+Armando Flores: Co?
+
+La transcripción finalizó después de 00:17:10

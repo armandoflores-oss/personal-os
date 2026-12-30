@@ -1,0 +1,38 @@
+Drivers Ganancia Garantizada - 2026/12/29 12:00 CST - Notes by Gemini
+
+Dec 29, 2026
+Invited: Gerardo Acosta (gerardo.acosta@kavak.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@driverdo.com)
+
+Quick notes
+Legacy Salesforce driver pass-through systems evaluated alongside WhatsApp integration and payment configurations
+
+Salesforce and driver management
+- Armando Flores reviewed Salesforce operations alongside specific payment driver configurations.
+- Cristian Arizmendi and Gerardo Acosta Romero discussed legacy transport system drivers.
+
+Next steps
+No suggested next steps were found for this meeting.
+
+Summary
+Legacy Salesforce driver pass-through systems evaluated alongside WhatsApp integration and payment configurations
+
+Salesforce Legacy Driver Systems
+Driver pass-through functionality in Salesforce was identified as a legacy setup requiring detailed evaluation. Operational parameters and authorization processes were thoroughly examined by the team.
+
+WhatsApp and Google Services
+Considerations regarding WhatsApp and Google services were introduced alongside ongoing platform status reviews. Indexing work continued while evaluation of related services progressed.
+
+Transport and Configuration Updates
+Window drivers and transport systems required saving correct configurations with input from all participants. System queries and Salesforce settings were reviewed before concluding.
+
+Details
+
+Legacy Systems and Driver Management in Salesforce: Armando Flores initiated a discussion regarding driver pass-through functionality in Salesforce, identifying the system as a legacy setup with agreement from Cristian Arizmendi (00:01:11). Gerardo Acosta Romero and Julia Diaz further examined driver programs, authorization processes, and control driver comparisons to evaluate current operational parameters (00:13:05).
+
+Integration of WhatsApp and Google Services: Armando Flores introduced considerations regarding WhatsApp and Google services, while Julia Diaz and Gerardo Acosta Romero reviewed driver checks and platform statuses (00:22:58). Cristian Arizmendi noted that indexing work continued alongside the evaluation of WhatsApp drivers and related services (00:30:30).
+
+Salesforce Operations and Payment Configurations: Armando Flores detailed specific Salesforce operations and payment driver functionalities, emphasizing the necessity of configuration overrides within the Salesforce environment. Cristian Arizmendi and Julia Diaz acknowledged these operational parameters and reviewed the current transactional status (00:35:51).
+
+Transport Systems and Window Driver Updates: Cristian Arizmendi addressed window drivers and transport systems, highlighting the need to save correct configurations with input from Julia Diaz and Armando Flores (00:43:31). The participants concluded the meeting by reviewing system queries and Salesforce director settings before wrapping up their session (00:51:32).
+
+[Transcripción automática omitida al depositar: Gemini transcribió en inglés una conversación en español y el resultado son palabras sueltas sin contenido.]

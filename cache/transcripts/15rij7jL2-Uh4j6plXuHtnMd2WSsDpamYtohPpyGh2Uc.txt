@@ -1,0 +1,122 @@
+Weekly Product & Ops Draiver Spain - 2026/12/29 17:00 CET - Notes by Gemini
+
+dic 29, 2026
+Invitado: Artur Morais (artur.morais@draiver.com), Gerardo Cabanas (gerardo.cabanas@draiver.com), Paloma Calderon (paloma.calderon@draiver.com), Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@draiver.com), Rafael Pagliuso De Andrade (rafael.andrade@draiver.com), Nicolas Ariza (nicolas.ariza@draiver.com), Kevin Burke (kevin@draiver.com, declinó), Fede Ranero (fede.ranero@draiver.com, declinó), Nicolas Ariza (nicolas.ariza@kavak.com, declinó)
+
+Notas rápidas
+Traslado de patrullas con seguridad coordinada y facturación en dólares revisada con planes de contingencia operativos
+
+Logística de transporte de unidades
+- Armando Flores confirmó el traslado vigilado de patrullas nuevas desde Ciudad de México hacia Tabasco.
+- Las unidades cuentan con escolta policial y documentación oficial para garantizar un traslado seguro.
+
+Facturación y comisiones internacionales de Vouched
+- Pagar facturas en dólares desde España genera comisiones altas debido a los contratos establecidos en Estados Unidos.
+- Los contratos se mantuvieron originalmente en Estados Unidos para conservar tarifas preferenciales en Europa.
+
+Fallas en la decodificación de matrículas en España
+- Daniel Escribano reportó que el sistema de decodificación de matrículas falla frecuentemente en vehículos en España.
+- Paloma Calderon señaló que el porcentaje actual de fallas en España alcanza aproximadamente el 10% diario.
+- El DECA extrae automáticamente los datos desde las notas de recolección cuando falla el decodificador.
+- Daniel Escribano propuso replicar este respaldo automático para el seguro a fin de evitar errores operativos.
+
+Gestión de precios y cancelaciones en transportes múltiples
+- Cancelar un trayecto en viajes de ida y vuelta altera incorrectamente el precio asignado al conductor.
+- Actualmente calculan y pagan manualmente el 50% o el 100% según cada caso particular.
+
+Actualización de tarifas y cuentas
+- Kevin actualizó previamente las tarifas de Raid antes de iniciar su periodo vacacional oficial.
+
+Integración entre Eurotransport Car y Command Center
+- La integración actual impide cancelar movimientos directamente una vez que el plan de transporte ha iniciado.
+- Daniel Escribano solicitó que las modificaciones de planes notifiquen directamente a los conductores sobre los cambios.
+
+Resumen
+Traslado de patrullas con seguridad coordinada y facturación en dólares revisada con planes de contingencia operativos
+
+Traslado seguro de patrullas
+Coordinación del traslado de vehículos nuevos hacia Tabasco mediante escolta y documentación oficial. Aclaración de dudas sobre seguridad durante la ruta.
+
+Fallas en decodificación
+Errores frecuentes en el sistema de matrículas en España resueltos temporalmente mediante notas. Mantenimiento del plan alternativo ante limitaciones del proveedor actual.
+
+Configuración de tarifas
+Revisión manual de la estructura de precios para Ford y Tesla ante la falta de respuesta. Evaluación de opciones para automatizar notificaciones de cancelación.
+
+Decisiones
+Acordada
+- Mantenimiento de proveedor y respaldo de matrículas: Se acordó conservar al proveedor actual de matrículas y establecer un respaldo automático en las notas para proteger el seguro ante fallos de decodificación.
+- Gestión manual de pagos por cancelaciones: Se acordó gestionar de manera manual los pagos a conductores en planes de transporte múltiple con cancelaciones hasta que el volumen requiera una regla automatizada.
+
+Próximos pasos
+
+Armando Flores
+- Enviar fotos de las patrullas a Rafael Pagliuso De Andrade respecto a las unidades que se están trasladando en convoy de Ciudad de México a Tabasco.
+- Solicitar a Uri los sheets o el método de creación de actividades para identificar dónde configurar el rate de los servicios de Ford y Tesla.
+- Llamar por teléfono a Rafael Pagliuso De Andrade cuando tenga 5 minutos disponibles al finalizar la reunión.
+
+Paloma Calderon
+- Revisar la configuración del rate de la cuenta Zapata para verificar el avance y solicitar ajustes a Kevin en caso de ser necesarios.
+- Generar un reporte de fallas de decodificación de matrículas correspondientes a España para analizar el porcentaje de errores del subproveedor.
+
+Daniel Escribano
+- Revisar con Artur el recálculo de precios al conductor en planes múltiples cuando el cliente cancela uno de los trayectos de un viaje de ida y vuelta, antes de plantear una solución definitiva.
+- Gestionar el plan del viaje de ida y vuelta cancelado en Command Center intentando editarlo para quitar el transporte cancelado o, en su defecto, cancelando y volviendo a crear el plan.
+
+Sin asignar
+- Mapear el campo de matrícula desde las notas de recolección hacia el seguro para asegurar que el volcado automático funcione aunque falle el decodificador de matrículas en España.
+- Reportar en el canal de Slack la incidencia de cancelación de movimientos en Eurotransport Car etiquetando a Caro y Jessie para definir cómo automatizar o notificar la modificación de planes ya creados.
+
+Detalles
+
+Traslado de patrullas policiales en Ciudad de México y Tabasco: Armando Flores informó que se están moviendo los primeros vehículos nuevos de patrulla en Ciudad de México con destino a Tabasco a través de un proveedor que vende al gobierno (00:01:54). Rafael Pagliuso De Andrade expresó dudas sobre el traslado, pero Armando Flores aclaró que el proceso está bajo control, ya que el convoy incluye una escolta de Protección Federal adelante y atrás, y las unidades cuentan con cartas de gobierno y documentos oficiales que permiten su traslado seguro (00:03:42).
+
+Problemas de comisiones en la facturación del proveedor Vouched: Armando Flores señaló que Vouched emite las facturas en dólares estadounidenses, lo que genera comisiones elevadas al pagar desde España, indicando que una factura de entre 15 y 20 dólares incurría en una comisión de 25 euros (00:06:21). Paloma Calderon explicó que el precio en dólares se mantuvo originalmente para aplicar las tarifas a Europa bajo el mismo esquema, y sugirió agrupar estos montos pequeños, mientras Armando Flores mencionó que por el momento se puede seguir pagando con tarjeta (00:07:46).
+
+Fallas en la decodificación de matrículas y planes de contingencia: Daniel Escribano reportó que el sistema de decodificación de matrículas en España falla con frecuencia, obligando al ingreso manual y afectando el volcado automático para los seguros. Paloma Calderon indicó que Artur resolvió que el DECA extraiga los datos de las notas cuando la decodificación falle, y propuso replicar esta solución para que el seguro también obtenga la matrícula directamente de las notas (00:08:39). Daniel Escribano y Paloma Calderon coincidieron en que, aunque el proveedor actual en España presenta un porcentaje de fallas más alto de lo normal, especialmente con vehículos de reciente creación, cambiar de proveedor no garantizaría un funcionamiento perfecto, por lo que acordaron mantener el plan B operativo basado en las notas (00:10:37).
+
+Recálculo de pagos a conductores por cancelaciones en transportes múltiples: Daniel Escribano planteó un problema operativo en los viajes de ida y vuelta, donde la cancelación de un tramo por parte del cliente altera de forma imprevista el precio del servicio para el conductor sin que el sistema recalcule automáticamente la tarifa (00:14:14). Daniel Escribano explicó que actualmente se gestiona de manera manual con la ayuda de Artur aplicando políticas de pago del 50 o 100 por ciento, ya que no existe una regla matemática automática para alto volumen (00:16:14). Paloma Calderon añadió que este tipo de decisiones son locales y también ocurren en Estados Unidos al no poder mover un automóvil, por lo que continuarán evaluando opciones con Artur (00:15:10).
+
+Configuración y registro de tarifas para Ford y Tesla: Armando Flores y Paloma Calderon discutieron la necesidad de alinear los precios de RAID y aplicarlos en Ford y Tesla. Paloma Calderon señaló que solicitó a Uri las hojas de cálculo con las actividades y la estructura de tarifas, pero no obtuvo respuesta. Ante esta situación, Paloma Calderon ofreció revisar y estructurar entre el 60 y 70 por ciento de los datos directamente, solicitando apoyo a Kevin si surgían cambios, mientras Armando Flores confirmó que el registro de tarifas se realiza de forma manual (00:17:28).
+
+Sincronización de cancelaciones entre Eurotransport Card y Command Center: Daniel Escribano expuso una incidencia en la que un cliente canceló un transporte de ida y vuelta a través de Eurotransport Card, reflejándose la cancelación en Command Center pero sin actualizar el plan para el conductor, quien continuaba viendo el servicio completo (00:18:27). Paloma Calderon explicó que las limitaciones de la integración impiden cancelar automáticamente un plan una vez que este ha sido creado o iniciado por el conductor (00:19:28). Daniel Escribano expresó que lo ideal sería que el cambio se aplique directamente en el plan y se notifique al conductor, y Paloma Calderon indicó que este caso debe revisarse en el canal correspondiente con Caro y Jessie para definir la automatización de notificaciones y adaptaciones operativas (00:20:19).
+
+Transcripción (extracto literal: solo los tramos donde Armando toma o recibe un pendiente; el resto se omitió al depositar)
+
+00:03:42
+Rafael Pagliuso De Andrade: pero, pero pero están descomisionados, ¿no?
+Armando Flores: No te voy a enviar fotos.
+
+00:06:21
+Armando Flores: No, yo lo único que tenía con los de Vouched es que nos mandaban la factura en dólares y pagar Es de en dólares desde España nos cobra una comisión altísima. Cuenta que la factura creo que 15 20 y la comisión por pagar en dólares era de 25 € H. O sea,
+
+00:07:46
+Armando Flores: brutal. Y y respondieron que era porque teníamos el contrato así en Estados Unidos. No sé si se puede migrar, o sea, digo, el monto es bajo, lo puedo seguir pagando con la tarjeta, pero no sé si se puede migrar a que sea un contrato europeo después o algo así, pero no sé bien qué tenemos.
+
+00:17:28
+Armando Flores: Sí, porque lo queremos poner también en en Ford y en Tesla.
+Paloma Calderon: Le pedí a Uri la semana pasada que me pase los sheets o cómo están creando esos activities y no me contestó.
+Armando Flores: Okay,
+Paloma Calderon: Entonces sí pueden preparar eso.
+Armando Flores: entonces este Sí,
+Paloma Calderon: como dónde poner el rate, ¿eh? Y listo. Y está bien revisar cómo va Zapata,
+Armando Flores: sí.
+Paloma Calderon: o sea, me puedo meter yo y hacer el 60 70% y ya si hay cambios se los pedimos a Kevin.
+Armando Flores: Okay, va.
+Paloma Calderon: Va.
+Armando Flores: Entonces la mantenemos s y ahorita le pido a lo lo de las
+Paloma Calderon: Sí. Okay, listo.
+Armando Flores: otras.
+Paloma Calderon: Bueno, buenísimo.
+Armando Flores: las hace manual, eh, los mete manuales, o sea, él no tiene un un upload sheet, o sea, mete cada uno manual, según yo.
+
+00:18:27
+Armando Flores: Sí, estoy casi seguro, pero si no también hay que habilitarle un sheet para que lo pueda hacer, ¿no? O sea,
+
+00:21:28
+Rafael Pagliuso De Andrade: yo sé que tiene 5 minutos,
+Rafael Pagliuso De Andrade: entonces puede llamarme.
+Armando Flores: sí te marcó.
+Rafael Pagliuso De Andrade: Gracias.
+
+La transcripción finalizó después de 00:23:09
