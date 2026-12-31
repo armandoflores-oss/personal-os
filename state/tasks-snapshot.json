@@ -3212,6 +3212,27 @@
   "vetoed": false,
   "waiting_on": null
  },
+ "8a6fe7f92f77": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-203",
+  "counterparty": null,
+  "created": "2026-12-31T02:41:09+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": null,
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "8a6fe7f92f77",
+  "title": "Recibir de Carlos Eluani la cotización en madrina/grúa de los 2 Leaf Tijuana–CDMX (pedida el 30-dic)",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "8b3dbac09b54": {
   "action": "enviar",
   "applied": false,
