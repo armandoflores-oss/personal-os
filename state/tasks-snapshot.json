@@ -1210,6 +1210,27 @@
   "vetoed": false,
   "waiting_on": "Juliana / Garrigues"
  },
+ "39d802ce95dd": {
+  "action": null,
+  "applied": false,
+  "archived": false,
+  "blocked": null,
+  "code": "T-202",
+  "counterparty": null,
+  "created": "2026-12-31T02:17:45+00:00",
+  "domain": "cotizaciones-operativo",
+  "due_date": "2026-12-30",
+  "evidence": null,
+  "notes": [],
+  "owner": null,
+  "snoozed_until": null,
+  "source": null,
+  "status": "open",
+  "task_id": "39d802ce95dd",
+  "title": "Mandar a Taty Caro la cotización de 2 Nissan Leaf Tijuana–CDMX, viaje redondo",
+  "vetoed": false,
+  "waiting_on": null
+ },
  "3ca495d3259a": {
   "action": "otro",
   "applied": false,

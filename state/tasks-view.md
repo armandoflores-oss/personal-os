@@ -3,6 +3,7 @@
 <!-- Vista generada — NO editar a mano. Regenerar: python3 scripts/task.py rebuild -->
 
 ## Cotizaciones y pendientes operativos
+- **T-202** Mandar a Taty Caro la cotización de 2 Nissan Leaf Tijuana–CDMX, viaje redondo · vence 2026-12-30
 - **T-128** Seguimiento con Zapata: EDGE | NEGRO OBSIDIANA | LVSZR0S47VJ076221
 - **T-136** Seguimiento con Zapata: BRONCO | ARENA| 1FMDE6BH0TLB46759
 - **T-154** Seguimiento con Paulo Ferrato: Spain data privacy register: NetSuite and Finout questions by Dec 4
