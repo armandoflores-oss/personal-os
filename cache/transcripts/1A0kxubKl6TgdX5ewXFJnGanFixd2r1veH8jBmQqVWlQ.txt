@@ -1,7 +1,7 @@
 Daily Huddle - Ops MX - 2026/12/28 09:29 CST - Notes by Gemini
 
 Dec 28, 2026
-Invited: Uriel Vargas (uriel.vargas@driverdo.com), Cristian Arizmendi (cristian.arizmendi@driverdo.com), Julia Diaz (julia.diaz@draiver.com), Armando Flores (armando.flores@draiver.com), Diego Diaz (diego.diaz@draiver.com), camila.flores@draiver.com, Jose Duran (jose.duran@driverdo.com), Gerardo Acosta (gerardo.acosta@kavak.com)
+Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
 
 Quick notes
 Program and driver review established Tesla setup parameters and regional management details.
@@ -26,7 +26,6 @@ Driver Management Details
 Regional topics concerning drivers were reviewed alongside specific operational figures. Management finalized the approach for handling 61 regional assets.
 
 Details
-
 Initial Program and Driver Discussion: Jose Duran, Uriel Vargas, Cristian Arizmendi, and Julia Diaz exchanged brief remarks touching upon a program and driver references during the opening portion of the meeting.
 
 Tesla Setup and Conductor Review: Julia Diaz and Uriel Vargas discussed setup elements mentioning Tesla and conductors, with input from Cristian Arizmendi.

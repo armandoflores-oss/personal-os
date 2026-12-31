@@ -1,7 +1,7 @@
 Diaria Spain Launch - 2026/12/30 08:30 CST - Notes by Gemini
 
 dic 30, 2026
-Invitado: Daniel Escribano (daniel.escribano@draiver.com), Armando Flores (armando.flores@driverdo.com), Artur Morais (artur.morais@draiver.com, declinó)
+Invitado: Daniel Escribano, Armando Flores, Artur Morais (no asistió)
 
 Notas rápidas
 Compensación variable debatida y pagos autorizados, con incidentes técnicos resueltos y personal evaluado.
@@ -39,19 +39,15 @@ Acordada
 - Comisión variable trimestral para México: Se acordó establecer un 10 por ciento de comisión variable para México, pagadera de forma trimestral.
 
 Próximos pasos
-
 Armando Flores
 - Resolver los procesos de selección abiertos con Jacki respecto a los candidatos entrevistados externamente para 2 vacantes en México.
-
 Daniel Escribano
 - Revisar el desempeño mensual con Lucía durante una reunión presencial para señalarle que sus resultados en diciembre demuestran que puede lograr mejores números en un mes normal sin excusas.
 - Filtrar las nuevas candidaturas para el puesto de SDR durante el fin de semana o en ratos libres para enviárselas a Jacki lo antes posible, planteando la búsqueda como si fueran 2 vacantes para tener un candidato de respaldo ante una posible salida.
-
 Sin asignar
 - Cerrar y fijar los objetivos para el tema autorizado por Nico aprovechando la garantía vigente, con la expectativa de tenerlo listo la próxima semana.
 
 Detalles
-
 Compensación variable y pagos en México: Armando Flores indicó que las correcciones pendientes se pospondrán para enero y propuso establecer un componente variable del 10% para el equipo en México, pagado de forma trimestral. Daniel Escribano confirmó que esta propuesta coincide con lo acordado previamente, señalando que el nivel actual es del 5% pero el 10% resulta más representativo (00:00:16).
 
 Incidente técnico y caída de la aplicación: Daniel Escribano reportó que la aplicación sufrió una caída durante la tarde-noche, lo que generó preocupación entre los conductores al creer que habían sido bloqueados o que no podían acceder a la información de los viajes (00:00:16). El equipo de Paloma y Arthur intervino rápidamente, resolviendo el problema en un lapso de media hora a una hora. Daniel Escribano explicó que el fallo ocurrió porque omitieron conectar y activar una nueva historia dentro de la aplicación durante su desarrollo, concluyendo que el horario nocturno minimizó el impacto operativo (00:01:24).
