@@ -14,3 +14,6 @@
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-31T19:45:26+00:00"}
 {"creados": [], "leg": "inbound", "source": "gmail", "suprimidos": [{"detail": "", "item_id": "1a2cd267e99362fd", "reason": "sin_compromiso", "source": "gmail", "subject": "Re: Draiver OKRs 2027: final package", "ts": "2026-12-31T19:45:55+00:00"}, {"detail": "", "item_id": "1a2cd3816edad5d1", "reason": "sin_compromiso", "source": "gmail", "subject": "Your latest payslip is now available", "ts": "2026-12-31T19:45:55+00:00"}], "tope_alcanzado": 0, "ts": "2026-12-31T19:45:55+00:00", "vistos": 2, "watermark": "2026-12-31T17:48:54Z", "ya_vistos": 0}
 {"cambiadas": 0, "cards": 189, "huerfanas": 1, "leg": "tejido", "ts": "2026-12-31T19:45:56+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2026-12-31T19:45:59+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2026-12-31T21:45:26+00:00"}
+{"cambiadas": 0, "cards": 189, "huerfanas": 1, "leg": "tejido", "ts": "2026-12-31T21:45:40+00:00"}
