@@ -7,12 +7,13 @@ no_weave: true
 
 _Hechos durables que hay que tener presentes. Generado por `scripts/weave.py`; no editar a mano._
 
-**36 cards**
+**37 cards**
 
 - [[acceso-command-center-otp|Acceso a Command Center por OTP desde Salesforce Classic]]
 - [[ajustes-conductores-salesforce-posible|Ajustes de conductores en Salesforce: posible siguiente paso para Claude]]
 - [[alertas-pex-actividad-sospechosa|Las alertas de PEX (actividad sospechosa de conductores) las maneja Julia Diaz y]]
 - [[anticipos-cuadrados-auditoria-fuel|Anticipos cuadrados y auditoría de fuel para la junta del 21-dic]]
+- [[auditoria-casetas-cruces-bajan|Auditoría de casetas: los cruces se bajan directo del portal de TeleVía (Mis via]]
 - [[auditoria-semanal-incluye-televia|La auditoría semanal incluye TeleVía: casetas sin viaje ligado o fuera del horar]]
 - [[autosur|Autosur]]
 - [[avasa-traslados-cancun-merida|Los traslados Avasa Cancún–Mérida de noviembre 2026 los creó/lleva José Durán; a]]
