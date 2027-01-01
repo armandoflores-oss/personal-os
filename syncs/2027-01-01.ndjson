@@ -6,3 +6,7 @@
 {"leg": "heartbeat", "stage": "end", "task": "brief-personal-os", "ts": "2027-01-01T15:10:28+00:00"}
 {"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2027-01-01T16:46:10+00:00"}
 {"cambiadas": 0, "cards": 189, "huerfanas": 1, "leg": "tejido", "ts": "2027-01-01T16:46:23+00:00"}
+{"leg": "heartbeat", "stage": "end", "task": "ingest-personal-os", "ts": "2027-01-01T16:46:26+00:00"}
+{"leg": "heartbeat", "stage": "start", "task": "ingest-personal-os", "ts": "2027-01-01T19:46:09+00:00"}
+{"creados": [], "leg": "inbound", "source": "gmail", "suprimidos": [{"detail": "", "item_id": "1a2d2752e361c9ca", "reason": "sin_compromiso", "source": "gmail", "subject": "Invoice From Vouched", "ts": "2027-01-01T19:46:30+00:00"}], "tope_alcanzado": 0, "ts": "2027-01-01T19:46:30+00:00", "vistos": 1, "watermark": "2027-01-01T18:13:44Z", "ya_vistos": 0}
+{"cambiadas": 0, "cards": 189, "huerfanas": 1, "leg": "tejido", "ts": "2027-01-01T19:46:31+00:00"}
