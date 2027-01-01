@@ -1,0 +1,46 @@
+Daily Huddle - Ops MX - 2026/12/31 09:30 CST - Notes by Gemini
+
+# Quick notes
+
+## Daily Huddle - Ops MX
+
+Dec 31, 2026
+
+Uriel Vargas (uriel.vargas@driverdo.com) Cristian Arizmendi (cristian.arizmendi@driverdo.com) Julia Diaz (julia.diaz@draiver.com) Armando Flores (armando.flores@draiver.com) Diego Diaz (diego.diaz@draiver.com) camila.flores@draiver.com Jose Duran (jose.duran@driverdo.com) Gerardo Acosta (gerardo.acosta@kavak.com)
+
+Session opened with audio checks, and coordinated Roboccast editing, and evaluated Continental drivers.
+
+## Hardware and driver inquiries
+
+  - Diego inquired about the status of Continental and Quadro drivers.
+
+## Next steps
+
+No suggested next steps were found for this meeting.
+
+# Full notes
+
+Dec 31, 2026
+
+## Daily Huddle - Ops MX
+
+### Summary
+
+Session opened with audio checks, and coordinated Roboccast editing, and evaluated Continental drivers.
+
+**Initial Meeting Opening**
+Participants navigated through introductory audio checks and conversational remarks before moving into specific topic coordination.
+
+**Roboccast Editing Coordination**
+Participants coordinated interface details and editing steps to align on the platform workflow.
+
+**Drivers Evaluation**
+Team members raised questions regarding the Continental setup while discussing quadro drivers and operational details.
+
+### Details
+
+**Initial Meeting Opening and Participant Check**: Cristian Arizmendi opened the session with initial remarks alongside Uriel Vargas, Jose Duran, and Julia Diaz. Participants navigated through introductory audio checks and conversational remarks before moving into specific topic coordination.
+
+**Roboccast Editing and Coordination**: Uriel Vargas brought up Roboccast during a discussion with Julia Diaz and Diego Diaz regarding editing tasks and Marco's involvement. The participants coordinated interface details and editing steps to align on the platform workflow.
+
+**Continental and Quadro Drivers Evaluation**: Diego Diaz raised questions regarding the Continental setup while discussing quadro drivers, CP references, and operational details with Julia Diaz, Cristian Arizmendi, and Jose Duran. Jose Duran mentioned Cancun during the review, while Julia Diaz and Cristian Arizmendi addressed tax details, driver B configurations, and departmental coordination.

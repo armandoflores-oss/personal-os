@@ -1,40 +1,55 @@
 Daily Huddle - Ops MX - 2026/12/30 09:29 CST - Notes by Gemini
 
-Dec 30, 2026
-Invited: Uriel Vargas, Cristian Arizmendi, Julia Diaz, Armando Flores, Diego Diaz, camila.flores@draiver.com, Jose Duran, Gerardo Acosta
+# Quick notes
 
-Quick notes
+## Daily Huddle - Ops MX
+
+Dec 30, 2026
+
+Uriel Vargas (uriel.vargas@driverdo.com) Cristian Arizmendi (cristian.arizmendi@driverdo.com) Julia Diaz (julia.diaz@draiver.com) Armando Flores (armando.flores@draiver.com) Diego Diaz (diego.diaz@draiver.com) camila.flores@draiver.com Jose Duran (jose.duran@driverdo.com) Gerardo Acosta (gerardo.acosta@kavak.com)
+
 Operations review targeted motor handling and driver coordination, with risk evaluations and technical challenges addressed.
 
-Dry runs and verification
-- Dry runs were discussed as part of the verification process.
+## Dry runs and verification
 
-Risk assessment and driver management
-- Project risks were raised during the discussion.
-- Oscar Lopez was identified in relation to driver coordination.
+  - Dry runs were discussed as part of the verification process.
 
-Next steps
+## Risk assessment and driver management
+
+  - Project risks were raised during the discussion.
+  - Oscar Lopez was identified in relation to driver coordination.
+
+## Next steps
+
 No suggested next steps were found for this meeting.
 
-Summary
+# Full notes
+
+Dec 30, 2026
+
+## Daily Huddle - Ops MX
+
+### Summary
+
 Operations review targeted motor handling and driver coordination, with risk evaluations and technical challenges addressed.
 
-Target and Motor Operations
+**Target and Motor Operations**
 Targets and motor operations were reviewed, noting that motors are handled by Chingo for the month. Dry runs function as verification for various elements during the process.
 
-Driver Logistics and Risks
+**Driver Logistics and Risks**
 Driver management and potential risks were addressed with inquiries about duplicate entries. Coordination efforts involved discussing specific logistical challenges and operational safety measures.
 
-Technical Challenges and Communications
+**Technical Challenges and Communications**
 Technological difficulties and waste management were examined alongside the Multiver system. Communications were coordinated via WhatsApp and radio for personnel management.
 
-Details
-Target and Motor Operations: Uriel Vargas and Julia Diaz review specific targets and discuss motor operations, noting that motors are handled by Chingo for the month.
+### Details
 
-Verification and Dry Runs: Jose Duran clarifies that dry runs function as verification for various elements during the process.
+**Target and Motor Operations**: Uriel Vargas and Julia Diaz review specific targets and discuss motor operations, noting that motors are handled by Chingo for the month.
 
-Driver Logistics and Risk Evaluation: Diego Diaz and Julia Diaz address driver management and explicitly inquire about potential risks. Cristian Arizmendi and Julia Diaz further discuss duplicate entries and driver coordination.
+**Verification and Dry Runs**: Jose Duran clarifies that dry runs function as verification for various elements during the process.
 
-Technical Challenges and Multiver System: Uriel Vargas, Cristian Arizmendi, and Jose Duran discuss technological difficulties, complex NL topics, waste management, and the Multiver system.
+**Driver Logistics and Risk Evaluation**: Diego Diaz and Julia Diaz address driver management and explicitly inquire about potential risks. Cristian Arizmendi and Julia Diaz further discuss duplicate entries and driver coordination.
 
-Communications and Personnel Management: Julia Diaz, Jose Duran, Diego Diaz, and Cristian Arizmendi coordinate communications via WhatsApp and radio, referencing specific personnel including Eric Fernando, Eric Roman, conductor Oscar Lopez, and Olivia.
+**Technical Challenges and Multiver System**: Uriel Vargas, Cristian Arizmendi, and Jose Duran discuss technological difficulties, complex NL topics, waste management, and the Multiver system.
+
+**Communications and Personnel Management**: Julia Diaz, Jose Duran, Diego Diaz, and Cristian Arizmendi coordinate communications via WhatsApp and radio, referencing specific personnel including Eric Fernando, Eric Roman, conductor Oscar Lopez, and Olivia.

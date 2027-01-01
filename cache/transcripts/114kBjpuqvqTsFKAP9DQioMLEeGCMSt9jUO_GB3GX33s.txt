@@ -1,37 +1,50 @@
 PYLC x Draiver connect - bisemanal - 2026/12/29 13:59 EST - Notes by Gemini
 
-Dec 29, 2026
-Invited: Armando Flores (armando.flores@draiver.com), Harrison Wendland (harrison.wendland@driverdo.com), david@pylc.com.mx, Rafael Pagliuso De Andrade (rafael.andrade@draiver.com), juan.gonzalez@pylc.com.mx, Julia Diaz (julia.diaz@draiver.com), lorena.felix@pylc.com.mx, eloy.cerda@pylc.com.mx (declined)
+# Quick notes
 
-Quick notes
+## PYLC x Draiver connect - bisemanal
+
+Dec 29, 2026
+
+Armando Flores (armando.flores@draiver.com) Harrison Wendland (harrison.wendland@driverdo.com) david@pylc.com.mx Rafael Pagliuso De Andrade (rafael.andrade@draiver.com) juan.gonzalez@pylc.com.mx Julia Diaz (julia.diaz@draiver.com) lorena.felix@pylc.com.mx ~~eloy.cerda@pylc.com.mx~~
+
 Manager scheduling aligned with technical evaluations and documentation updates via chat coordination
 
-General discussion and administrative review
-- Participants reviewed general reports and discussed responsive elements without finalizing specific outcomes.
+## General discussion and administrative review
 
-Next steps
+  - Participants reviewed general reports and discussed responsive elements without finalizing specific outcomes.
+
+## Next steps
+
 No suggested next steps were found for this meeting.
 
-Summary
+# Full notes
+
+Dec 29, 2026
+
+## PYLC x Draiver connect - bisemanal
+
+### Summary
+
 Manager scheduling aligned with technical evaluations and documentation updates via chat coordination
 
-Manager Role Scheduling Alignment
+**Manager Role Scheduling Alignment**
 Operational arrangements for a manager role targeted Sunday, November for scheduling alignment. Participants successfully coordinated their calendars during the initial session.
 
-System Responsiveness And Technical Elements
+**System Responsiveness And Technical Elements**
 System responsiveness and interface elements were evaluated with noted responsive adjustments. The group tracked specific technical codes including CSS, FL, and CL.
 
-Report Documentation And Transit Updates
+**Report Documentation And Transit Updates**
 Report documentation was reviewed via WhatsApp regarding transit stop updates. Platinum level entries were finalized during the concluding remarks.
 
-Details
+### Details
 
-Manager Confirmation and Scheduling Details: Harrison Wendland, Juan González, and David Cerda discussed scheduling alignment to confirm a manager role. The participants specifically targeted Sunday, November for these operational arrangements.
+**Manager Confirmation and Scheduling Details**: Harrison Wendland, Juan González, and David Cerda discussed scheduling alignment to confirm a manager role. The participants specifically targeted Sunday, November for these operational arrangements.
 
-Report Sharing and Transport Personnel: Harrison Wendland and Juan González discussed sharing a report in the chat, referencing the roles of a driver and a conductor. Julia Diaz joined the conversation to address permit documentation and volunteer admissions.
+**Report Sharing and Transport Personnel**: Harrison Wendland and Juan González discussed sharing a report in the chat, referencing the roles of a driver and a conductor. Julia Diaz joined the conversation to address permit documentation and volunteer admissions.
 
-System Responsiveness and Technical Elements: Harrison Wendland, Juan González, and Julia Diaz evaluated system responsiveness and interface elements, noting that Caro managed responsive adjustments. The group also tracked specific technical codes including CSS, FL, and CL.
+**System Responsiveness and Technical Elements**: Harrison Wendland, Juan González, and Julia Diaz evaluated system responsiveness and interface elements, noting that Caro managed responsive adjustments. The group also tracked specific technical codes including CSS, FL, and CL.
 
-Policy, Contact Information, and Address Details: Harrison Wendland, Juan González, and Julia Diaz reviewed policy and contact details, ensuring that specific addresses were correctly included. Julia Diaz verified address entries, while Harrison Wendland and Juan González confirmed the inclusion of contact information.
+**Policy, Contact Information, and Address Details**: Harrison Wendland, Juan González, and Julia Diaz reviewed policy and contact details, ensuring that specific addresses were correctly included. Julia Diaz verified address entries, while Harrison Wendland and Juan González confirmed the inclusion of contact information.
 
-Report Documentation and Transit Stop Updates: Juan González, Harrison Wendland, and Julia Diaz reviewed report documentation via WhatsApp, discussing a conductor's status and a location near a gas station. Juan González and Harrison Wendland coordinated platinum-level entries while finalizing the documentation.
+**Report Documentation and Transit Stop Updates**: Juan González, Harrison Wendland, and Julia Diaz reviewed report documentation via WhatsApp, discussing a conductor's status and a location near a gas station. Juan González and Harrison Wendland coordinated platinum-level entries while finalizing the documentation.
